@@ -10,6 +10,11 @@ thumbnails.
 
 ---
 
+## Quick start
+
+Install Python, download this repo, double-click **`edit.bat`**, write your
+script in the app and press **Render video**. Step by step: [Use it](#use-it).
+
 ## The visual editor
 
 Double-click **`edit.bat`**. A page opens in your browser with your script on
@@ -44,9 +49,16 @@ commercial use, unlike most of the alternatives.
 
 ## Use it
 
-1. Open **`script.txt`**, paste your script, save.
-2. Double-click **`run.bat`**.
-3. Wait a few minutes. The output folder opens by itself.
+1. Install **Python 3.9+** from [python.org](https://www.python.org/downloads/)
+   (tick **"Add Python to PATH"** during setup).
+2. Download this repo (**Code → Download ZIP**) and unzip it.
+3. Double-click **`edit.bat`**. The app opens in your browser.
+4. Write or paste your script on the left, or pick **Start from an example**.
+5. Click **Render video** and wait a few minutes. The finished videos open by
+   themselves.
+
+Prefer a text editor? Paste your script into **`script.txt`** and double-click
+**`run.bat`** instead: it makes the same video without the app.
 
 A script is just dialogue:
 
