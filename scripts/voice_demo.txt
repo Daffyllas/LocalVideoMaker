@@ -1,0 +1,45 @@
+TITLE: Voice demo
+FORMAT: 16x9
+STYLE: inkline
+CAPTIONS: on
+MUSIC: off
+SOUNDS: off
+CAST: sam | stick | short | brown | tan | campshirt | sage | slim
+CAST: pal | stick | short | black | bronze | tracksuit | teal
+CAST: lena | skirt | long | blond | pale | tracksuit | teal
+CAST: mary | skirt | bun | grey | pale | longcardigan
+VOICE: narrator | am_michael
+VOICE: sam | am_onyx*0.6+am_michael*0.4
+VOICE: pal | am_adam*0.5+am_onyx*0.5
+VOICE: lena | af_heart*0.7+af_sky*0.3
+VOICE: mary | af_sarah*0.6+bf_emma*0.4
+PACE: 1.0
+# The same lines in the plain narrator voice, then in the mixed voices,
+# then with the moods that now change pitch and level as well as pace.
+# run.bat scripts\voice_demo.txt out\voice_demo  (about a minute)
+[scene hospital]
+[stage] sam
+[label] THE OLD NARRATOR
+NARRATOR (neutral, idle): Count backwards from ten, they say. So you do. And that is where your memory of today ends.
+[label] SAM: ONYX MIXED WITH MICHAEL
+SAM (neutral): Count backwards from ten, they say. So you do. And that is where your memory of today ends.
+[label] PAL: ADAM MIXED WITH ONYX
+[stage] pal
+PAL (neutral): We'll put you to sleep. You won't feel anything. You'll wake up in recovery.
+[label] LENA: HEART MIXED WITH SKY
+[stage] lena
+LENA (neutral): Sam? Sam, you're in recovery. It's all done.
+[label] MARY: SARAH MIXED WITH EMMA
+[stage] mary
+MARY (neutral): I'm not afraid of the surgery. I'm afraid of who I'll be when I wake up.
+[label] THE MOODS: TIRED
+[stage] sam
+SAM (tired): You're cold, and you shake, because the body is trying to earn back the heat it gave away.
+[label] THE MOODS: SHOCK
+SAM (shock): For about one person in eight thousand, the first drug runs low while the second one's still working.
+[label] THE MOODS: SAD
+SAM (sad): Nobody remembers saying six.
+[label] THE MOODS: PANIC
+PAL (panic): The pump stopped. Get the anaesthetist back in here now.
+[label] BREATHS, AND NO TWO SENTENCES AT THE SAME SPEED
+NARRATOR (neutral, idle): Researchers at MIT put electrodes on people going under. The regions of the brain are still alive, still firing. What stops is the conversation between them. And with no conversation, there's no you.

@@ -1,0 +1,55 @@
+STYLE: sketch
+FORMAT: both
+# ============================================================
+#  WHAT IF GRAVITY DOUBLED FOR ONE HOUR
+#  Drop this in as script.txt and double-click run.bat
+# ============================================================
+CAPTIONS: on
+TITLE: What If Gravity Doubled For One Hour?
+COVER: GRAVITY | DOUBLES | FOR 1 HOUR.
+VOICE: narrator | clone:voice2w
+CAST: sam | brown | beard | hat
+[scene bedroom night]
+NARRATOR (shock, lie): You wake up and you cannot sit up.
+NARRATOR (dazed, sitbed): Nothing is holding you down. You are simply twice as heavy as you were last night.
+[title] WHAT IF GRAVITY | DOUBLED?
+[diagram meter] GRAVITY
+NARRATOR: Every person, every building, every drop of water on Earth now weighs double.
+[scene bedroom night]
+NARRATOR (dazed, sitbed): And it will stay that way for exactly one hour.
+[scene living]
+[sfx] thud
+[label] MINUTE 1
+NARRATOR (strain, stand): Standing up feels like carrying another version of yourself on your shoulders.
+NARRATOR (exhausted, slump): Your heart is now pumping blood uphill against twice the load, so standing too fast turns the room grey.
+[label] MINUTE 3
+NARRATOR (shock, stand): Anything that was already falling hits the ground twice as hard.
+NARRATOR (panic): A dropped glass shatters. A stumble breaks a wrist. A ladder becomes a serious fall.
+[pause] 0.8
+NARRATOR (wired): But here is where things get terrifying.
+[scene field]
+[label] MINUTE 6
+NARRATOR (shock, point): Aircraft wings are built to lift a certain weight. That weight has just doubled, and the wings have not.
+NARRATOR (panic, pose:panic): Every plane in the sky is suddenly too heavy to fly.
+[list] WHAT FAILS FIRST | Aircraft in flight | Cranes and scaffolding | Old roofs and balconies | Long bridges | Dams holding twice the water
+[scene desk night]
+[label] MINUTE 20
+NARRATOR (dazed, sit): Most buildings are designed to survive roughly twice the load they normally carry. Roughly.
+NARRATOR (sad, sit): For one hour, the entire built world is standing at the very edge of the number it was designed for, and the oldest structures are already past it.
+[diagram clockface]
+[label] MINUTE 45
+NARRATOR: The atmosphere is being squeezed downward too. Air pressure at the surface climbs, and the weather turns violent.
+[scene desk night]
+NARRATOR (shut, slump): There is nothing to do but stay low, stay still, and wait it out.
+[pause] 1.0
+[scene living]
+NARRATOR (happy, stand): And then, after sixty minutes, you are light again.
+[pause] 1.2
+NARRATOR (dazed): But there is one more terrifying question.
+NARRATOR (dazed, rub): Gravity is not a setting. It comes from mass. To double Earth's pull, you would need to put a second Earth right next to it.
+[sfx] boom
+NARRATOR (shock, point): For one hour, something with the mass of a planet was close enough to be felt.
+[pause] 0.6
+NARRATOR (panic, stand): And nobody saw it arrive. Nobody saw it leave.
+[end] IT WAS ONLY PASSING. | Subscribe for more.
+[note] Speculative science fiction, not a forecast. Comment your answer.

@@ -1,0 +1,91 @@
+TITLE: They Said They're Outside
+COVER: THEY SAID | THEY'RE OUTSIDE
+FORMAT: 9x16
+STYLE: pastel
+CAPTIONS: pop
+CAST: mia | skirt | long | brown | tan
+NARRATOR BODY: mia
+MUSIC: steady
+
+# ---------------------------------------------------------------- at home
+# Nothing is happening. That is the whole first shot - the calm it costs
+# nothing to establish and everything to skip.
+[scene living]
+[stage] mia
+[hold] mia phone
+[look] mia phone
+[shot] close
+MIA (lie, blissed):
+
+[label] 7:58 PM
+MIA (lie, happy):
+
+# ---------------------------------------------------------------- the text
+[sfx] ding
+[message] MIA'S LIFT | I'm outside
+
+[look] mia camera
+[shot] close
+MIA (shockphone, shock):
+
+[title] OUTSIDE?
+
+# ------------------------------------------------------------- not ready
+[scene bed messy]
+[stage] mia
+[hold] mia none
+[look] mia down
+MIA (freeze, awkward):
+
+[label] NOT READY
+MIA (search, panic):
+
+# ------------------------------------------------------------ the closet
+[scene closet messy]
+[stage] mia
+MIA (search, strain):
+
+[hold] mia clothes
+MIA (dress, wired):
+
+# ------------------------------------------------------------- the reply
+[scene bed messy]
+[stage] mia
+[hold] mia phone
+[look] mia phone
+MIA (texting, awkward):
+
+[comment] her | two minutes | (a lie)
+
+[message] MIA'S LIFT | still outside
+
+# -------------------------------------------------------------- the keys
+[scene hallway]
+[stage] mia
+[hold] mia none
+[look] mia down
+MIA (search, panic):
+
+[pop] key
+MIA (celebrate, happy):
+
+# --------------------------------------------------------------- the door
+[hold] mia keys
+[look] mia camera
+MIA (rush, wired):
+
+[scene street]
+[stage] mia
+MIA (rush, happy):
+
+# -------------------------------------------------------- and the phone
+[label] WAIT
+MIA (freeze, shock):
+
+[look] mia away
+[shot] close
+MIA (facepalm, embarrassed):
+
+[title] THE PHONE | IS ON THE BED
+
+[end] EVERY TIME | see you in the next one

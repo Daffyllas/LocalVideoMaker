@@ -1,0 +1,4 @@
+numpy>=1.24
+Pillow>=10.0
+skia-python>=87
+resvg-py>=0.5

@@ -1,0 +1,16 @@
+TITLE: Reach
+FORMAT: 16x9
+STYLE: inkline
+CAPTIONS: pop
+NARRATOR BODY: sam
+CAST: sam | stick | short | brown | tan
+
+[visual] board | Picking it up
+[item] sam | Sam | actor:sam
+[item] cup | Mug | cup
+[place] sam | 30 | 60
+[place] cup | 70 | 70
+[action] pick | sam | cup
+NARRATOR (focused): He reached over and picked up the mug.
+
+[end] X

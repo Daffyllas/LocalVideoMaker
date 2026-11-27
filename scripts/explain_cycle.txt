@@ -1,0 +1,14 @@
+TITLE: Visual cycle
+STYLE: inkline
+FORMAT: both
+CAPTIONS: pop
+[visual compare] WATCH WHAT CHANGES
+[item] first | First | bar | 80 | teal
+[item] second | Second | bar | 20 | purple
+NARRATOR: Right now, this side is doing more.
+[animate] first | value | 20 | 0 | 100
+[animate] second | value | 80 | 0 | 100
+NARRATOR: Then they switch. One decreases while the other increases.
+[visual off]
+
+NARRATOR: End of example.

@@ -1,0 +1,18 @@
+TITLE: Visual route
+STYLE: inkline
+FORMAT: both
+CAPTIONS: pop
+[visual route] WATCH WHAT CHANGES
+[item] start | First | tree | 100 | green
+[item] end | Second | boat | 100 | orange
+[item] marker | Journey | circle | 100 | red
+[place] start | 20 | 40 | 10
+[place] end | 80 | 40 | 10
+[place] marker | 20 | 64 | 3
+[connect] start | end | downstream
+NARRATOR: The journey starts here.
+[animate] marker | x | 80 | 0 | 100
+NARRATOR: Follow the water until you reach the boat.
+[visual off]
+
+NARRATOR: End of example.

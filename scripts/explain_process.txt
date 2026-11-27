@@ -1,0 +1,18 @@
+TITLE: Visual process
+STYLE: inkline
+FORMAT: both
+CAPTIONS: pop
+[visual process] WATCH WHAT CHANGES
+[item] start | First | box | 100 | teal
+[item] middle | Change | circle | 100 | orange
+[item] end | Second | box | 100 | purple
+[animate] middle | reveal | 0 | 0 | 1
+[animate] end | reveal | 0 | 0 | 1
+NARRATOR: This is where it starts.
+[animate] middle | reveal | 1 | 0 | 70
+NARRATOR: Then it goes through a change.
+[animate] end | reveal | 1 | 0 | 70
+NARRATOR: And this is the result.
+[visual off]
+
+NARRATOR: End of example.

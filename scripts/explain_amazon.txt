@@ -1,0 +1,41 @@
+TITLE: Amazon visual proof
+STYLE: chibi
+FORMAT: both
+CAPTIONS: pop
+TONE: documentary
+VOICE: narrator | clone:voice0
+CAST: juliane | skirt | long | black | tan
+[visual board] THE AIRCRAFT BREAKS APART
+[item] aircraft | | aircraft | 100 | blue
+[item] seat | | seat | 100 | orange
+[item] juliane | | actor:juliane | 100 | teal
+[item] belt | | belt | 100 | yellow
+[place] aircraft | 50 | 45 | 32
+[place] seat | 50 | 45 | 15
+[place] juliane | 50 | 45 | 14
+[place] belt | 50 | 45 | 10
+[attach] juliane | seat | 0 | -2
+[attach] belt | seat | 0 | 12
+[perform] juliane | sit | shock
+[animate] aircraft | value | 0 | @broke | 100
+NARRATOR: Juliane Koepcke was seventeen when the aircraft around her broke apart.
+[visual title] STILL STRAPPED INTO HER SEAT
+[animate] aircraft | opacity | 0 | 0 | 25
+NARRATOR: She was still strapped into her seat.
+[visual title] THREE KILOMETRES ABOVE THE AMAZON
+[animate] seat | y | 58 | 0 | 100
+NARRATOR: Approximately three kilometres above the Amazon.
+[visual route] FOLLOW THE WATER
+[item] stream | Small stream | water | 20 | blue
+[item] river | Larger river | water | 80 | teal
+[item] people | People | boat | 100 | orange
+[item] marker | | circle | 100 | red
+[place] stream | 18 | 40 | 10
+[place] river | 50 | 40 | 13
+[place] people | 82 | 40 | 10
+[place] marker | 18 | 66 | 3
+[connect] stream | river
+[connect] river | people
+[animate] marker | x | 82 | 0 | 100
+NARRATOR: Small waterways run into larger ones. Follow them downstream and you may find people.
+[visual off]

@@ -1,0 +1,16 @@
+TITLE: Visual eye
+STYLE: inkline
+FORMAT: both
+CAPTIONS: pop
+[visual compare] WATCH WHAT CHANGES
+[item] first | First | eye | 100 | teal
+[item] second | Second | eye | 100 | purple
+NARRATOR: Start with both eyes open.
+[animate] first | value | 0 | 0 | 30
+NARRATOR: Close the left eye.
+[animate] first | value | 100 | 0 | 30
+[animate] second | value | 0 | 0 | 30
+NARRATOR: Now open it and close the right.
+[visual off]
+
+NARRATOR: End of example.

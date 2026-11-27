@@ -1,0 +1,717 @@
+TITLE: The Dyatlov Pass Incident: Nine Hikers Who Ran Into the Snow
+PLATES: dyatlov
+COVER: THEY CUT THE TENT | FROM THE INSIDE | the Dyatlov Pass incident
+FORMAT: 16x9
+STYLE: inkline
+COLOUR: vivid
+CAPTIONS: off
+MUSIC: horror drone
+SOUNDS: on
+VOICE: narrator | eleven:Harrison Gale
+PACE: 0.98
+# The Dyatlov Pass incident - horror channel (Crimson Nib), INK look, about 13 minutes.
+# One picture per sentence, painted by AI Cartoon Lab into plates\dyatlov\ (plates\dyatlov.txt).
+# Only the AI ink pictures are on screen ([hide] on every beat). NO camera movement: [move] still everywhere,
+# so the pictures change fast instead (one short sentence per beat, about 4 seconds each).
+# RULES: nobody is ever shown dead or hurt - the dead are told through objects (a boot, a scarf, a torn tent,
+# a camera in the snow) and through the searchers' faces; no gore; no text or numbers in any picture.
+# The hikers are shown alive, as they were in their own photographs.
+# SOURCES: Wikipedia "Dyatlov Pass incident" (names, ages, dates, distances, injuries, 1959 verdict 'compelling
+# natural force', 2019 reopening, 2020 Kuryakov announcement, Lev Ivanov 1990 article, Yudin d. 2013);
+# Gaume & Puzrin, Communications Earth & Environment, 28 Jan 2021 (slab avalanche, cut in the slope, katabatic
+# wind, delay of hours, slope under 30 degrees) and EPFL / ETH press material; Mental Floss on the Frozen snow
+# code and the 1970s General Motors crash tests; Donnie Eichar, "Dead Mountain" (2013) for the infrasound idea.
+[scene room]
+
+# ============================================ Cold open: the tent
+[sfx] rumble
+[plate dy_slope_wide]
+[hide]
+[move] still
+NARRATOR (neutral, idle): February the twenty-sixth, nineteen fifty-nine.
+[plate dy_searchers_climb]
+[hide]
+[move] still
+NARRATOR (neutral, idle): A small search party climbs a bare mountain slope in the Northern Urals.
+[plate dy_tent_far]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Then one of them sees something dark in the snow.
+[sfx] hit_soft
+[plate dy_tent_buried]
+[hide]
+[move] still
+NARRATOR (neutral, idle): It is a tent. Half collapsed, half buried.
+[plate dy_tent_empty_call]
+[hide]
+[move] still
+NARRATOR (neutral, idle): They call out. Nobody answers.
+[plate dy_tent_inside]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Inside, everything is still there.
+[plate dy_boots_row]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Their boots. Their coats. Their food.
+[sfx] hit
+[plate dy_slash_canvas]
+[hide]
+[move] still
+NARRATOR (neutral, idle): And the side of the tent has been cut open.
+[sfx] hit
+[plate dy_slash_inside_out]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Not from the outside. From the inside.
+[plate dy_footprints_line]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Below the tent, footprints lead down the mountain.
+[plate dy_footprint_sock]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Some were made in socks. Some by bare feet.
+[sfx] rumble
+[plate dy_nine_tracks]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Nine people walked out into a night of minus thirty, almost undressed.
+[plate dy_none_came_back]
+[hide]
+[move] still
+NARRATOR (neutral, idle): None of them came back.
+[plate dy_question_mark]
+[hide]
+[move] still
+NARRATOR (neutral, idle): What could make nine experienced hikers cut their way out of their own tent?
+[sfx] swell
+[plate dy_match_dark]
+[hide]
+[move] still
+NARRATOR (neutral, idle): By the end of this story, you will have to decide.
+[plate dy_hook_choice]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Was it nature? Or was it something else?
+[sfx] hit
+[plate dy_title]
+[hide]
+[move] still
+NARRATOR (neutral, idle): This is the Dyatlov Pass incident.
+# ============================================ Chapter 1: The group
+[plate dy_sverdlovsk]
+[hide]
+[move] still
+NARRATOR (neutral, idle): In January nineteen fifty-nine, the city of Sverdlovsk lies deep in snow.
+[plate dy_institute]
+[hide]
+[move] still
+NARRATOR (neutral, idle): At the Ural Polytechnic Institute, a group of students is planning a trip.
+[plate dy_map_table]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Not a holiday. A test.
+[plate dy_otorten_far]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Their goal is a mountain called Otorten, far in the north.
+[plate dy_grade_three]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Weeks on skis. Hundreds of kilometres. The hardest grade of trek there was.
+[plate dy_igor]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Their leader is Igor Dyatlov. He is twenty-three.
+[plate dy_igor_radio]
+[hide]
+[move] still
+NARRATOR (neutral, idle): He is a radio engineering student. Careful. Clever. He builds his own equipment.
+[plate dy_zina]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Zina Kolmogorova, twenty-two. The heart of the group.
+[plate dy_lyuda]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Lyuda Dubinina, twenty. The youngest. Stubborn, and never left behind.
+[plate dy_friends_row]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Yuri. Georgiy. Rustem. Nikolai. Alexander.
+[plate dy_semyon]
+[hide]
+[move] still
+NARRATOR (neutral, idle): And one older man. Semyon Zolotaryov, thirty-eight. A war veteran. A mountain instructor.
+[plate dy_semyon_stranger]
+[hide]
+[move] still
+NARRATOR (neutral, idle): None of them had known him long.
+[plate dy_yudin]
+[hide]
+[move] still
+NARRATOR (neutral, idle): And the tenth member. Yuri Yudin. Remember his name.
+# ============================================ Chapter 2: The journey north
+[plate dy_train]
+[hide]
+[move] still
+NARRATOR (neutral, idle): On January the twenty-third, the ten of them board a night train north.
+[plate dy_train_singing]
+[hide]
+[move] still
+NARRATOR (neutral, idle): They sing all night. They play the mandolin. Their photographs show them laughing.
+[plate dy_truck]
+[hide]
+[move] still
+NARRATOR (neutral, idle): From the town of Ivdel, a truck takes them further, to Vizhai.
+[plate dy_vizhai]
+[hide]
+[move] still
+NARRATOR (neutral, idle): A logging settlement. The last place with people in it.
+[plate dy_last_people]
+[hide]
+[move] still
+NARRATOR (neutral, idle): After this, there is only forest, ice and mountains.
+[sfx] hit_soft
+[plate dy_yudin_knee]
+[hide]
+[move] still
+NARRATOR (neutral, idle): On January the twenty-eighth, Yuri Yudin is in pain. His knee. His back.
+[plate dy_yudin_goodbye]
+[hide]
+[move] still
+NARRATOR (neutral, idle): He cannot go on. He hugs each of his friends, and turns back.
+[plate dy_yudin_alone]
+[hide]
+[move] still
+NARRATOR (neutral, idle): He would be the only one to come home.
+[plate dy_nine_ski]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Now there are nine.
+[plate dy_diary]
+[hide]
+[move] still
+NARRATOR (neutral, idle): They keep a group diary. They take hundreds of photographs.
+[plate dy_camp_fire_happy]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Their days are hard, but they are happy.
+[plate dy_storehouse]
+[hide]
+[move] still
+NARRATOR (neutral, idle): On January the thirty-first, they build a store in the trees.
+[plate dy_store_close]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Spare food. Spare equipment. For the way back.
+# ============================================ Chapter 3: The last night
+[plate dy_storm_wind]
+[hide]
+[move] still
+NARRATOR (neutral, idle): February the first. The wind is getting worse.
+[plate dy_whiteout]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Snow and cloud close in. They can barely see.
+[plate dy_drift_west]
+[hide]
+[move] still
+NARRATOR (neutral, idle): They drift west, off their route, onto a bare slope.
+[sfx] rumble
+[plate dy_kholat]
+[hide]
+[move] still
+NARRATOR (neutral, idle): The local Mansi people call this mountain Kholat Syakhl.
+[sfx] hit
+[plate dy_dead_mountain]
+[hide]
+[move] still
+NARRATOR (neutral, idle): It means: Dead Mountain.
+[plate dy_igor_decides]
+[hide]
+[move] still
+NARRATOR (neutral, idle): It is late. Dyatlov decides to camp right there, on the open slope.
+[plate dy_digging]
+[hide]
+[move] still
+NARRATOR (neutral, idle): They dig a flat platform into the snow for the tent.
+[plate dy_cut_slope]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Remember that. They cut into the slope.
+[plate dy_tent_pitched]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Around five in the evening, the tent is up.
+[plate dy_inside_warm]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Inside, they eat, and they joke.
+[plate dy_newspaper]
+[hide]
+[move] still
+NARRATOR (neutral, idle): That night they write a little joke newspaper. They call it Evening Otorten.
+[plate dy_yeti_joke]
+[hide]
+[move] still
+NARRATOR (neutral, idle): One line says that snowmen live in the Northern Urals.
+[plate dy_sleep_row]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Then they lie down to sleep, side by side.
+[sfx] hit
+[plate dy_last_photo]
+[hide]
+[move] still
+NARRATOR (neutral, idle): These are the last moments anyone can be sure of.
+# ============================================ Chapter 4: The search
+[plate dy_telegram_wait]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Dyatlov had promised to send a telegram by February the twelfth.
+[sfx] clock_tick
+[plate dy_clock_waiting]
+[hide]
+[move] still
+NARRATOR (neutral, idle): The twelfth comes. Nothing.
+[plate dy_families]
+[hide]
+[move] still
+NARRATOR (neutral, idle): At first, nobody worries. Long trips often run late.
+[plate dy_families_demand]
+[hide]
+[move] still
+NARRATOR (neutral, idle): But by February the twentieth, the families are demanding a search.
+[plate dy_planes]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Volunteers, soldiers, and planes go north.
+[plate dy_sharavin]
+[hide]
+[move] still
+NARRATOR (neutral, idle): On February the twenty-sixth, a student named Mikhail Sharavin finds the tent.
+[plate dy_open_slash]
+[hide]
+[move] still
+NARRATOR (neutral, idle): He opens the cut in the canvas and looks inside.
+[sfx] hit_soft
+[plate dy_boots_row]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Boots. Coats. Axes. Food. Everything they needed to survive.
+[plate dy_flask]
+[hide]
+[move] still
+NARRATOR (neutral, idle): There is even a flask of alcohol.
+[plate dy_searchers_look]
+[hide]
+[move] still
+NARRATOR (neutral, idle): The searchers look at each other. Why would anyone leave all this behind?
+[plate dy_footprints_line]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Then they follow the footprints.
+[plate dy_tracks_walking]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Eight or nine sets of tracks, close together, in an orderly line.
+[sfx] hit
+[plate dy_not_running]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Here is the strange part. They were not running. They were walking.
+[plate dy_tracks_vanish]
+[hide]
+[move] still
+NARRATOR (neutral, idle): After about five hundred metres, the tracks disappear under fresh snow.
+[plate dy_toward_forest]
+[hide]
+[move] still
+NARRATOR (neutral, idle): But they lead toward the forest. One and a half kilometres below.
+# ============================================ Chapter 5: The cedar tree
+[plate dy_cedar_wide]
+[hide]
+[move] still
+NARRATOR (neutral, idle): At the edge of the forest stands a huge old cedar tree.
+[plate dy_fire_remains]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Under it, the searchers find the remains of a small fire.
+[sfx] hit_soft
+[plate dy_two_friends]
+[hide]
+[move] still
+NARRATOR (neutral, idle): And two of the hikers. Yuri Doroshenko and Georgiy Krivonischenko.
+[plate dy_underwear]
+[hide]
+[move] still
+NARRATOR (neutral, idle): They are wearing only their underwear.
+[plate dy_branches_broken]
+[hide]
+[move] still
+NARRATOR (neutral, idle): The cedar's branches are broken off, up to five metres high.
+[plate dy_climb_look]
+[hide]
+[move] still
+NARRATOR (neutral, idle): As if someone climbed it, desperately, to look back toward the tent.
+[plate dy_fire_burning]
+[hide]
+[move] still
+NARRATOR (neutral, idle): The fire had burned for perhaps an hour and a half. Then it went out.
+[sfx] rumble
+[plate dy_three_slope]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Then, between the cedar and the tent, they find three more.
+[plate dy_igor_branch]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Igor Dyatlov. Three hundred metres from the cedar. One hand raised, holding a branch.
+[plate dy_zina_slope]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Zina Kolmogorova. Six hundred and thirty metres. Still facing the tent.
+[plate dy_rustem]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Rustem Slobodin. In between. A crack in his skull.
+[sfx] hit
+[plate dy_facing_tent]
+[hide]
+[move] still
+NARRATOR (neutral, idle): All three had died facing the tent. They were trying to go back.
+[plate dy_hypothermia]
+[hide]
+[move] still
+NARRATOR (neutral, idle): The doctors said all five died of the cold.
+[plate dy_four_missing]
+[hide]
+[move] still
+NARRATOR (neutral, idle): But four people were still missing.
+# ============================================ Chapter 6: The ravine
+[plate dy_spring_melt]
+[hide]
+[move] still
+NARRATOR (neutral, idle): The search goes on for months. Spring comes. The snow begins to melt.
+[plate dy_probes]
+[hide]
+[move] still
+NARRATOR (neutral, idle): The searchers push long metal poles into the snow, metre by metre.
+[sfx] hit_soft
+[plate dy_den]
+[hide]
+[move] still
+NARRATOR (neutral, idle): In a ravine, under four metres of snow, they find a floor of branches.
+[plate dy_den_clothes]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Someone built a shelter here. They laid out clothes on it.
+[sfx] rumble
+[plate dy_may_fourth]
+[hide]
+[move] still
+NARRATOR (neutral, idle): On May the fourth, nearby, in the stream, they find the last four.
+[plate dy_four_names]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Lyuda Dubinina. Semyon Zolotaryov. Nikolai Thibeaux-Brignolles. Alexander Kolevatov.
+[plate dy_clothes_cut]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Some of them are wearing their dead friends' clothes. Cut off, and taken.
+[plate dy_lyuda_foot]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Lyuda's foot is wrapped in a piece of Georgiy's trousers.
+[sfx] hit
+[plate dy_injuries_doctor]
+[hide]
+[move] still
+NARRATOR (neutral, idle): And this time, the doctor finds terrible injuries.
+[plate dy_ribs]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Lyuda and Semyon have crushed chests. Many ribs broken.
+[plate dy_skull]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Nikolai's skull is fractured.
+[sfx] hit
+[plate dy_car_crash]
+[hide]
+[move] still
+NARRATOR (neutral, idle): The doctor said the force was like being hit by a car.
+[sfx] hit
+[plate dy_no_bruises]
+[hide]
+[move] still
+NARRATOR (neutral, idle): But on the outside, there were almost no wounds at all.
+[sfx] rumble
+[plate dy_tongue]
+[hide]
+[move] still
+NARRATOR (neutral, idle): And Lyuda's tongue was missing. Her eyes too.
+[plate dy_orange_skin]
+[hide]
+[move] still
+NARRATOR (neutral, idle): The searchers said the bodies had a strange orange-brown colour.
+[plate dy_geiger]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Then a test showed radiation on some of their clothing.
+[plate dy_camera_neck]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Semyon was found with a camera still around his neck.
+[sfx] hit_soft
+[plate dy_lights_sky]
+[hide]
+[move] still
+NARRATOR (neutral, idle): And people in the region reported strange orange lights in the night sky.
+# ============================================ Chapter 7: Case closed
+[plate dy_ivanov_office]
+[hide]
+[move] still
+NARRATOR (neutral, idle): The investigator, Lev Ivanov, works for three months.
+[sfx] hit
+[plate dy_verdict]
+[hide]
+[move] still
+NARRATOR (neutral, idle): In May, he closes the case. The cause of death: a compelling natural force.
+[plate dy_archive]
+[hide]
+[move] still
+NARRATOR (neutral, idle): The files are locked away in a secret archive.
+[plate dy_area_closed]
+[hide]
+[move] still
+NARRATOR (neutral, idle): And for three years, the area is closed to hikers.
+[plate dy_ivanov_1990]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Thirty years later, Ivanov admits he was ordered to drop the strangest parts.
+[plate dy_ivanov_lights]
+[hide]
+[move] still
+NARRATOR (neutral, idle): He said he believed the lights in the sky had something to do with it.
+[sfx] swell
+[plate dy_stay]
+[hide]
+[move] still
+NARRATOR (neutral, idle): So what really happened that night?
+[plate dy_theory_wall]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Here is every theory. And then, the answer scientists found.
+# ============================================ Chapter 8: The theories
+[plate dy_mansi]
+[hide]
+[move] still
+NARRATOR (neutral, idle): First suspects: the Mansi, the local hunters. Maybe the hikers entered sacred ground.
+[plate dy_mansi_cleared]
+[hide]
+[move] still
+NARRATOR (neutral, idle): But there were no other footprints. Nothing was stolen. The Mansi were cleared.
+[plate dy_yeti_joke]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Then the Yeti. The hikers joked about snowmen that very night.
+[plate dy_yeti_no]
+[hide]
+[move] still
+NARRATOR (neutral, idle): But there were no strange tracks. No claws. Nothing.
+[plate dy_rocket_reason]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Many believe it was a secret military test.
+[plate dy_rocket]
+[hide]
+[move] still
+NARRATOR (neutral, idle): A rocket, or a weapon, falling from the sky.
+[plate dy_lights_sky]
+[hide]
+[move] still
+NARRATOR (neutral, idle): It could explain the orange lights, the radiation, and the secrecy.
+[plate dy_radiation_reason]
+[hide]
+[move] still
+NARRATOR (neutral, idle): But Georgiy had once worked at a secret nuclear plant.
+[plate dy_geiger]
+[hide]
+[move] still
+NARRATOR (neutral, idle): The traces on the clothes may simply have come from there.
+[plate dy_semyon_shadow]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Some say Semyon was a secret agent.
+[plate dy_spy]
+[hide]
+[move] still
+NARRATOR (neutral, idle): And the trip was cover for a meeting that went wrong.
+[plate dy_ear_listen]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Others say it was sound.
+[plate dy_infrasound]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Wind over the mountain, making a low hum you cannot hear, only feel.
+[plate dy_panic]
+[hide]
+[move] still
+NARRATOR (neutral, idle): A hum that fills you with pure terror.
+[plate dy_question_mark]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Enough to make you cut your way out.
+[plate dy_avalanche_idea]
+[hide]
+[move] still
+NARRATOR (neutral, idle): And then, the simplest idea. An avalanche.
+[plate dy_experts_laugh]
+[hide]
+[move] still
+NARRATOR (neutral, idle): But for decades, people laughed at it.
+[plate dy_avalanche_doubts]
+[hide]
+[move] still
+NARRATOR (neutral, idle): The slope was too gentle. The tent was still standing.
+[plate dy_why_walk]
+[hide]
+[move] still
+NARRATOR (neutral, idle): And why would the injured walk a kilometre and a half in the dark?
+# ============================================ Chapter 9: The answer
+[plate dy_reopen]
+[hide]
+[move] still
+NARRATOR (neutral, idle): In twenty nineteen, Russia reopened the case.
+[plate dy_reopen_verdict]
+[hide]
+[move] still
+NARRATOR (neutral, idle): In twenty twenty, they announced their answer. A slab avalanche.
+[plate dy_scientists]
+[hide]
+[move] still
+NARRATOR (neutral, idle): And in twenty twenty-one, two scientists in Switzerland showed how it could happen.
+[plate dy_frozen_code]
+[hide]
+[move] still
+NARRATOR (neutral, idle): They used computer code made to animate the snow in the Disney movie Frozen.
+[plate dy_crash_tests]
+[hide]
+[move] still
+NARRATOR (neutral, idle): And data from old car crash tests,
+[plate dy_scientists]
+[hide]
+[move] still
+NARRATOR (neutral, idle): to measure what a block of snow could do to a human body.
+[plate dy_cut_slope]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Here is what they believe happened. Remember the cut in the slope.
+[plate dy_wind_carry]
+[hide]
+[move] still
+NARRATOR (neutral, idle): That night, a fierce wind blew down the mountain, carrying snow.
+[plate dy_snow_piles]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Hour after hour, the snow piled up above the tent.
+[sfx] rumble
+[plate dy_crack]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Until, deep in the night, a block of snow broke loose.
+[sfx] hit
+[plate dy_slab_hit]
+[hide]
+[move] still
+NARRATOR (neutral, idle): A slab. Smaller than a car. But heavy enough to crush.
+[plate dy_woke_dark]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Imagine waking in total darkness, with snow pressing down on you.
+[plate dy_cut_out]
+[hide]
+[move] still
+NARRATOR (neutral, idle): The door is buried. So you take a knife, and you cut your way out.
+[plate dy_fear_more]
+[hide]
+[move] still
+NARRATOR (neutral, idle): And you run from the slope, before more snow comes down.
+[plate dy_plan_return]
+[hide]
+[move] still
+NARRATOR (neutral, idle): You plan to come back for your boots in the morning.
+[plate dy_thermometer]
+[hide]
+[move] still
+NARRATOR (neutral, idle): But it is minus thirty, and the wind is screaming.
+[plate dy_lost_dark]
+[hide]
+[move] still
+NARRATOR (neutral, idle): In the dark, you cannot find the tent again.
+[plate dy_slab_hit]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Some think the injured were hurt in the tent, by the snow.
+[plate dy_ravine_fall]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Others think they fell into the ravine, onto the rocks.
+[plate dy_tongue_answer]
+[hide]
+[move] still
+NARRATOR (neutral, idle): And the missing tongue? Three months in running water. Small animals. Nature.
+[plate dy_heroic]
+[hide]
+[move] still
+NARRATOR (neutral, idle): The prosecutors called it a heroic struggle.
+[plate dy_fire_dying]
+[hide]
+[move] still
+NARRATOR (neutral, idle): There was no panic. But they had no chance.
+[plate dy_not_everyone]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Not everyone believes it. Many families never did.
+[plate dy_still_debated]
+[hide]
+[move] still
+NARRATOR (neutral, idle): The orange lights. The radiation. The secrecy. Some questions were never answered.
+# ============================================ Chapter 10: The tenth man
+[plate dy_yudin_old]
+[hide]
+[move] still
+NARRATOR (neutral, idle): And Yuri Yudin, the man who turned back, lived until twenty thirteen.
+[plate dy_yudin_quote]
+[hide]
+[move] still
+NARRATOR (neutral, idle): He once said, if he could ask God just one question,
+[plate dy_yudin_sky]
+[hide]
+[move] still
+NARRATOR (neutral, idle): it would be this. What really happened to my friends that night?
+[plate dy_pass_named]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Today, that place has a name. Dyatlov Pass.
+[plate dy_memorial_flowers]
+[hide]
+[move] still
+NARRATOR (neutral, idle): People still climb there every year, to leave flowers.
+[sfx] swell
+[plate dy_match_dark]
+[hide]
+[move] still
+NARRATOR (neutral, idle): So now, you decide.
+[plate dy_final_question]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Was it nature, a slab of snow in the dark? Or was it something else?
+[plate dy_comment]
+[hide]
+[move] still
+NARRATOR (neutral, idle): Tell me in the comments. And subscribe, for more stories that were never fully explained.

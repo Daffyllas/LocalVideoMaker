@@ -1,0 +1,41 @@
+# ============================================================
+#  TEST SCRIPT - uses only vocabulary the app currently knows.
+#  Every scene, mood, pose and directive here is valid, so this
+#  should render start to finish with no errors.
+# ============================================================
+
+CAPTIONS: off
+TITLE: The Room Reset
+COVER: WHY YOU | FORGET | INSTANTLY
+VOICE: narrator | clone:voice0
+
+CAST: sam | brown
+
+[scene living]
+NARRATOR: Sam stands up from the sofa with a completely clear purpose in his mind.
+SAM (happy, point): Right. I am going to go and get that thing from the kitchen.
+
+[scene desk]
+NARRATOR: He walks through the doorway, and something quietly deletes the entire plan.
+SAM (dazed, rub): I have absolutely no idea what I came in here for.
+
+[title] THE ROOM | RESET
+
+[diagram brain]
+NARRATOR: Psychologists call this the doorway effect, and it has been measured in real experiments.
+NARRATOR: Your brain treats walking through a door as the end of one scene and the beginning of another.
+
+[scene desk]
+[label] THE CULPRIT
+SAM (shock): So the door stole my thought?
+NARRATOR: The door did not steal anything at all. Your memory simply filed it away as finished business.
+
+[list] THINGS WE ALL DO | Walk into a room and forget why | Open the fridge and just stare | Pick up the phone and forget who | Go upstairs and lose the plot
+
+[scene living]
+NARRATOR: The fix is almost stupid. Go back to where the thought started, and it usually comes back.
+SAM (happy): The sofa remembers what I wanted.
+NARRATOR: The sofa remembers nothing. But the room puts the memory back exactly where you left it.
+
+[end] THE ROOM RESET. | Your brain, doing its best.
+[note] Educational entertainment, not medical advice.

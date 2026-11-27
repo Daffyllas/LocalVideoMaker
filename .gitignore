@@ -1,0 +1,54 @@
+# secrets: never upload API keys
+eleven_key.txt
+eleven_key*
+*.key
+.env
+.env.*
+
+# rendered videos, pictures and work folders (too big for GitHub)
+out/
+plates/
+covers/
+thumbnails/
+samples/
+_stage/
+_text_check/
+_for_friend/
+_to_delete/
+_backup_before_*/
+Claude outputs/
+.cache/
+
+# voices: downloaded models, voice clones and ElevenLabs cache
+voices/
+
+# bundled programs and Python environments
+tools/ffmpeg/
+tools/synfig/
+tools/_synfig_dl/
+tools/voice_env/
+tools/_to_delete/
+__pycache__/
+*.pyc
+
+# media and office files
+*.mp4
+*.mov
+*.mkv
+*.mp3
+*.wav
+*.ogg
+*.flac
+*.m4a
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.ttf
+*.otf
+*.docx
+*.zip
+
+# old backups of source files
+*.before_*

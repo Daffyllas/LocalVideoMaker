@@ -1,0 +1,116 @@
+TITLE: Earth Stops For One Minute
+STYLE: inkline
+FORMAT: 16x9
+CAPTIONS: on
+MUSIC: tense
+VOICE: narrator | voice0
+VOICE: sam | voice1
+VOICE: jo | voice2w
+CAST: sam | stick | short | brown | tan
+CAST: jo | skirt | long | black | olive
+
+[scene living]
+[stage] sam
+[shot] mid
+[hold] sam mug
+NARRATOR: Right now you are moving at one thousand six hundred kilometres an hour.
+[shot] close
+NARRATOR: Sitting still. Coffee in hand. That fast.
+[move] push
+NARRATOR: You do not feel it, because everything around you is moving at exactly the same speed.
+[shot] mid
+[react] sam freeze shock on exactly
+SAM (focused): So what happens if it stops?
+
+[title] EARTH STOPS | FOR ONE MINUTE
+
+[scene living]
+[stage] sam
+[label] SECOND 0
+[fx] shake
+[react] sam falling panic on stops
+NARRATOR: The ground under you stops. You do not.
+[scene street]
+[stage] sam, jo
+[shot] wide
+[react] jo falling shock on east
+NARRATOR: Every person, car and building that is not bolted into bedrock keeps going east.
+[shot] close
+NARRATOR: At the speed of a passenger jet.
+
+[label] SECOND 3
+[scene highway]
+[stage] sam
+[shot] wide
+[move] sweep
+[react] sam collapse dazed on slide
+NARRATOR: You slide, then you fly. So does the bus. So does the road surface, in places.
+[icon] car
+NARRATOR: There is nothing to hold on to, because whatever you grab is leaving too.
+
+[label] SECOND 10
+[scene beach]
+[stage] jo
+[shot] wide
+[react] jo lookup shock on wall
+JO (shock): What is that?
+NARRATOR: The ocean was also doing one thousand six hundred kilometres an hour.
+[move] push
+NARRATOR: It arrives as a wall, and it is not interested in the coastline.
+
+[label] SECOND 20
+[scene field]
+[stage] sam
+[shot] mid
+[fx] shake
+[react] sam hideface panic on wind
+NARRATOR: The air never stopped either. The wind is now faster than anything ever recorded.
+[shot] close
+NARRATOR: Trees do not bend. They leave.
+
+[list] WHAT KEEPS MOVING | You | The ocean | The atmosphere | Every loose thing on Earth
+
+[scene bunker]
+[stage] sam, jo
+[shot] mid
+NARRATOR: Deep underground, on the bedrock, a few people feel only a shove and a long, strange silence.
+[react] sam lookup worried on silence
+SAM (worried): Is it over?
+JO (tired): It has been fifty seconds.
+
+[label] SECOND 60
+[scene bunker night]
+[stage] sam, jo
+[shot] close
+[music off]
+NARRATOR: Then the planet starts turning again.
+[pause] 1.0
+[fx] shake
+[react] jo falling shock on everything
+NARRATOR: And everything that was thrown east is thrown west.
+[shot] wide
+NARRATOR: The water that made it a thousand kilometres inland comes back for the rest.
+
+[scene space]
+[shot] wide
+[music tense]
+NARRATOR: But here is where things get terrifying.
+NARRATOR: A spinning planet cannot just stop. That spin has to go somewhere.
+[icon] question
+NARRATOR: For Earth to freeze for a minute, something the size of a moon would have to take it. And then give it back.
+
+[chart stat] The real numbers | Metres per second 465 | Milliseconds slower each century 2
+[scene living]
+[stage] sam
+[shot] mid
+[hold] sam mug
+NARRATOR: The good news is that nothing can do that.
+[shot] close
+[react] sam chinrub focused on already
+NARRATOR: The strange news is that the Earth is already slowing down. The Moon is doing it, two thousandths of a second every hundred years.
+NARRATOR: Four hundred million years ago a day was about twenty two hours long.
+[move] push
+NARRATOR: Today you have been given an extra second, and you spent it here.
+
+[end] SPIN IT ONCE MORE. | Subscribe for more.
+[note] Educational entertainment. The physics is real; the minute is not.

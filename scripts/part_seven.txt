@@ -1,0 +1,73 @@
+TITLE: Part Seven
+COVER: HE OPENED HIS PHONE | TO SEND ONE TEXT | IT IS NOW 11PM
+FORMAT: 16x9
+STYLE: sketch
+CAPTIONS: pop
+MUSIC: playful
+SOUNDS: on
+NARRATOR BODY: sam
+CAST: sam | stick | short | brown | tan
+CAST: sam | hold:phone
+
+[visual board] PART 7 OF 7
+[item] vid | FRENCH POLISHING | play | 100 | orange
+[item] bar | 00:14 / 41:02 | bar | 12 | teal
+[place] vid | 50 | 42 | 26
+[place] bar | 50 | 78 | 30
+NARRATOR: He opened his phone to send one message to his mum.
+
+[visual off]
+[scene living]
+[stage] sam
+[shots] close | wide on absorbed
+NARRATOR (focused, scroll): Forty seconds later he was absorbed in part seven of a chair restoration.
+
+[visual board] THE REPLY, UNFINISHED
+[item] msg | Hi mum yeah I'll | text | 100 | white
+[item] cur | | bar | 4 | ink
+[place] msg | 50 | 40 | 30
+[place] cur | 74 | 40 | 4
+NARRATOR: The reply to his mum stopped after four words.
+
+[visual cutaway] SANDING THE SEAT
+[item] wood | OAK SEAT | box | 100 | orange
+[item] paper | 120 GRIT | box | 100 | yellow
+[item] dust | | circle | 100 | white
+[place] wood | 50 | 62 | 30
+[place] paper | 30 | 44 | 12
+[place] dust | 50 | 54 | 6
+[animate] paper | x | 70 | 0 | 70
+[animate] dust | opacity | 1 | @dust | 100
+[animate] dust | size | 16 | @dust | 100
+NARRATOR: The grain comes up. There is dust. It is genuinely quite satisfying.
+
+[visual off]
+[scene living]
+[stage] sam
+[comment] woodguy_81 | wrong grit for oak mate | 2.1K
+[shots] mid | close on argument
+NARRATOR (focused, scroll): Then he found an argument in the comments about grit.
+
+[comment] oakfan | 120 is FINE | 340
+NARRATOR (angry, showphone): And he took a side.
+
+[shots] close | mid
+NARRATOR (shock, jawdrop): He does not own a chair.
+
+[notification] MUM | Did you see my message?
+[shots] mid | close on mum
+NARRATOR (awkward, scroll): His mum asked again.
+
+[visual board] THE VARNISH GOES ON
+[item] seat | OAK SEAT | box | 100 | orange
+[item] gloss | GLOSS | box | 100 | yellow
+[item] brush | | bar | 100 | ink
+[place] seat | 50 | 58 | 30
+[place] gloss | 50 | 58 | 30
+[place] brush | 18 | 44 | 8
+[animate] gloss | reveal | 1 | @varnish | 95
+[animate] brush | x | 82 | 0 | 95
+NARRATOR: He dismissed it, because the varnish was finally going on.
+
+[visual off]
+[end] PART 8 IS OUT FRIDAY | he will watch that too

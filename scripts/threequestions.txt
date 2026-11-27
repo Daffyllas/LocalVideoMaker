@@ -1,0 +1,81 @@
+# ============================================================
+#  THREE QUESTIONS ALMOST EVERYONE GETS WRONG
+#  A quiz. It talks to the viewer and makes them answer.
+#  The pauses are the point - that is the thinking time.
+# ============================================================
+
+STYLE: pixel
+FORMAT: both
+CAPTIONS: pop
+TITLE: Three Questions Almost Everyone Gets Wrong
+COVER: 3 QUESTIONS | ALMOST EVERYONE | GETS THEM WRONG
+COVER LAYOUT: face:shock | cut:on | glow:yellow | bgfx:#12163a | shadow:on | punch:1.2
+
+CAST: max | stick | short | black | tan
+
+[title] THREE QUESTIONS | ALMOST EVERYONE GETS WRONG
+
+[scene desk]
+NARRATOR: Three questions. Answer them out loud, before I do.
+NARRATOR (wired): Harvard students average one and a half out of three. Let's see.
+
+[label] QUESTION ONE
+[list] QUESTION ONE | A bat and a ball cost one dollar ten | The bat costs one dollar more than the ball | How much is the ball?
+[diagram meter] THINKING | 100 | 0
+NARRATOR: You have ten seconds.
+[pause] 1.4
+
+[scene desk]
+MAX (happy): Ten cents. Come on, that is easy.
+NARRATOR (dazed): That is what almost everybody says. It is also wrong.
+NARRATOR: If the ball were ten cents, the bat would be a dollar ten, and together they would come to one dollar twenty.
+[list] THE ANSWER | The ball is 5 cents | The bat is 1 dollar 5 | Together, 1 dollar 10
+
+[scene desk]
+MAX (shock): Wait. Say that again.
+NARRATOR: Your brain did not do the sum. It heard a dollar ten and a dollar, and handed you the ten.
+
+[label] QUESTION TWO
+[list] QUESTION TWO | Five machines take five minutes | to make five widgets | How long do 100 machines take to make 100 widgets?
+[diagram meter] THINKING | 100 | 0
+NARRATOR: Ten seconds. Careful this time.
+[pause] 1.4
+
+[scene desk]
+MAX (wired): A hundred minutes. Obviously.
+NARRATOR (sad): No.
+NARRATOR: Each machine makes one widget in five minutes. That is true whether there are five of them or a hundred.
+[list] THE ANSWER | 1 machine, 1 widget, 5 minutes | 100 machines, 100 widgets | Still 5 minutes
+
+[scene desk]
+MAX (angry): That is a trick.
+NARRATOR: It is not a trick. You just recognised a pattern instead of reading the question.
+
+[label] QUESTION THREE
+[list] QUESTION THREE | Lily pads on a lake double every day | It takes 48 days to cover the whole lake | How long to cover half of it?
+[diagram meter] THINKING | 100 | 0
+NARRATOR: Last one. Ten seconds.
+[pause] 1.6
+
+[scene desk]
+MAX (dazed, rub): Twenty four days. Half the time, half the lake.
+NARRATOR: They double. So the day before the lake is full, it is exactly half full.
+[list] THE ANSWER | Day 48, the lake is full | It doubled overnight | So on day 47, half
+
+[scene desk]
+MAX (exhausted, slump): I got none of them.
+NARRATOR (happy): You are in excellent company.
+[list] AVERAGE SCORE OUT OF 3 | MIT: 2.18 | Princeton: 1.63 | Carnegie Mellon: 1.51 | Harvard: 1.43
+
+[scene desk]
+NARRATOR: This is the Cognitive Reflection Test. Shane Frederick built it in 2005.
+NARRATOR (wired): And it does not measure how clever you are.
+[pause] 0.8
+NARRATOR: Every question has an answer that arrives instantly and feels right. Scoring well means noticing that feeling and checking anyway.
+
+[scene desk]
+MAX (shock, point): So it measures whether I stop.
+NARRATOR: It measures whether you stop.
+
+[end] HOW MANY DID YOU GET? | Say it in the comments.
+[note] The Cognitive Reflection Test, Shane Frederick, 2005.

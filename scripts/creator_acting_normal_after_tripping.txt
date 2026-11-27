@@ -1,0 +1,35 @@
+TITLE: Acting Normal
+COVER: NOBODY SAW THAT | RIGHT?
+FORMAT: 9x16
+STYLE: pastel
+CAPTIONS: none
+CAST: mia | skirt | long | brown | tan
+MUSIC: playful
+
+[scene street]
+[stage] mia
+[hold] mia phone
+[look] mia phone
+MIA (rush, happy):
+
+[sfx] thud
+[fx] shake
+MIA (collapse, shock):
+
+[pause] 0.7
+
+[look] mia left
+MIA (peek, awkward):
+
+[look] mia right
+MIA (peek, sus):
+
+[crowd] 8
+MIA (freeze, embarrassed):
+
+[crowd] 0
+[hold] mia none
+[look] mia camera
+MIA (vogue, smug):
+
+[end] NOBODY SAW THAT | nobody saw that

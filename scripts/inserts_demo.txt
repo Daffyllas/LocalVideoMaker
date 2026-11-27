@@ -1,0 +1,49 @@
+TITLE: Part Seven Of Seven
+COVER: HE OPENED HIS PHONE | TO SEND ONE TEXT | IT IS NOW ELEVEN PM
+FORMAT: 16x9
+STYLE: sketch
+CAPTIONS: pop
+MUSIC: playful
+SOUNDS: on
+NARRATOR BODY: sam
+CAST: sam | stick | short | brown | tan
+
+[scene living]
+[stage] sam
+[prop] hd | hand | 30 | 122 | 50 | front
+[prop] ph | screen | 27 | 97 | 32 | 80
+[screen] ph | PART 7 OF 7 | FRENCH POLISHING | 41:02 | phone | play
+[shots] close on ph | mid
+NARRATOR (focused, scroll): He opened his phone to send one message to his mum.
+
+[scene living]
+[stage] sam
+[prop] hd | hand | 30 | 122 | 50 | front
+[prop] ph | screen | 27 | 97 | 32 | 80
+[screen] ph | To Mum | Hi mum yeah I'll | phone
+[shots] close on ph | close
+NARRATOR (awkward, scroll): The reply stopped after four words.
+
+[scene living]
+[stage] sam
+[prop] ph | screen | 27 | 97 | 32 | 80
+[screen] ph | woodguy_81 | wrong grit for oak | oakfan | 120 is FINE | 2.1K replies | phone
+[shots] close on ph | mid on argument
+NARRATOR (angry, showphone): He found an argument about sandpaper and he took a side.
+
+[scene living]
+[stage] sam
+[prop] mon | screen | 79 | 90 | 30
+[screen] mon | HOW TO SAND OAK | 2:14:09 | play
+[shots] mid | close on mon
+NARRATOR (tired, gaming): By midnight it had moved to the big screen.
+
+[scene living]
+[stage] sam
+[prop] cup | cup | 78 | 92 | 14 | front
+[watch] sam cup
+[react] sam facepalm exhausted on cold
+[shots] mid | close on cup
+NARRATOR (neutral, sit): His tea went cold at some point around part four.
+
+[end] PART 8 IS OUT FRIDAY | he will watch that too

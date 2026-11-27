@@ -1,0 +1,103 @@
+# =====================================================
+#  SOME ASSEMBLY REQUIRED  -  a two-hander, about 2 min
+#  Sam = you.  Mia = your wife.  Swap the names freely.
+# =====================================================
+
+STYLE: pastel
+FORMAT: 9x16
+TITLE: Some Assembly Required
+COVER: 47 SCREWS | ONE MARRIAGE | ZERO SURVIVORS
+CAPTIONS: off
+
+CAST: sam | heavy | short | brown | tan | beard
+CAST: mia | skirt | long | black | olive | glasses
+
+[title] SOME ASSEMBLY | REQUIRED
+
+[scene living]
+[sfx] thud
+NARRATOR: The box said twenty minutes.
+The box lied.
+
+SAM (happy): Twenty minutes. I own a screwdriver.
+MIA: You own a screwdriver.
+SAM (happy): I own a screwdriver, Mia.
+
+[label] MINUTE 4
+SAM (dazed): There are no words in this manual.
+There is only a small smiling man.
+MIA: What is he doing?
+SAM: He is holding two planks and he is loving it.
+
+[list] THE ENTIRE MANUAL | 1. A plank | 2. Two planks | 3. The smiling man | 4. Screaming | 5. A wardrobe
+
+[scene living]
+MIA: Step three is just his face.
+SAM (strain): I know.
+MIA: He's winking.
+SAM (angry): I KNOW.
+
+[label] MINUTE 20
+[diagram meter] CONFIDENCE
+NARRATOR: Confidence: high. This is the last time we will see it.
+
+[scene living]
+SAM (strain, slump): Bag A has twelve screws.
+Step two needs fourteen.
+MIA: So where are the other two?
+SAM (dazed): Sweden. With him. With the man.
+
+[label] HOUR 2
+SAM (happy, sit): I have built it. The whole thing. Alone.
+MIA: The back panel is facing the room.
+SAM (shut): No.
+MIA: The nice wood is facing the wall.
+SAM (shut): It's a design choice.
+MIA: For the wall?
+SAM (strain): The wall has been through a lot with me.
+
+[sfx] boom
+[label] HOUR 3
+NARRATOR: He took it apart. All of it. Every screw.
+[diagram clockface]
+NARRATOR: Somewhere in there, he stopped talking.
+
+[scene living]
+SAM (exhausted, collapse): I'm going to lie here for a bit.
+MIA (happy): Want me to read you the instructions?
+SAM (shut): There are no instructions. There is a comic strip about a man who is winning.
+
+[label] HOUR 4
+[sfx] ding
+SAM (wired): DONE. It's done. It's a wardrobe. I made a wardrobe.
+MIA (happy): It's beautiful.
+SAM (happy): We did it.
+MIA: Now we stand it up.
+SAM: It is up.
+MIA: Sam. It's lying on the floor.
+
+[pause] 0.8
+NARRATOR: The wardrobe was two metres forty.
+[sfx] thud
+NARRATOR: The ceiling was two metres thirty.
+
+SAM (dazed): So we build it in the garden.
+MIA: And then bring it in through what?
+SAM (panic): The door. It's the door, isn't it.
+MIA: Measure the door, Sam.
+SAM (panic, pose:panic): DON'T SAY THAT.
+
+[scene field]
+NARRATOR: They did not bring it in through the door.
+[note] The wardrobe lives outside now. It has a cover. It gets more sun than either of them.
+
+[scene living]
+MIA: There's also one screw left over.
+SAM (exhausted, collapse): That's a spare. There's always a spare.
+MIA: It's labelled "load bearing".
+
+[sfx] boom
+[pause] 0.6
+SAM (shut, collapse): Get the screwdriver.
+
+[end] SOME ASSEMBLY | required. forever.

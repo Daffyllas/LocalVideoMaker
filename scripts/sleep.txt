@@ -1,0 +1,886 @@
+TITLE: How Did Ancient Humans Sleep?
+PLATES: sleep
+COVER: HOW DID CAVEMEN | SLEEP AT NIGHT? | (it's not what you think)
+FORMAT: 16x9
+STYLE: inkline
+CAMERA: off
+COLOUR: vivid
+CAPTIONS: off
+MUSIC: thinking
+SOUNDS: on
+VOICE: narrator | eleven:Eric
+PACE: 0.95
+CAST: grug | stick | short | black | pale | loincloth
+CAST: una | skirt | long | black | pale | gatherer
+CAST: bo | stick | curly | brown | pale | hides | beard
+CAST: kid | child | short | black | pale | loincloth
+CAST: gramps | stick | short | grey | pale | hides | beard
+CAST: nea | stick | short | black | pale | furs | huge | beard | height:0.9
+CAST: ra | stick | short | black | bronze | egyptian
+CAST: ea | stick | short | black | olive | sumerian | beard
+CAST: doc | stick | short | brown | pale | labcoat | glasses
+CAST: ada | skirt | bun | grey | pale | labcoat
+CAST: indy | stick | short | brown | tan | explorer
+# "How Did Ancient Humans Sleep?" - storyteller cut, same voice and mood as
+# pleasure_story.txt: calm, second person, short sentences, no contractions,
+# a yes/no question in the hook answered at the end, "why does that matter?",
+# one reality check, a mid-video subscribe. ONE SENTENCE PER BEAT.
+# Facts (checked): Border Cave grass bedding ~200,000 yrs, ash layer under the
+# grass against crawling insects, camphor-bush leaves, old bedding burned
+# (Wadley et al., Science 2020); Sibudu bedding ~77,000 yrs, sedges + leaves of
+# Cryptocarya woodii (insecticidal), burned to clean (Wadley et al. 2011);
+# Hadza: 33 adults, 20 days, all asleep together for only 18 minutes (Samson et
+# al. 2017, sentinel hypothesis; older = early risers, younger = late);
+# Hadza/San/Tsimane: ~6.4 h a night, asleep ~3.3 h after sunset, wake before
+# dawn, sleep timed by falling temperature, San and Tsimane have no word for
+# insomnia (Yetish et al., Current Biology 2015); humans sleep least of the
+# primates but with the largest share of REM (Samson & Nunn 2015), owl monkeys
+# ~17 h; chimpanzees build a new tree nest every night; mammoth-bone huts at
+# Mezhyrich, Ukraine ~15,000 yrs; hibernation idea for Sima de los Huesos
+# (Bartsiokas & Arsuaga 2020) - disputed; stone headrests in early
+# Mesopotamia; Tutankhamun buried with several headrests.
+# Added: all great apes build nests; Lucy (A. afarensis) curved finger bones,
+# fall-from-a-tree death proposed (Kappelman et al., Nature 2016) - disputed;
+# Wonderwerk Cave burnt bone and plant ash ~1 million yrs (Berna et al. 2012);
+# hunter-gatherer infants co-sleep with mothers; 'first and second sleep' in
+# old European writings (Ekirch 2001), not found in the Hadza/San/Tsimane
+# (Yetish 2015); Herodotus Histories 2.95: marsh fishermen sleep under their
+# nets, mosquitoes bite through clothes but not the net, upriver people sleep
+# in towers; Egyptian dream book (Papyrus Chester Beatty III, ~1275 BC):
+# eating crocodile flesh = good, becoming an official.
+# ============================================ cold open
+[scene field]
+[plate s_savanna_dusk]
+[stage] grug
+[do] grug nightfall
+[shot] far
+[move] still
+NARRATOR (neutral): Imagine it is fifty thousand years ago, and the sun has just gone down.
+[do] grug nowalls
+[shot] wide
+[move] still
+NARRATOR (neutral): There are no walls. No door. No lock.
+[scene field night]
+[plate s_savanna_night]
+[stage] grug
+[do] grug bigcats
+[shot] wide
+[move] still
+NARRATOR (neutral): Out there in the dark, lions, hyenas and leopards are just waking up.
+[do] grug yawnsleep
+[shot] mid
+[move] still
+NARRATOR (neutral): And you have to close your eyes.
+[do] grug curlshiver
+[shot] wide
+[move] still
+NARRATOR (neutral): Every night, for hundreds of thousands of years, our ancestors had to do something very dangerous.
+[do] grug curlshiver sleep@asleep
+[shot] mid
+[move] still
+NARRATOR (neutral): They had to fall asleep.
+[scene cave night]
+[plate pl_cave_fire]
+[stage] grug
+[pop question above]
+[do] grug shrug
+[shot] mid
+[move] still
+NARRATOR (neutral): So how did they survive it?
+[do] grug curlshiver
+[shot] wide
+[move] still
+NARRATOR (neutral): We picture them curled up on the bare ground, shivering until morning.
+[pop cross above]
+[do] grug shrug
+[shot] close
+[move] still
+NARRATOR (neutral): That picture is wrong.
+[scene cave]
+[plate s_border_cave]
+[stage] grug
+[do] grug grassbed leafbed@bug watchfire@watch
+[shot] wide
+[move] still
+NARRATOR (neutral): They built beds. They used bug spray. They took turns keeping watch.
+[scene living night]
+[plate s_bedroom_night]
+[stage] grug
+[do] grug phonebed
+[shot] wide
+[move] still
+NARRATOR (neutral): And the way they slept may explain why you cannot sleep tonight.
+[title] HOW DID ANCIENT HUMANS | SLEEP AT NIGHT?
+[scene cave night]
+[plate pl_cave_fire]
+[stage] grug
+[pop question above]
+[do] grug shrug
+[shot] mid
+[move] still
+NARRATOR (neutral): So what really happened, every night, after dark?
+[scene cave night]
+[plate pl_cave_slab]
+[stage] grug
+[do] grug pointup readcomments@comments
+[shot] mid
+[move] still
+NARRATOR (neutral): But first, give me a quick yes or no in the comments.
+[pop question above]
+[do] grug shrug sleep@caveman
+[shot] wide
+[move] still
+NARRATOR (neutral): Do you sleep better than a caveman?
+[do] grug pointup proud@end
+[shot] mid
+[move] still
+NARRATOR (neutral): Hold on to that answer. I am coming back to it at the very end.
+# ============================================ in the trees
+[scene forest]
+[plate s_forest_dusk]
+[stage] grug
+[label] IN THE TREES
+[do] grug gaze treedoze@trees
+[shot] far
+[move] still
+NARRATOR (neutral): Let us start at the very beginning, before the ground. In the trees.
+[do] grug chimpnest
+[shot] wide
+[move] still
+NARRATOR (neutral): Every evening, a chimpanzee climbs into a tree and builds a fresh bed.
+[do] grug chimpnest
+[shot] mid
+[move] still
+NARRATOR (neutral): It bends the branches into a springy platform, and lines it with leaves.
+[pop clock left]
+[do] grug chimpnest monkeysleep@night
+[shot] wide
+[move] still
+NARRATOR (neutral): It takes only a few minutes, and it does it every single night.
+[do] grug pointup grassbed@beds
+[shot] far
+[move] still
+NARRATOR (neutral): In fact, chimpanzees, bonobos, gorillas and orangutans all build beds like this.
+[scene field night]
+[plate s_savanna_night]
+[stage] grug
+[do] grug bigcats
+[shot] wide
+[move] still
+NARRATOR (neutral): Our earliest ancestors were small, and at night the ground belonged to big cats.
+[do] grug treedoze
+[shot] wide
+[move] still
+NARRATOR (neutral): So many scientists think they slept the same way, up in the branches, out of reach.
+[scene cave]
+[plate pl_dig]
+[stage] indy
+[do] indy lucybones
+[shot] wide
+[move] still
+NARRATOR (neutral): The bones of a famous early ancestor called Lucy have long, curved fingers.
+[do] indy lucybones
+[shot] mid
+[move] still
+NARRATOR (neutral): Fingers made for gripping branches.
+[scene forest]
+[plate s_forest_dusk]
+[stage] grug
+[pop question above]
+[do] grug treedoze
+[shot] mid
+[move] still
+NARRATOR (neutral): Why does that matter?
+[do] grug treedoze
+[shot] wide
+[move] still
+NARRATOR (neutral): Because a branch is a terrible place for deep sleep.
+[do] grug treeroll
+[shot] wide
+[move] still
+NARRATOR (neutral): Roll over too far, and you fall.
+[scene forest]
+[plate s_forest_dusk]
+[stage] grug
+[cue] three | label ~3.2 MILLION YEARS AGO
+[do] grug treedoze treeroll@died
+[shot] wide
+[move] still
+NARRATOR (neutral): Some scientists think that is exactly how Lucy died, more than three million years ago.
+[scene cave]
+[plate pl_dig]
+[stage] indy
+[do] indy lucybones shrug@agrees
+[shot] wide
+[move] still
+NARRATOR (neutral): Not everyone agrees. But a night in the branches was never safe.
+[scene forest]
+[plate s_forest_dusk]
+[stage] grug
+[do] grug treedoze
+[shot] mid
+[move] still
+NARRATOR (neutral): So the sleep stayed light and short. Always half awake.
+# ============================================ fire
+[scene field night]
+[plate s_savanna_night]
+[stage] grug
+[label] FIRE
+[do] grug firesleep
+[shot] wide
+[move] still
+NARRATOR (neutral): Then something changed everything. Fire.
+[scene cave]
+[plate s_border_cave]
+[stage] indy
+[cue] million | label ~1,000,000 YEARS AGO
+[do] indy dig_ash
+[shot] wide
+[move] still
+NARRATOR (neutral): Burnt bones and plant ash in a South African cave suggest our ancestors were using fire about a million years ago.
+[scene field night]
+[plate s_savanna_night]
+[stage] grug
+[do] grug watchfire
+[shot] wide
+[move] still
+NARRATOR (neutral): Once our ancestors could keep a fire burning all night, the ground became a different place.
+[do] grug curlshiver firesleep@warm
+[shot] mid
+[move] still
+NARRATOR (neutral): Fire kept them warm.
+[do] grug firesleep
+[shot] wide
+[move] still
+NARRATOR (neutral): It drove the biting insects away with its smoke.
+[do] grug watchfire
+[shot] far
+[move] still
+NARRATOR (neutral): And most animals will not walk into the light of the flames.
+[do] grug stokefire
+[shot] wide
+[move] still
+NARRATOR (neutral): But a fire does not burn all night on its own.
+[do] grug sleep stokefire@wake
+[shot] mid
+[move] still
+NARRATOR (neutral): Somebody had to wake up, again and again, and feed it.
+[do] grug stokefire pointup@mind
+[shot] wide
+[move] still
+NARRATOR (neutral): Keep that in mind. It comes back later.
+[do] grug climbdown
+[shot] wide
+[move] still
+NARRATOR (neutral): Some researchers think this is when humans came down from the trees for good.
+[do] grug firesleep dreamsleep@dream
+[shot] mid
+[move] still
+NARRATOR (neutral): And on the ground, you can stretch out. You can sleep deeper. You can dream.
+[do] grug dreamsleep
+[shot] wide
+[move] still
+NARRATOR (neutral): Here is the part that gets me.
+[chart bars] Hours asleep a day | Owl monkey 17 | Human 7
+[scene forest]
+[plate s_forest_dusk]
+[stage] grug
+[cue] seventeen | label UP TO 17 HOURS A DAY
+[do] grug monkeysleep
+[shot] wide
+[move] still
+NARRATOR (neutral): Some monkeys sleep up to seventeen hours a day. Humans sleep less than almost any other primate.
+[scene field night]
+[plate s_savanna_night]
+[stage] grug
+[world] off
+[do] grug dreamsleep
+[shot] mid
+[move] still
+NARRATOR (neutral): But we spend more of our sleep dreaming than any of them.
+[do] grug wakeearly dreamsleep@Deeper bedsleep@brain
+[shot] wide
+[move] still
+NARRATOR (neutral): Shorter nights. Deeper dreams. A brain built for sleeping on the ground.
+# ============================================ the oldest beds
+[scene cave]
+[plate s_border_cave]
+[stage] grug
+[label] THE OLDEST BEDS
+[do] grug curlshiver grassbed@beds
+[shot] wide
+[move] still
+NARRATOR (neutral): So did they just lie in the dirt? No. They made beds.
+[scene cave]
+[plate s_border_cave]
+[stage] indy
+[do] indy dig_bed
+[shot] wide
+[move] still
+NARRATOR (neutral): In Border Cave, in South Africa, archaeologists found the oldest beds ever discovered.
+[cue] two | label ~200,000 YEARS OLD
+[do] indy dig_bed proud@years
+[shot] mid
+[move] still
+NARRATOR (neutral): They are about two hundred thousand years old.
+[scene cave]
+[plate s_border_cave]
+[stage] grug
+[do] grug grassbed
+[shot] wide
+[move] still
+NARRATOR (neutral): They were bundles of grass, laid out near the back of the cave, close to the fire.
+[do] grug ashlayer
+[shot] mid
+[move] still
+NARRATOR (neutral): And underneath the grass, there was a layer of ash.
+[do] grug ashlayer
+[shot] close
+[move] still
+NARRATOR (neutral): Why ash? Because crawling insects struggle to move through fine powder.
+[do] grug ashlayer bedsleep@pest
+[shot] wide
+[move] still
+NARRATOR (neutral): It was a barrier. Ancient pest control.
+[scene riverbank]
+[plate s_sibudu]
+[stage] una
+[cue] seventy | label ~77,000 YEARS OLD
+[do] una leafbed
+[shot] far
+[move] still
+NARRATOR (neutral): In another South African cave called Sibudu, there are beds about seventy-seven thousand years old.
+[do] una grassbed leafbed@leaves
+[shot] wide
+[move] still
+NARRATOR (neutral): They were made of soft reeds, and the leaves of a wild laurel tree.
+[do] una leafbed
+[shot] mid
+[move] still
+NARRATOR (neutral): Those leaves contain natural chemicals that kill mosquitoes.
+[do] una bedsleep
+[shot] wide
+[move] still
+NARRATOR (neutral): They were sleeping on insect repellent.
+[do] una dirtybed
+[shot] mid
+[move] still
+NARRATOR (neutral): And when a bed got old and dirty, they did not wash it.
+[do] una burnbed grassbed@new
+[shot] wide
+[move] still
+NARRATOR (neutral): They set it on fire, cleared the floor, and laid down a new one.
+[do] una bedsleep
+[shot] mid
+[move] still
+NARRATOR (neutral): A fresh mattress, again and again, for thousands of years.
+# ============================================ the night watch
+[scene campsite night]
+[plate s_hadza_camp]
+[stage] bo
+[do] bo lionprowl
+[shot] wide
+[move] still
+NARRATOR (neutral): But a soft bed does not stop a hungry lion.
+[stage] bo, una
+[pop question above]
+[do] bo bedsleep
+[do] una bedsleep
+[shot] far
+[move] still
+NARRATOR (neutral): So how did a whole group stay safe?
+[scene lab]
+[plate pl_lab]
+[stage] doc
+[label] THE NIGHT WATCH
+[do] doc campboard
+[shot] wide
+[move] still
+NARRATOR (neutral): Scientists studied the Hadza, hunter-gatherers in Tanzania who still sleep in small camps.
+[scene campsite night]
+[plate s_hadza_camp]
+[stage] bo, una
+[cue] thirty | label 33 PEOPLE - 20 NIGHTS
+[do] bo trackersleep
+[do] una trackersleep
+[shot] wide
+[move] still
+NARRATOR (neutral): They tracked thirty-three adults for twenty nights.
+[scene campsite night]
+[plate s_hadza_camp]
+[stage] gramps, bo, una, kid
+[cue] eighteen | label 18 MINUTES
+[do] gramps bedsleep
+[do] bo bedsleep
+[do] una bedsleep
+[do] kid bedsleep
+[shot] far
+[move] still
+NARRATOR (neutral): And in all that time, everyone was asleep at the same moment for just eighteen minutes.
+[pop clock above]
+[do] gramps bedsleep
+[do] bo trackersleep
+[do] una trackersleep
+[do] kid bedsleep
+[shot] wide
+[move] still
+NARRATOR (neutral): Eighteen minutes, in twenty nights.
+[do] gramps bedsleep
+[do] bo watchfire
+[do] una bedsleep
+[do] kid bedsleep
+[shot] wide
+[move] still
+NARRATOR (neutral): The rest of the time, somebody was always awake, or only lightly asleep.
+[do] gramps bedsleep
+[do] bo shrug
+[do] una bedsleep
+[do] kid bedsleep
+[shot] mid
+[move] still
+NARRATOR (neutral): And nobody planned it.
+[stage] gramps
+[do] gramps wakeearly
+[shot] wide
+[move] still
+NARRATOR (neutral): The older people went to bed early, and woke up before dawn.
+[stage] bo, una
+[do] bo latefire
+[do] una latefire
+[shot] wide
+[move] still
+NARRATOR (neutral): The younger ones stayed up late by the fire.
+[do] bo stokefire
+[do] una latefire
+[shot] mid
+[move] still
+NARRATOR (neutral): And the fire was never left alone.
+[stage] gramps, bo, una, kid
+[do] gramps wakeearly
+[do] bo latefire
+[do] una bedsleep
+[do] kid bedsleep
+[shot] far
+[move] still
+NARRATOR (neutral): Without a single rule, the group had a night watch.
+[stage] gramps
+[do] gramps wakeearly proud@survival
+[shot] mid
+[move] still
+NARRATOR (neutral): Which means that grandpa who is up at five in the morning might be an ancient survival system.
+[stage] bo
+[do] bo furpile
+[shot] wide
+[move] still
+NARRATOR (neutral): And the children? They never slept alone either.
+[stage] una
+[pop heart above]
+[do] una cosleep
+[shot] mid
+[move] still
+NARRATOR (neutral): In almost every hunter-gatherer group, babies sleep right next to their mothers, all night long.
+[stage] kid
+[do] kid aloneeyes
+[shot] wide
+[move] still
+NARRATOR (neutral): A baby alone on the ground is a baby in danger.
+[stage] bo
+[do] bo furpile
+[shot] wide
+[move] still
+NARRATOR (neutral): So the whole family slept as one warm bundle, close to the fire.
+# ============================================ reality check + subscribe
+[scene library]
+[plate pl_museum]
+[stage] doc
+[do] doc pointup
+[shot] wide
+[move] still
+NARRATOR (neutral): Now, a quick reality check.
+[do] doc blankscroll
+[shot] wide
+[move] still
+NARRATOR (neutral): Nobody can put a sleep tracker on someone who lived two hundred thousand years ago.
+[do] doc sleepfinds
+[shot] wide
+[move] still
+NARRATOR (neutral): What we have are beds, ashes, hearths and living hunter-gatherers.
+[do] doc readtablet shrug@pretend
+[shot] mid
+[move] still
+NARRATOR (neutral): So we read them carefully, and we do not pretend to know more than they show.
+[scene campsite night]
+[plate s_hadza_camp]
+[stage] grug
+[do] grug pointup furpile@shared wakeearly@short watchfire@watchful
+[shot] wide
+[move] still
+NARRATOR (neutral): But they all point the same way. Ancient sleep was shared, short and watchful.
+[scene cave night]
+[plate pl_cave_slab]
+[stage] grug
+[do] grug pointup wincheer@subscribe
+[shot] mid
+[move] still
+NARRATOR (neutral): If you are enjoying this, hit like and subscribe.
+[do] grug shywave proud@going
+[shot] close
+[move] still
+NARRATOR (neutral): It really helps a small channel like this one keep going.
+# ============================================ how long
+[scene cave night]
+[plate pl_cave_fire]
+[stage] grug
+[label] HOW LONG?
+[do] grug shrug
+[shot] mid
+[move] still
+NARRATOR (neutral): So how long did they actually sleep?
+[scene campsite night]
+[plate s_hadza_camp]
+[stage] grug
+[do] grug trackersleep
+[shot] wide
+[move] still
+NARRATOR (neutral): Scientists put sleep trackers on people in three societies without electricity, in Tanzania, Namibia and Bolivia.
+[cue] six | label ~6.5 HOURS
+[do] grug trackersleep shrug@Less
+[shot] mid
+[move] still
+NARRATOR (neutral): They slept about six and a half hours a night. Less than most of us think we need.
+[do] grug latefire
+[shot] wide
+[move] still
+NARRATOR (neutral): They did not go to bed when the sun went down.
+[pop clock above]
+[do] grug latefire
+[shot] mid
+[move] still
+NARRATOR (neutral): They stayed up for about three more hours.
+[do] grug coldsleep
+[shot] wide
+[move] still
+NARRATOR (neutral): They fell asleep as the night grew cold.
+[do] grug coldsleep wakeearly@woke
+[shot] wide
+[move] still
+NARRATOR (neutral): And they woke up in the coldest hour, just before dawn.
+[do] grug coldsleep
+[shot] mid
+[move] still
+NARRATOR (neutral): Their clock was not the sun. It was the temperature.
+[do] grug firesleep
+[shot] wide
+[move] still
+NARRATOR (neutral): And their only light at night was fire.
+[do] grug firesleep
+[shot] mid
+[move] still
+NARRATOR (neutral): Firelight is dim, warm and orange.
+[scene living night]
+[plate s_bedroom_night]
+[stage] grug
+[do] grug phonebed
+[shot] wide
+[move] still
+NARRATOR (neutral): But your brain reads bright blue light as daytime.
+[pop question above]
+[do] grug phonebed
+[shot] mid
+[move] still
+NARRATOR (neutral): And what glows blue in your bedroom at midnight?
+[scene lab]
+[plate pl_lab]
+[stage] doc, ada
+[do] doc talk
+[do] ada blankscroll
+[shot] wide
+[move] still
+NARRATOR (neutral): And here is the strangest part. Two of those groups did not even have a word for insomnia.
+[pop question above]
+[do] doc talk
+[do] ada shrug
+[shot] mid
+[move] still
+NARRATOR (neutral): When the researchers explained it, people did not really understand what they meant.
+# ============================================ two sleeps
+[scene cave night]
+[plate pl_cave_fire]
+[stage] grug
+[label] TWO SLEEPS?
+[do] grug shrug
+[shot] mid
+[move] still
+NARRATOR (neutral): Maybe you have heard that people once slept in two shifts.
+[do] grug bedsleep midwake@awake bedsleep@second
+[shot] wide
+[move] still
+NARRATOR (neutral): A first sleep, then an hour or so awake in the middle of the night, then a second sleep.
+[scene library]
+[plate pl_museum]
+[stage] doc
+[do] doc papyrus
+[shot] wide
+[move] still
+NARRATOR (neutral): A historian found it in hundreds of old European writings.
+[scene cave night]
+[plate pl_cave_fire]
+[stage] grug
+[do] grug midwake
+[shot] wide
+[move] still
+NARRATOR (neutral): People woke up, lit a candle, prayed, talked, and even visited the neighbours.
+[do] grug pointup
+[shot] mid
+[move] still
+NARRATOR (neutral): But here is the twist.
+[scene campsite night]
+[plate s_hadza_camp]
+[stage] grug
+[pop cross above]
+[do] grug trackersleep
+[shot] wide
+[move] still
+NARRATOR (neutral): When scientists tracked the hunter-gatherers, they did not find two sleeps.
+[do] grug bedsleep
+[shot] mid
+[move] still
+NARRATOR (neutral): They slept in one long stretch.
+[do] grug bedsleep shrug@habit
+[shot] wide
+[move] still
+NARRATOR (neutral): So the two sleeps may have been a habit of long, dark European winters, not something built into all of us.
+# ============================================ ice age
+[scene snow night]
+[plate s_tundra_night]
+[stage] grug
+[label] THE ICE AGE
+[do] grug coldhungry
+[shot] far
+[move] still
+NARRATOR (neutral): Now take all of that, and drop it into the Ice Age.
+[do] grug curlshiver
+[shot] wide
+[move] still
+NARRATOR (neutral): In the far north, winter nights were long, and the cold could kill you in your sleep.
+[scene snow night]
+[plate s_tundra_night]
+[stage] grug
+[do] grug furpile
+[shot] wide
+[move] still
+NARRATOR (neutral): So people slept together. Piled up, skin to skin, under thick furs.
+[do] grug curlshiver furpile@pile
+[shot] mid
+[move] still
+NARRATOR (neutral): One body loses heat. A pile of bodies keeps it.
+[scene snow]
+[plate s_tundra_day]
+[stage] bo
+[cue] fifteen | label ~15,000 YEARS AGO
+[world] off
+[do] bo buildhut
+[shot] wide
+[move] still
+NARRATOR (neutral): In what is now Ukraine, people built huts out of mammoth bones, about fifteen thousand years ago.
+[do] bo buildhut buildtusks@tusks
+[shot] wide
+[move] still
+NARRATOR (neutral): Jaw bones were stacked like bricks, with tusks bent over the top like a roof.
+[do] bo buildskins
+[shot] mid
+[move] still
+NARRATOR (neutral): And animal skins were stretched over all of it.
+[scene snow night]
+[plate s_tundra_night]
+[stage] bo
+[do] bo hutsleep
+[shot] wide
+[move] still
+NARRATOR (neutral): Inside, a fire. And a family, asleep in the safest house on the frozen plains.
+[scene snow]
+[plate pl_cave_snow]
+[stage] nea
+[world] off
+[do] nea hibernate
+[shot] wide
+[move] still
+NARRATOR (neutral): Some scientists even suggested that early humans in Spain slept through the worst winters, almost like bears.
+[pop question above]
+[do] nea hibernate coldhungry@brutal
+[shot] mid
+[move] still
+NARRATOR (neutral): Most experts do not buy it. But it shows how brutal those winters were.
+# ============================================ pillows
+[scene tavern]
+[plate pl_mesopotamia]
+[stage] ea
+[label] PILLOWS
+[do] ea shrug
+[shot] wide
+[move] still
+NARRATOR (neutral): And what about pillows?
+[do] ea liftstone stonepillow@rested
+[shot] wide
+[move] still
+NARRATOR (neutral): In some of the first towns of Mesopotamia, people rested their heads on carved stone.
+[do] ea stonepillow
+[shot] mid
+[move] still
+NARRATOR (neutral): Hard, yes. But a raised head kept bugs out of your ears, nose and hair.
+[scene throneroom night]
+[plate pl_tomb]
+[stage] ra
+[do] ra headrest
+[shot] wide
+[move] still
+NARRATOR (neutral): In Egypt, the rich slept on wooden headrests.
+[do] ra kingtomb
+[shot] wide
+[move] still
+NARRATOR (neutral): The boy king Tutankhamun was buried with several of them.
+[do] ra headrest
+[shot] mid
+[move] still
+NARRATOR (neutral): Comfort was not the point. Safety was.
+[scene riverbank]
+[plate s_nile_marsh]
+[stage] ra
+[do] ra gaze castnet@trick
+[shot] wide
+[move] still
+NARRATOR (neutral): In the marshes of Egypt, the Greek traveller Herodotus saw fishermen use a clever trick.
+[do] ra castnet
+[shot] mid
+[move] still
+NARRATOR (neutral): By day, they caught fish with their nets.
+[scene riverbank night]
+[plate s_nile_night]
+[stage] ra
+[do] ra netsleep
+[shot] wide
+[move] still
+NARRATOR (neutral): At night, they draped the same net over their bed, and slept underneath it.
+[do] ra bitten netsleep@net
+[shot] mid
+[move] still
+NARRATOR (neutral): He wrote that mosquitoes bite straight through clothes, but do not even try to get through a net.
+[do] ra towersleep
+[shot] far
+[move] still
+NARRATOR (neutral): Other Egyptians slept up in towers, high above the mosquitoes.
+[scene throneroom night]
+[plate pl_tomb]
+[stage] ra
+[do] ra dreamsleep
+[shot] wide
+[move] still
+NARRATOR (neutral): And when they slept, the Egyptians took their dreams very seriously.
+[cue] three | label ~3,200 YEARS OLD
+[do] ra dreambook
+[shot] wide
+[move] still
+NARRATOR (neutral): One papyrus, more than three thousand years old, is a whole dream dictionary.
+[do] ra dreambook
+[shot] mid
+[move] still
+NARRATOR (neutral): Every dream was marked good, or bad.
+[do] ra crocdream proud@official
+[shot] wide
+[move] still
+NARRATOR (neutral): Dream that you are eating crocodile meat? Good. You will become an important official.
+[do] ra dreamsleep
+[shot] mid
+[move] still
+NARRATOR (neutral): They did not just sleep. They tried to read their sleep.
+# ============================================ the answer
+[scene cave night]
+[plate pl_cave_fire]
+[stage] grug
+[do] grug talk
+[shot] mid
+[move] still
+NARRATOR (neutral): So now, go back to the beginning.
+[do] grug curlshiver
+[shot] wide
+[move] still
+NARRATOR (neutral): We pictured ancient people curled up in the dirt, terrified all night.
+[do] grug pointup
+[shot] mid
+[move] still
+NARRATOR (neutral): But look at what they did.
+[do] grug treedoze firesleep@fire grassbed@grass leafbed@bug watchfire@watch buildhut@bone
+[shot] wide
+[move] still
+NARRATOR (neutral): Trees. Fire. Grass beds. Bug spray. A night watch. Bone houses.
+[scene cave night]
+[plate pl_cave_fire]
+[stage] grug
+[do] grug furpile
+[shot] wide
+[move] still
+NARRATOR (neutral): And notice something. Almost every one of those tricks was shared.
+[do] grug furpile
+[shot] mid
+[move] still
+NARRATOR (neutral): They never slept alone.
+[scene living night]
+[plate s_bedroom_night]
+[stage] grug
+[do] grug shrug
+[shot] wide
+[move] still
+NARRATOR (neutral): We do it the other way round.
+[do] grug lockedbed
+[shot] mid
+[move] still
+NARRATOR (neutral): A locked door. A dark room. A glowing phone. And one person, wide awake at two in the morning.
+[do] grug noisewake
+[shot] wide
+[move] still
+NARRATOR (neutral): Maybe that is why your brain still jumps at every little noise in the night.
+[pop eye above]
+[do] grug noisewake
+[shot] close
+[move] still
+NARRATOR (neutral): It is still on watch.
+[scene cave night]
+[plate pl_cave_slab]
+[stage] grug
+[do] grug pointup
+[shot] mid
+[move] still
+NARRATOR (neutral): So now, answer me again.
+[pop question above]
+[do] grug shrug sleep@caveman
+[shot] wide
+[move] still
+NARRATOR (neutral): Yes or no. Do you sleep better than a caveman?
+[do] grug readcomments
+[shot] mid
+[move] still
+NARRATOR (neutral): Tell me in the comments. I read every one.
+[do] grug pointup wincheer@subscribe
+[shot] wide
+[move] still
+NARRATOR (neutral): And if this made you think about your own nights, like the video and subscribe.
+[scene campsite night]
+[plate s_hadza_camp]
+[stage] grug
+[do] grug firesleep
+[shot] wide
+[move] still
+NARRATOR (neutral): Tonight, when you lie down in the dark, remember this.
+[stage] bo
+[do] bo furpile
+[shot] wide
+[move] still
+NARRATOR (neutral): You are doing what humans have done for hundreds of thousands of years.
+[stage] gramps
+[do] gramps watchfire
+[shot] far
+[move] still
+NARRATOR (neutral): Trusting that somewhere, someone is still awake.
+[music off]
+[plate pl_cave_slab]
+[end] DO YOU SLEEP BETTER THAN A CAVEMAN? | Yes or no - tell me in the comments.

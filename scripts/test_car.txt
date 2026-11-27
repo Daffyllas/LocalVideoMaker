@@ -1,0 +1,40 @@
+TITLE: Just A Drive
+COVER: 6:15 AM | JUST A DRIVE
+FORMAT: 9x16
+STYLE: pastel
+CAPTIONS: none
+MUSIC: drift
+CAST: max | stick | short | black | tan | shoes:low | wrist:watch | glasses:shades
+
+[label] 6:15 AM
+[scene driveway]
+[stage] max
+[hold] max keyfob
+[look] max camera
+[shot] fit
+MAX (startcar, neutral):
+
+MAX (leanoncar, smug):
+
+[scene carinterior]
+[stage] max
+[hold] max none
+[look] max down
+[shot] mid
+MAX (startcar, focused):
+
+[sfx] engine
+[look] max camera
+MAX (drive, happy):
+
+[hold] max cup
+MAX (sitforward, blissed):
+
+[hold] max none
+[shot] close
+MAX (sunglasseson, smug):
+
+[music playful]
+MAX (drive, happy):
+
+[end] NOWHERE TO BE | and that is the point

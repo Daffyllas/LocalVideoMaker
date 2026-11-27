@@ -1,0 +1,15 @@
+TITLE: Actions mechanism
+STYLE: inkline
+FORMAT: both
+CAPTIONS: pop
+[visual process] WHAT HAPPENS NEXT?
+[item] source | Input | circle | 100 | teal
+[item] machine | Machine | machine | 100 | blue
+[place] source | 20 | 40 | 10
+[place] machine | 70 | 40 | 21
+[action] flow | source | machine
+NARRATOR: The signal reaches the machine.
+[action] break | source | machine
+NARRATOR: Something breaks. That was not in the demonstration plan.
+NARRATOR: Switching slides does not repair it.
+[visual off]

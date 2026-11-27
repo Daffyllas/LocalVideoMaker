@@ -1,0 +1,125 @@
+TITLE: Gravity Doubles For One Minute
+STYLE: inkline
+FORMAT: 16x9
+CAPTIONS: on
+MUSIC: tense
+VOICE: narrator | voice0
+VOICE: sam | voice1
+VOICE: jo | voice2w
+CAST: sam | stick | short | brown | tan
+CAST: jo | skirt | long | black | olive
+
+[scene kitchen]
+[stage] sam
+[shot] mid
+[hold] sam mug
+NARRATOR: You weigh about seventy kilograms. Your head alone is five of them.
+[shot] close
+NARRATOR: You carry it all day and never notice, because you have never carried anything else.
+[move] push
+[react] sam chinrub focused on double
+SAM (focused): So what happens if gravity doubles?
+
+[title] GRAVITY DOUBLES | FOR ONE MINUTE
+
+[scene kitchen]
+[stage] sam
+[label] SECOND 0
+[fx] shake
+[world] rumble
+[do] sam stumble
+NARRATOR: The mug in your hand suddenly weighs as much as a brick. It is the first thing to hit the floor.
+[shot] close
+[do] sam cover
+NARRATOR: Your head weighs ten kilograms now. Your neck was not built for that, and it folds.
+
+[label] SECOND 2
+[scene street]
+[stage] sam, jo
+[shot] wide
+[world] rumble 0.6
+[do] crawl
+NARRATOR: Outside, nobody is standing. Every person on the street is on their hands and knees, and they are all crawling the same way: toward anything they can hold.
+[shot] close
+[react] jo lookup shock on that
+JO (shock): What is that noise?
+NARRATOR: That noise is every bridge in the city being asked to hold twice its own weight.
+
+[label] SECOND 10
+[scene highway]
+[stage] sam
+[shot] wide
+[move] sweep
+[world] tilt
+[do] sam dragged
+NARRATOR: Cars do not crash. Their tyres flatten and their frames bend, and the road slumps like wet cardboard.
+[icon] car
+NARRATOR: A truck that was doing one hundred needs twice the distance to stop. It does not get it.
+
+[label] SECOND 20
+[scene sky]
+[stage] jo
+[shot] mid
+[world] debris
+[do] jo cower
+NARRATOR: Every plane in the air is now too heavy to fly. Twelve thousand of them, at once.
+[shot] close
+[react] jo hideface panic on falling
+NARRATOR: They do not fall out of the sky. They sink, slowly, with the engines screaming, into the nearest flat field.
+
+[list] WHAT DOUBLES | Your weight | Every bridge load | The air pressure | Every ocean wave
+
+[scene beach]
+[stage] sam, jo
+[shot] wide
+[world] wave 0.7
+[do] cover
+NARRATOR: The tide comes in twice as hard and twice as fast, and the waves hit the coast like walls.
+[shot] mid
+[react] sam collapse dazed on breathe
+NARRATOR: The air itself is heavier. Every breath takes twice the work, and after twenty seconds you can feel it.
+
+[scene hospital]
+[stage] sam, jo
+[shot] mid
+[do] holdon
+NARRATOR: Anyone lying down is fine. Anyone standing up is fighting a losing argument with their own blood.
+[react] jo lookup worried on second
+JO (worried): How long has it been?
+SAM (tired): Fifty seconds.
+
+[label] SECOND 60
+[scene hospital night]
+[stage] sam, jo
+[shot] close
+[music off]
+NARRATOR: And then it stops.
+[pause] 0.8
+[world] off
+[do] float
+NARRATOR: Gravity goes back to normal, and for one strange moment, everything that was pressed down springs up.
+[shot] wide
+NARRATOR: Your weight is back. The bridges are not. The planes are in the fields. The sea is still coming.
+
+[scene space]
+[shot] wide
+[music tense]
+NARRATOR: But here is where things get terrifying.
+NARRATOR: Gravity comes from mass. For it to double, something with the mass of a planet has to be next to us.
+[icon] question
+NARRATOR: And for it to go back to normal, that something has to leave.
+
+[chart stat] The real numbers | Your weight in kilograms 70 | Bridges in the world 600000 | Planes in the air right now 12000
+[scene kitchen]
+[stage] sam
+[shot] mid
+[hold] sam mug
+NARRATOR: The good news is that nothing can do that.
+[shot] close
+[react] sam chinrub focused on already
+NARRATOR: The strange news is that gravity is not the same everywhere already. You weigh half a kilogram less at the equator than at the poles.
+[move] push
+NARRATOR: You have been carrying a different weight your whole life, depending on where you stood. You just never put the mug down.
+
+[end] STAND UP SLOWLY. | Subscribe for more.
+[note] Educational entertainment. The physics is real; the minute is not.

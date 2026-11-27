@@ -1,0 +1,73 @@
+COVER LAYOUT: shot:3 | glow:#f08a3c | shadow:on | punch:1.3 | vignette:0.65 | t1:8.57,15.69,12.25,#f08a3c | t2:31.07,25.18,10.75,#f08a3c | t3:26.13,34.13,11.5,#f08a3c
+#f08a3c | shadow:on | bgx:0.51 | t1:26.83,12.29,10,
+#f08a3c | t2:46.35,12.18,10.25,
+#f08a3c | t3:84.14,12.54,9.5,
+#f08a3c
+STYLE: sketch
+FORMAT: 9x16
+CAPTIONS: pop
+TITLE: Which Eye Is Dominant?
+COVER: DOMINANT | EYE | TEST
+SOUNDS: on
+MUSIC: thinking
+TRANSITION: cut
+
+VOICE: narrator | voice0
+NARRATOR BODY: sam
+CAST: sam | stick | short | brown | tan
+
+[scene desk night]
+[stage] sam
+[shot] close
+[move] hit
+NARRATOR (stoned, pose:rub): I can tell which eye your brain trusts more.
+
+[shot] mid
+[move] push
+[pop question]
+NARRATOR (stoned): And you can test it yourself right now.
+
+[shot] wide
+[move] pull
+NARRATOR (stoned, pose:point): Pick something across the room and point directly at it.
+
+[shot] mid
+[mark] circle
+NARRATOR (stoned): Keep your finger there and close your left eye.
+
+[shot] close
+[move] hit
+NARRATOR (stoned): Now open it and close your right.
+
+
+[shot] mid
+[move] push
+NARRATOR (stoned): See how your finger seems to jump with one eye?
+
+[shot] close
+[mark] tick
+NARRATOR (stoned): The eye that stays lined up is your dominant.
+
+[chart stat] RIGHT-EYE DOMINANT | About 7 in 10 people 70%
+
+[scene living]
+[stage] sam
+[shot] mid
+[move] push
+NARRATOR (stoned): But here is the strange part.
+
+[shot] close
+[mark] cross
+NARRATOR (stoned): Your dominant eyedoes not have to match your dominant hand.
+
+[shot] mid
+[move] hit
+NARRATOR (stoned): You can be right-handed while your left eye is actually dominant.
+
+[shot] close
+[move] push
+[pop question]
+NARRATOR (stoned): So try it. Which eye won?
+
+[end] WHICH ONE? | Comment left or right
+

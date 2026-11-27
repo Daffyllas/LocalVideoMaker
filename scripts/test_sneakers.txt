@@ -1,0 +1,46 @@
+TITLE: Keep Or Return
+COVER: KEEP? | OR RETURN?
+FORMAT: 9x16
+STYLE: pastel
+CAPTIONS: none
+MUSIC: playful
+CAST: max | stick | short | black | tan | wrist:watch
+
+[title] IT CAME | let us see
+
+[scene living]
+[stage] max
+[hold] max shoebox
+[look] max down
+[shot] mid
+MAX (unbox, wired):
+
+[sfx] rip
+[label] OPENING IT
+MAX (unbox, shock):
+
+[hold] max shoe
+[look] max camera
+MAX (showphone, proud):
+
+[shot] close
+MAX (lookdownatfit, love):
+
+# ---- and on
+[hold] max none
+[scene closet]
+[stage] max
+[shot] fit
+MAX (dress, strain):
+
+[label] ON
+MAX (fitfront, smug):
+
+[shot] fit
+MAX (shoeflex, proud):
+
+[counter] PRICE | 189
+
+MAX (chinrub, sus):
+
+[end] KEEP OR RETURN? | you decide

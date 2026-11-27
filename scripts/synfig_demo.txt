@@ -1,0 +1,18 @@
+TITLE: The Footprint
+COVER: SOMETHING WALKED HERE | AND IT WASN'T YOU
+FORMAT: 16x9
+STYLE: inkline
+CAMERA: wide
+CAPTIONS: pop
+MUSIC: tense
+CAST: sam | stick | short | brown | tan | fringe
+VOICE: narrator | clone:voice0
+NARRATOR BODY: sam
+
+# Times are WORDS, not seconds. cue_seconds measures them off the voice that
+# was actually recorded, so re-record the line at a different pace and the
+# crouch still lands on "crouch".
+[scene steppe]
+[stage] sam
+[synfig] walk 0 until 1.9 | stop 2.0 | look on footprint to down | crouch on crouch | reach footprint on closer | react on snap hold 1.2 face shock | turn on behind
+NARRATOR: You spot a footprint in the mud. It's bigger than your hand. You stop, crouch down for a closer look, then hear a branch snap behind you.

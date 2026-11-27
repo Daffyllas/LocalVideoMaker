@@ -1,0 +1,460 @@
+TITLE: What Happens to Your Body After You Die (The First 30 Days)
+PLATES: afterdeath
+COVER: HOUR 1 TO DAY 30 | AFTER YOU DIE | (you are never alone in there)
+FORMAT: 16x9
+STYLE: inkline
+CAMERA: off
+COLOUR: vivid
+CAPTIONS: off
+MUSIC: thinking
+SOUNDS: on
+VOICE: narrator | eleven:Christopher
+PACE: 1.05
+CAST: sam | stick | short | brown | tan | campshirt
+CAST: ada | skirt | bun | black | bronze | labcoat | glasses
+CAST: mia | skirt | long | blond | pale
+# "What Happens to Your Body After You Die (The First 30 Days)" - hypothesis.animated
+# You are Sam. Ada is the forensic scientist who explains. Mia is the person at the bedside.
+# Hybrid look like the Pleasure video: AI Cartoon Lab paints the empty PLACES
+# (plates\afterdeath.txt, --look:simplebg), Video Maker draws the cast on top.
+# Kept deliberately non-graphic: no body is ever shown decaying - the inside of the
+# body is diagrams, charts and objects, the outside is a cartoon figure lying still.
+#   1. PAINT_AFTERDEATH_PLACES.bat   (18 backgrounds, about 25 minutes)
+#   2. MAKE_AFTERDEATH_VIDEO.bat     (records Christopher, about 6,500 ElevenLabs characters)
+# FACTS (checked): hearing persists in unresponsive dying patients (UBC, Blundon et al.,
+# Scientific Reports 2020); brain ~20% of the body's energy, cells die after ~5 min
+# without oxygen; tissue donation up to ~24 h; pallor, livor (fixed ~8-12 h), algor
+# (~0.8 C/h); rigor starts ~2-6 h in eyelids/jaw, full ~12 h, passes in 1-2 days, ATP
+# needed to release myosin; thanatotranscriptome (Noble/Pozhitkov, Univ. of Washington,
+# 2016-17): 515 genes up in mice (to 48 h), 548 in zebrafish (to 4 days), incl.
+# stress, inflammation and embryonic development genes; wound-healing genes active
+# >12 h after death in human tissue; autolysis first in liver and brain; ~38 trillion
+# bacteria (Sender 2016); bacteria in the liver ~20 h, all organs sampled by ~58 h
+# (Javan et al.); putrescine, cadaverine, H2S, methane; blowflies within minutes,
+# ~250 eggs, hatch within 24 h, maggot mass >10 C warmer; advanced decay after ~16
+# days at 25 C, reaction speed doubles per 10 C (Mosaic, "This is what happens after
+# you die"); Casper's law 1:2:8; 32 g nitrogen per kg dry mass; cadaver decomposition
+# island; 21 grams = MacDougall 1907, six patients; hair and nails do not grow.
+[scene hospital night]
+# ============================================ cold open
+[plate ad_hospital_room]
+[stage] sam, mia
+[do] sam liebed
+[do] mia grieve
+[shot] wide
+[move] push
+NARRATOR (neutral): It's a Tuesday morning, a little after nine, and your heart has just stopped.
+[do] sam stillchest
+[do] mia off
+[shot] close
+[move] still
+NARRATOR (neutral): The monitor goes flat. Somebody writes down the time.
+[stage] sam, mia
+[do] mia grieve
+[shot] mid
+[move] drift
+NARRATOR (neutral): Everyone in the room thinks this is the end of you.
+[pop question above]
+[shot] close
+[move] hit
+NARRATOR (neutral): It isn't. Not even close.
+[diagram heartbeat] YOUR CELLS | 100 | 100
+NARRATOR (neutral): Right now, trillions of your cells are still alive. They just haven't found out yet.
+[scene lab]
+[plate ad_lab]
+[stage] ada
+[do] ada talk
+[pop dna right]
+[shot] mid
+[move] push
+NARRATOR (neutral): Over the next thirty days, hundreds of your genes will switch on.
+[pop skull left]
+NARRATOR (neutral): The bacteria you have carried your whole life will start eating you.
+[scene field day]
+[plate ad_meadow_green]
+[stage]
+[shot] wide
+[move] sweep
+NARRATOR (neutral): And the ground you end up in will turn greener than anywhere around it.
+[title] AFTER YOU DIE | the first thirty days
+NARRATOR (neutral): This is what happens to your body after you die. Hour by hour. Day by day.
+# ============================================ minute 0
+[scene hospital night]
+[plate ad_hospital_room]
+[label] MINUTE 0
+[stage] sam
+[do] sam stillchest
+[shot] mid
+[move] still
+NARRATOR (neutral): The moment your heart stops, your blood stops moving.
+[diagram body] heart
+NARRATOR (neutral): Every cell in your body is cut off from its oxygen, like a city where every delivery truck stopped at the same second.
+[stage] sam, mia
+[do] sam stillchest
+[do] mia listen
+[shot] mid
+[move] push
+NARRATOR (neutral): But you might not be completely gone yet.
+[scene lab]
+[plate ad_lab]
+[stage] ada
+[do] ada watchmonitor
+[shot] mid
+[move] drift
+NARRATOR (neutral): In twenty twenty, researchers in Canada recorded the brains of dying patients who could no longer respond.
+[diagram brainwaves]
+NARRATOR (neutral): When someone spoke to them, their brains still reacted to the sound.
+[pop question right]
+[act] ada point focused
+NARRATOR (neutral): Hearing may be one of the very last senses to go.
+[scene hospital night]
+[plate ad_hospital_room]
+[stage] sam, mia
+[do] sam stillchest
+[do] mia talk
+[shot] close
+[move] push
+NARRATOR (neutral): So the last thing you ever notice could be a voice in the room.
+# ============================================ minute 5
+[label] MINUTE 5
+[diagram brain]
+NARRATOR (neutral): Your brain is the hungriest organ you have. It burns about a fifth of your energy, and it keeps no reserves.
+[pop clock right]
+[stage] sam
+[do] sam stillchest
+[shot] mid
+[move] drift
+NARRATOR (neutral): After about five minutes without oxygen, its cells begin to die.
+[scene hospital]
+[plate ad_corridor]
+[stage] ada
+[do] ada pushtrolley
+[shot] wide
+[move] left
+NARRATOR (neutral): The rest of you is much slower to notice.
+[pop eye right]
+[shot] mid
+NARRATOR (neutral): Your corneas, your skin and your bone can still be donated up to about a day later.
+# ============================================ hour 1
+[scene hospital night]
+[plate ad_morgue]
+[label] HOUR 1
+[stage] sam
+[act] sam lie dead
+[shot] wide
+[move] push
+NARRATOR (neutral): Within the first hour, you turn pale. With nothing pushing it, the blood drains out of the tiny vessels near your skin.
+[pop down right]
+[shot] mid
+[move] down
+NARRATOR (neutral): And then gravity takes over.
+[scene lab]
+[plate ad_lab]
+[stage] ada
+[hold] ada cup
+[do] ada talk
+[shot] mid
+[move] push
+NARRATOR (neutral): Your blood sinks to the lowest parts of your body, like mud settling to the bottom of a glass of water.
+[hold] ada none
+[diagram body] back
+NARRATOR (neutral): Wherever you touch the bed, the skin turns a deep purple. Doctors call it livor mortis.
+[diagram thermo] BODY TEMPERATURE | 37 | 21
+NARRATOR (neutral): At the same time you cool, a little under one degree every hour, until you are exactly as warm as the room.
+# ============================================ hour 3
+[scene hospital night]
+[plate ad_morgue]
+[label] HOUR 3
+[stage] sam
+[act] sam lie dead
+[shot] close
+[move] push
+NARRATOR (neutral): Around the third hour, something starts in your eyelids and your jaw.
+[pop bang right]
+[move] hit
+NARRATOR (neutral): Your muscles begin to lock.
+[scene lab]
+[plate ad_lab]
+[stage] ada
+[do] ada talk
+[shot] mid
+[move] drift
+NARRATOR (neutral): This is rigor mortis, and the reason for it is almost backwards.
+[pop hand right]
+NARRATOR (neutral): Think of every muscle fibre as millions of tiny hands, pulling on ropes.
+[act] ada point focused
+[shot] close
+NARRATOR (neutral): In life, the part that costs energy is letting go of the rope.
+[pop battery right]
+[move] push
+NARRATOR (neutral): So when the energy runs out, the hands cannot let go. They stay clenched.
+[scene hospital night]
+[plate ad_morgue]
+[label] HOUR 12
+[stage] sam
+[act] sam lie dead
+[shot] wide
+[move] still
+NARRATOR (neutral): By about twelve hours, your whole body is rigid.
+[mark] circle
+[shot] mid
+NARRATOR (neutral): And the purple patches are now fixed. Press on them, and they no longer fade.
+[scene lab]
+[plate ad_lab]
+[stage] ada
+[act] ada point focused
+[pop question right]
+[shot] mid
+[move] push
+NARRATOR (neutral): Detectives use this. If the purple is on your back, but you were found face down, somebody moved you.
+[scene hospital night]
+[plate ad_morgue]
+[stage] sam
+[act] sam lie dead
+[shot] mid
+[move] drift
+NARRATOR (neutral): After a day or two, the muscles relax again. Not because the energy came back.
+[pop down right]
+NARRATOR (neutral): Because the muscle itself has started to fall apart.
+# ============================================ the turn: day 1
+[scene lab night]
+[plate ad_lab_night]
+[stage] ada
+[do] ada watchmonitor
+[shot] wide
+[move] push
+[sfx] boom
+NARRATOR (neutral): But here is where things get terrifying.
+[label] DAY 1
+[shot] mid
+[move] drift
+NARRATOR (neutral): While all of this is happening, parts of you are doing the opposite of dying.
+[pop dna right]
+[do] ada talk
+NARRATOR (neutral): In twenty sixteen, scientists at the University of Washington checked the genes of mice and zebrafish after they died.
+[chart bars] Genes that switched ON after death | Mice 515 | Zebrafish 548
+NARRATOR (neutral): In the mice, more than five hundred genes became more active after death. In the fish, some kept rising for four days.
+[list] GENES THAT WOKE UP | stress | inflammation | fighting infection | building an embryo
+NARRATOR (neutral): Genes for stress. For inflammation. Even genes that are normally only switched on before you are born.
+[stage] ada
+[act] ada point focused
+[pop hand right]
+[shot] close
+[move] push
+NARRATOR (neutral): In human tissue, genes for healing wounds have been found still working more than twelve hours after death.
+[scene hospital night]
+[plate ad_corridor_night]
+[stage]
+[shot] wide
+[move] sweep
+NARRATOR (neutral): Your body doesn't switch off. It powers down one room at a time.
+# ============================================ eating yourself
+[diagram body] liver
+NARRATOR (neutral): Meanwhile, your cells start to digest themselves.
+[scene lab]
+[plate ad_lab]
+[stage] ada
+[hold] ada bottle
+[do] ada talk
+[shot] mid
+[move] push
+NARRATOR (neutral): Every cell keeps tiny sacs of digestive enzymes, like a bottle of acid locked safely in a drawer.
+[hold] ada none
+[pop bang right]
+[move] hit
+NARRATOR (neutral): Without oxygen, the cell turns acidic, the sacs split open, and the cell dissolves from the inside.
+[diagram body] brain
+NARRATOR (neutral): It starts where there are the most enzymes and the most water. The liver. And the brain.
+# ============================================ the passengers
+[chart stat] Living inside you right now | Bacteria in trillions 38
+NARRATOR (neutral): And then there are your passengers. About thirty eight trillion bacteria, more than the number of human cells in your entire body.
+[diagram gut]
+NARRATOR (neutral): For your whole life, your immune system kept them fenced inside your gut.
+[pop cross right]
+[stage] ada
+[do] ada talk
+[shot] close
+[move] hit
+NARRATOR (neutral): Now the fence is down.
+[diagram gut]
+NARRATOR (neutral): They start eating through the wall of the gut, and out into the rest of you.
+[diagram body] liver
+NARRATOR (neutral): In a study of real cases, bacteria had reached the liver about twenty hours after death.
+[pop clock right]
+[stage] ada
+[do] ada watchmonitor
+[shot] mid
+[move] push
+NARRATOR (neutral): After about fifty eight hours, they had spread to every organ the scientists tested.
+[pop skull right]
+[shot] close
+[move] still
+NARRATOR (neutral): So in a very real way, the first thing that eats you is you.
+# ============================================ three myths
+[list] THREE THINGS EVERYONE GETS WRONG | Hair and nails keep growing | You lose 21 grams | You die all at once
+NARRATOR (neutral): Before we go on, here are three things almost everyone gets wrong about this.
+[scene lab]
+[plate ad_lab]
+[stage] ada
+[act] ada point focused
+[pop cross right]
+[shot] mid
+[move] push
+NARRATOR (neutral): Your hair and nails don't keep growing. Your skin dries and shrinks back, and that makes them look longer.
+[pop scale right]
+[shot] mid
+[move] drift
+NARRATOR (neutral): You don't lose twenty one grams when the soul leaves. That number comes from one doctor in nineteen oh seven, who weighed six dying patients, and his results were all over the place.
+[pop clock right]
+[shot] close
+[move] push
+NARRATOR (neutral): And you don't die all at once. As you've just seen, you die in stages. Some parts of you outlive the rest by days.
+# ============================================ day 3
+[scene field day]
+[plate ad_farm_field]
+[label] DAY 3
+[stage] sam
+[act] sam lie dead
+[shot] far
+[move] sweep
+NARRATOR (neutral): Now imagine nobody found you. You are lying outdoors, on a hot summer day.
+[pop sunicon right]
+[shot] wide
+[move] push
+NARRATOR (neutral): The bacteria are having a feast. And like every feast, it makes gas.
+[chart steps] What the bacteria make | Methane | Hydrogen sulfide | Putrescine | Cadaverine
+NARRATOR (neutral): Methane. Hydrogen sulfide. And two chemicals whose names say everything. Putrescine, and cadaverine.
+[diagram gut]
+NARRATOR (neutral): Your body begins to swell. The skin turns green, then purple, in a pattern that looks like veins of marble.
+[stage] sam
+[act] sam lie dead
+[pop nose right]
+[shot] wide
+[move] drift
+NARRATOR (neutral): And the smell can now be noticed from a long way away.
+# ============================================ the visitors
+[scene forest day]
+[plate ad_forest_floor]
+[stage]
+[shot] wide
+[move] push
+NARRATOR (neutral): Some visitors got here long before the smell did.
+[pop clock right]
+NARRATOR (neutral): Blowflies can find a body within minutes, sometimes before any human knows it is there.
+[chart stat] Eggs from one female blowfly | Eggs 250
+NARRATOR (neutral): Each female lays around two hundred and fifty eggs, and they hatch within a day.
+[diagram thermo] INSIDE THE MAGGOT MASS | 25 | 35
+NARRATOR (neutral): The maggots feed together in a huge crowd, so busy that it heats itself up, more than ten degrees warmer than the air around it.
+[scene lab]
+[plate ad_lab]
+[stage] ada
+[do] ada watchmonitor
+[pop clock right]
+[shot] mid
+[move] push
+NARRATOR (neutral): Forensic scientists read those maggots like a clock. Their size tells them how many days you have been gone.
+# ============================================ week 2
+[scene field day]
+[plate ad_farm_field]
+[label] WEEK 2
+[stage]
+[shot] far
+[move] still
+NARRATOR (neutral): By the second week, the body is collapsing.
+[pop down right]
+[shot] wide
+[move] down
+NARRATOR (neutral): The gas escapes. The fluids soak into the ground.
+[chart stat] Advanced decay at 25 degrees | Days 16
+NARRATOR (neutral): At around twenty five degrees, a body can reach an advanced stage of decay in about sixteen days.
+[chart line] Speed of decay | 5 degrees 1 | 15 degrees 2 | 25 degrees 4 | 35 degrees 8
+NARRATOR (neutral): Heat is the accelerator. Every ten degrees warmer roughly doubles the speed of the chemistry.
+[scene snow day]
+[plate ad_winter_field]
+[stage]
+[pop snowflake right]
+[shot] wide
+[move] sweep
+NARRATOR (neutral): Which is why a body left out in winter can look almost unchanged for weeks.
+# ============================================ day 30
+[scene park day]
+[plate ad_cemetery]
+[label] DAY 30
+[stage] mia
+[do] mia grieve
+[shot] wide
+[move] push
+NARRATOR (neutral): So what is left after thirty days? That depends on where you are.
+[chart bars] Casper's law: the same amount of decay | Open air 1 | Water 2 | Buried 8
+NARRATOR (neutral): Forensic scientists have an old rule called Casper's law. One week in the open air does as much as two weeks in water, or eight weeks in the ground.
+[scene park day]
+[plate ad_grave]
+[stage] mia
+[do] mia grieve
+[shot] mid
+[move] drift
+NARRATOR (neutral): Buried in a coffin, and especially if you were embalmed, you could still look surprisingly like yourself.
+[scene field day]
+[plate ad_farm_field]
+[stage]
+[pop skull right]
+[shot] far
+[move] still
+NARRATOR (neutral): Outside, in the summer heat, most of what was soft can already be gone.
+# ============================================ the ground
+[scene field day]
+[plate ad_meadow_green]
+[stage]
+[shot] wide
+[move] push
+NARRATOR (neutral): And something is happening to the ground underneath you.
+[chart bars] What every kilo of you gives back to the soil | Nitrogen 32 | Phosphorus 10 | Potassium 4 | Magnesium 1
+NARRATOR (neutral): Every kilogram of your dried body will give back about thirty two grams of nitrogen to the soil, with phosphorus, potassium and magnesium.
+[pop down right]
+[shot] mid
+[move] drift
+NARRATOR (neutral): At first, the flood of it kills the plants underneath you. Then it feeds them.
+[pop up right]
+[shot] wide
+[move] pull
+NARRATOR (neutral): Scientists call it a cadaver decomposition island. A patch of ground that stays greener and richer than everything around it, sometimes for years.
+# ============================================ the sting
+[music off]
+[scene field night]
+[plate ad_meadow_night]
+[stage]
+[shot] far
+[move] still
+NARRATOR (neutral): Here is the part nobody tells you at a funeral.
+[stage] sam
+[act] sam stand neutral
+[shot] mid
+[move] push
+NARRATOR (neutral): You were never really one single thing.
+[chart stat] Living things that made up you | Cells and bacteria in trillions 68
+NARRATOR (neutral): You were trillions of cells and trillions of bacteria, all holding the same shape for a few decades.
+[stage] sam
+[do] sam fade
+[shot] mid
+[move] pull
+NARRATOR (neutral): Death is just the moment they stop holding it together.
+[scene field day]
+[plate ad_meadow_green]
+[stage]
+[shot] wide
+[move] sweep
+NARRATOR (neutral): Within thirty days, parts of you are in the soil, in the insects, in the grass, and in the air.
+[scene hospital night]
+[plate ad_hospital_room]
+[stage] sam, mia
+[do] sam stillchest
+[do] mia talk
+[shot] close
+[move] push
+NARRATOR (neutral): And back in that room, at the very beginning, you may still have heard the last thing anyone said to you.
+[shot] mid
+[move] still
+NARRATOR (neutral): So the next time you sit at someone's bedside, keep talking.
+[music thinking]
+[end] BURIAL, CREMATION | or becoming a tree? Tell me in the comments.
+NARRATOR (neutral): Burial, cremation, or becoming a tree? Tell me which one you'd choose in the comments.

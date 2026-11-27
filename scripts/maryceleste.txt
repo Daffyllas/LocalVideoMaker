@@ -1,0 +1,531 @@
+TITLE: The Mary Celeste: The Ghost Ship That Sailed On Without Its Crew
+PLATES: maryceleste
+COVER: TEN PEOPLE VANISHED. | THE SHIP SAILED ON. | the Mary Celeste mystery
+FORMAT: 16x9
+STYLE: inkline
+COLOUR: vivid
+CAPTIONS: off
+MUSIC: horror drone
+SOUNDS: on
+VOICE: narrator | eleven:Harrison Gale
+PACE: 0.98
+# The Mary Celeste - horror channel (Crimson Nib), INK look, about 17 minutes.
+# One picture per sentence, painted by AI Cartoon Lab into plates\maryceleste\ (plates\maryceleste.txt).
+# Only the AI ink pictures are on screen ([hide] on every beat). A quiet dark drone behind the voice.
+# RULES: nobody is ever shown dead or hurt; the little girl appears only as her toys and things;
+# no text or numbers in any picture (the ship's name is never painted - stern, papers and slates are blank or edge-on).
+# Myths are told as myths and corrected (no warm tea, no half-eaten breakfast, not the Bermuda Triangle).
+# SOURCES: Wikipedia "Mary Celeste", "Dei Gratia (brigantine)", "Frederick Solly-Flood"; American Heritage, Feb 1981,
+# "The Mystery of the Mary Celeste" (cabin contents, Astor House dinner 'may have'); maryceleste.net (nine red-oak barrels,
+# main halyard broken and trailing); Andrea Sella's 2006 UCL experiment (pressure-wave flame, no scorch);
+# NUMA / Clive Cussler 2001 find and the later dendrochronology (trees growing in 1894).
+[scene room]
+# ============================================ Chapter 0: Cold open - the ship on the horizon
+[sfx] rumble
+[plate m_open_sea]
+[hide]
+[move] push
+NARRATOR (neutral, idle): On the afternoon of December the fourth, eighteen seventy-two, a lookout high above the Atlantic Ocean spots a sail on the horizon.
+[plate m_lookout]
+[hide]
+[move] push
+NARRATOR (neutral, idle): It is a small two-masted ship, a brigantine, and it is moving strangely.
+[sfx] creak
+[plate m_drifting_far]
+[hide]
+[move] drift
+NARRATOR (neutral, idle): It yaws from side to side. Its sails are torn. Nobody seems to be steering it.
+[plate m_morehouse_watch]
+[hide]
+[move] push
+NARRATOR (neutral, idle): The captain of the Dei Gratia, David Morehouse, watches it for almost two hours. No one answers his signals. No one appears on deck.
+[sfx] splash
+[plate m_rowing_over]
+[hide]
+[move] push
+NARRATOR (neutral, idle): So he sends three men across in a small boat.
+[sfx] hit_soft
+[plate m_empty_deck]
+[hide]
+[move] push
+NARRATOR (neutral, idle): They climb aboard and call out. Nobody answers.
+[sfx] hit
+[plate m_empty_cabin_open]
+[hide]
+[move] push
+NARRATOR (neutral, idle): The ship is completely empty. Ten people are gone.
+[plate m_food_store]
+[hide]
+[move] drift
+NARRATOR (neutral, idle): There is food and fresh water for six months. Their clothes are still in their chests. The cargo has not been touched.
+[sfx] swell
+[plate m_lifeboat_gone]
+[hide]
+[move] push
+NARRATOR (neutral, idle): Only one thing is missing. The ship's lifeboat.
+[sfx] rumble
+[plate m_title_ship]
+[hide]
+[move] pull
+NARRATOR (neutral, idle): The ship was called the Mary Celeste. Her captain, his wife, their two-year-old daughter and seven sailors were never seen again. Not one of them. Not ever.
+[plate m_title_question]
+[hide]
+[move] push
+NARRATOR (neutral, idle): More than a hundred and fifty years later, nobody can say for certain what happened on that ship. Tonight, we are going to try.
+# ============================================ Chapter 1: A ship born unlucky
+[plate m_shipyard]
+[hide]
+[move] drift
+NARRATOR (neutral, idle): Her story begins eleven years earlier, in a small shipyard on Spencer's Island, in Nova Scotia, Canada.
+[plate m_launch]
+[hide]
+[move] push
+NARRATOR (neutral, idle): In the spring of eighteen sixty-one, she slid into the water for the first time. Her name back then was the Amazon.
+[sfx] heartbeat
+[plate m_first_captain_sick]
+[hide]
+[move] push
+NARRATOR (neutral, idle): On her very first voyage, her captain fell ill. Within days, he was dead.
+[sfx] rumble
+[plate m_storm_aground]
+[hide]
+[move] push
+NARRATOR (neutral, idle): Six years later, a storm drove her ashore on Cape Breton Island. Her owners gave up on her and abandoned the wreck.
+[plate m_rebuilt]
+[hide]
+[move] drift
+NARRATOR (neutral, idle): But someone bought the broken ship, rebuilt her, and sailed her to New York. And there, she was given a new name.
+[sfx] swell
+[plate m_new_name]
+[hide]
+[move] push
+NARRATOR (neutral, idle): The Mary Celeste.
+[plate m_ny_harbour]
+[hide]
+[move] drift
+NARRATOR (neutral, idle): By eighteen seventy-two she had been lengthened, given a new deck, and was ready for the Atlantic.
+# ============================================ Chapter 2: The ten people aboard
+[plate m_briggs]
+[hide]
+[move] push
+NARRATOR (neutral, idle): Her new captain was Benjamin Spooner Briggs. Thirty-seven years old. A Massachusetts sea captain from a family of sea captains.
+[plate m_briggs_bible]
+[hide]
+[move] push
+NARRATOR (neutral, idle): He was deeply religious, did not drink, and had a reputation as a fair and careful master.
+[plate m_sarah]
+[hide]
+[move] push
+NARRATOR (neutral, idle): This time, he was not sailing alone. His wife, Sarah, came with him.
+[plate m_melodeon]
+[hide]
+[move] drift
+NARRATOR (neutral, idle): She brought her melodeon, a small organ, so she could play music on the long weeks at sea.
+[plate m_sophia_toys]
+[hide]
+[move] push
+NARRATOR (neutral, idle): And they brought their daughter, Sophia. She was two years old.
+[plate m_arthur_window]
+[hide]
+[move] drift
+NARRATOR (neutral, idle): Their son, Arthur, was seven. He stayed at home in Massachusetts, so he could go to school.
+[plate m_crew]
+[hide]
+[move] push
+NARRATOR (neutral, idle): The crew was small. A first mate, Albert Richardson. A second mate, Andrew Gilling. A cook, Edward Head, who had just been married. And four German sailors, two of them brothers.
+[plate m_crew_good]
+[hide]
+[move] drift
+NARRATOR (neutral, idle): Briggs wrote that they seemed to be a good, quiet crew. Ten people in total. One small ship.
+[sfx] creak
+[plate m_barrels]
+[hide]
+[move] push
+NARRATOR (neutral, idle): Down in the hold was the cargo. One thousand, seven hundred and one barrels of pure alcohol, bound for Genoa, in Italy.
+# ============================================ Chapter 3: The voyage
+[plate m_departure_dock]
+[hide]
+[move] drift
+NARRATOR (neutral, idle): On November the fifth, eighteen seventy-two, the Mary Celeste left her pier in New York.
+[plate m_waiting_weather]
+[hide]
+[move] push
+NARRATOR (neutral, idle): Bad weather forced her to wait at anchor for two days. Then, on November the seventh, she sailed out into the Atlantic.
+[plate m_dinner_rumour]
+[hide]
+[move] push
+NARRATOR (neutral, idle): There is a story that the night before she sailed, Captain Briggs and his wife had dinner with another sea captain. Captain David Morehouse.
+[sfx] clock_tick
+[plate m_dinner_unproven]
+[hide]
+[move] drift
+NARRATOR (neutral, idle): Nobody has ever proven that dinner happened. But remember his name. Because his ship, the Dei Gratia, was sailing the same way just eight days later.
+[sfx] rumble
+[plate m_atlantic_night]
+[hide]
+[move] drift
+NARRATOR (neutral, idle): For more than two weeks, the Mary Celeste crossed the ocean. The weather was rough. The log records strong winds and heavy seas.
+[plate m_log_slate]
+[hide]
+[move] push
+NARRATOR (neutral, idle): The crew kept a rough log on a slate, to copy into the logbook later.
+[plate m_santa_maria]
+[hide]
+[move] push
+NARRATOR (neutral, idle): The last entry was written at eight o'clock in the morning on November the twenty-fifth. The ship was passing the island of Santa Maria, in the Azores.
+[sfx] clock_tick
+[plate m_after_last]
+[hide]
+[move] push
+NARRATOR (neutral, idle): Everything was normal. Nothing in that last entry suggests a problem.
+[sfx] hit
+[plate m_never_written]
+[hide]
+[move] drift
+NARRATOR (neutral, idle): After that, nobody ever wrote in the log again.
+# ============================================ Chapter 4: What the boarding party found
+[plate m_dei_gratia_close]
+[hide]
+[move] push
+NARRATOR (neutral, idle): Nine days later and hundreds of miles further east, the Dei Gratia found her.
+[plate m_deveau]
+[hide]
+[move] push
+NARRATOR (neutral, idle): The man who led the boarding party was the Dei Gratia's first mate, Oliver Deveau.
+[sfx] creak
+[plate m_deveau_climb]
+[hide]
+[move] push
+NARRATOR (neutral, idle): He climbed aboard with the second mate, John Wright.
+[plate m_torn_sails]
+[hide]
+[move] drift
+NARRATOR (neutral, idle): Some sails were set. Some were torn. Some were gone completely. Ropes hung loose everywhere.
+[plate m_wheel_free]
+[hide]
+[move] push
+NARRATOR (neutral, idle): The wheel was not tied. The ship had simply been sailing itself.
+[sfx] hit_soft
+[plate m_compass_broken]
+[hide]
+[move] push
+NARRATOR (neutral, idle): The binnacle, the stand that holds the compass, had been knocked out of place, and its glass was broken.
+[sfx] splash
+[plate m_water_hold]
+[hide]
+[move] push
+NARRATOR (neutral, idle): Below deck, there was water. About three and a half feet of it, sloshing in the hold.
+[plate m_not_sinking]
+[hide]
+[move] drift
+NARRATOR (neutral, idle): That sounds serious. It was not. The ship was perfectly sound. She was in no danger of sinking at all.
+[plate m_hatches]
+[hide]
+[move] push
+NARRATOR (neutral, idle): The main hatch was closed. But two smaller hatches, at the front and the back of the ship, were open, with their covers lying beside them.
+[plate m_cabin_wet]
+[hide]
+[move] push
+NARRATOR (neutral, idle): In the captain's cabin, everything was wet. Water had come in through the skylight and the door.
+[sfx] heartbeat
+[plate m_bunk_child]
+[hide]
+[move] push
+NARRATOR (neutral, idle): The bed was unmade. It looked as if a small child had been sleeping in it.
+[plate m_clothes_toys]
+[hide]
+[move] drift
+NARRATOR (neutral, idle): Sarah's dresses were still there. A pair of women's overshoes. Children's clothes. Children's toys.
+[sfx] swell
+[plate m_melodeon_silent]
+[hide]
+[move] push
+NARRATOR (neutral, idle): Sarah's melodeon stood against the wall, opposite the captain's bed.
+[plate m_sea_chests]
+[hide]
+[move] drift
+NARRATOR (neutral, idle): In the crew's quarters, the sailors' sea chests were packed with their clothes. Their pipes were still there. Nobody had taken anything with them.
+[plate m_galley]
+[hide]
+[move] drift
+NARRATOR (neutral, idle): The galley was neat. The pots were clean and put away. There was no sign of a fight. No sign of fire.
+[sfx] hit_soft
+[plate m_sword]
+[hide]
+[move] push
+NARRATOR (neutral, idle): Under the captain's bed lay a sword in its scabbard.
+[sfx] clock_tick
+[plate m_missing_tools]
+[hide]
+[move] push
+NARRATOR (neutral, idle): But some things were gone. The ship's papers. The captain's sextant. And the chronometer, the clock a captain needs to know where he is at sea.
+[plate m_logbook_left]
+[hide]
+[move] drift
+NARRATOR (neutral, idle): Only the logbook had been left behind.
+[plate m_sounding_rod]
+[hide]
+[move] push
+NARRATOR (neutral, idle): On deck, lying where someone had dropped it, was a sounding rod. A long stick used to measure how much water is in the hold.
+[sfx] creak
+[plate m_halyard]
+[hide]
+[move] push
+NARRATOR (neutral, idle): And over the side, a thick rope was hanging. The main halyard, one of the ship's strongest ropes. Broken. Trailing in the sea behind the ship.
+[sfx] hit
+[plate m_cradle_ropes]
+[hide]
+[move] push
+NARRATOR (neutral, idle): The lifeboat had been stored across the main hatch. The ropes that held it had been cut. Not untied. Cut.
+[sfx] swell
+[plate m_left_fast]
+[hide]
+[move] drift
+NARRATOR (neutral, idle): Whoever left that ship, left in a hurry. And they never came back.
+# ============================================ Chapter 5: The trial in Gibraltar
+[plate m_sail_to_gib]
+[hide]
+[move] drift
+NARRATOR (neutral, idle): Deveau and two other men sailed the Mary Celeste six hundred miles to Gibraltar. Under the law of the sea, whoever saves an abandoned ship can claim a reward.
+[sfx] rumble
+[plate m_gibraltar]
+[hide]
+[move] push
+NARRATOR (neutral, idle): She arrived on December the thirteenth. And the questions started immediately.
+[sfx] gavel
+[plate m_court]
+[hide]
+[move] push
+NARRATOR (neutral, idle): A court hearing began. The man leading the questions was the Attorney General of Gibraltar, Frederick Solly-Flood.
+[plate m_solly_flood]
+[hide]
+[move] push
+NARRATOR (neutral, idle): Solly-Flood did not believe this was an accident. He believed it was a crime.
+[plate m_flood_theory]
+[hide]
+[move] push
+NARRATOR (neutral, idle): His theory was that the crew had broken into the alcohol, got drunk, and murdered the captain and his family. Then they fled.
+[sfx] hit_soft
+[plate m_flood_evidence]
+[hide]
+[move] push
+NARRATOR (neutral, idle): He pointed to what looked like bloodstains on the sword, and on the ship's rail. To strange cuts in the wood near the bow. Marks he thought were made by an axe.
+[plate m_flood_wrong]
+[hide]
+[move] drift
+NARRATOR (neutral, idle): He was wrong. Scientific tests showed the stains were not blood. Experts said the marks on the bow were natural damage from the sea.
+[plate m_crew_nodrink]
+[hide]
+[move] push
+NARRATOR (neutral, idle): And the alcohol they were supposed to have drunk was industrial alcohol. Drinking it would have made them violently ill.
+[sfx] heartbeat
+[plate m_suspect_rescuers]
+[hide]
+[move] push
+NARRATOR (neutral, idle): Then suspicion turned on the rescuers themselves. Had Morehouse and Briggs planned it together? Had the Dei Gratia's crew done something?
+[sfx] gavel
+[plate m_no_proof]
+[hide]
+[move] drift
+NARRATOR (neutral, idle): No evidence was ever found against them. In the end, the court gave the Dei Gratia's crew a reward of one thousand, seven hundred pounds. About a fifth of what the ship and cargo were worth.
+[plate m_small_reward]
+[hide]
+[move] push
+NARRATOR (neutral, idle): Many people saw that small reward as a sign the court still suspected something. Nobody was ever charged. Nobody was ever explained.
+# ============================================ Chapter 6: The legend grows
+[plate m_newspapers]
+[hide]
+[move] drift
+NARRATOR (neutral, idle): With no answers, people began to invent them.
+[plate m_myth_breakfast]
+[hide]
+[move] push
+NARRATOR (neutral, idle): Ten years later, a newspaper printed a story that the ship was found with a fire still burning in the galley and dinner untouched on the table. It wasn't true.
+[plate m_conan_doyle]
+[hide]
+[move] push
+NARRATOR (neutral, idle): Then, in eighteen eighty-four, a young doctor named Arthur Conan Doyle wrote a short story about the ship.
+[plate m_marie]
+[hide]
+[move] drift
+NARRATOR (neutral, idle): He changed the details and called her the Marie Celeste. He was not yet famous for Sherlock Holmes. But the story spread, and many readers took it as fact.
+[plate m_myth_squid]
+[hide]
+[move] push
+NARRATOR (neutral, idle): Over the years came more. A giant squid that pulled the crew off the deck. Fake survivors who sold their stories.
+[plate m_myth_triangle]
+[hide]
+[move] drift
+NARRATOR (neutral, idle): Some even blamed the Bermuda Triangle. The Mary Celeste was nowhere near it.
+# ============================================ Chapter 7: What really happened?
+[sfx] swell
+[plate m_facts_back]
+[hide]
+[move] push
+NARRATOR (neutral, idle): So let's put the myths aside, and look only at the facts.
+[plate m_pirates_no]
+[hide]
+[move] push
+NARRATOR (neutral, idle): Pirates? Pirates would have taken the cargo, the money, and the captain's things. Everything was still there.
+[plate m_mutiny_no]
+[hide]
+[move] push
+NARRATOR (neutral, idle): A mutiny? There was no sign of a fight. Briggs was respected, and the crew had a good reputation.
+[plate m_choose_leave]
+[hide]
+[move] push
+NARRATOR (neutral, idle): The cut ropes, the missing chronometer, the missing papers. All of it says the same thing. Captain Briggs chose to leave the ship. He took what he needed to navigate, and he left fast.
+[sfx] heartbeat
+[plate m_why_leave]
+[hide]
+[move] drift
+NARRATOR (neutral, idle): But why would an experienced captain abandon a ship that was not sinking? And put his wife and his two-year-old daughter into a small open boat, in the middle of the Atlantic?
+[plate m_theory_pump]
+[hide]
+[move] push
+NARRATOR (neutral, idle): One theory is the sounding rod. If the pumps failed, or the rod gave a false reading, Briggs may have believed the ship was filling with water, and about to go down.
+[sfx] rumble
+[plate m_theory_waterspout]
+[hide]
+[move] drift
+NARRATOR (neutral, idle): Another is a waterspout. A tornado on the sea, passing right over the ship. It could explain the water inside, the torn sails, and the broken glass.
+[plate m_theory_alcohol]
+[hide]
+[move] push
+NARRATOR (neutral, idle): But the theory many experts favour starts with the cargo.
+[sfx] hit_soft
+[plate m_nine_barrels]
+[hide]
+[move] push
+NARRATOR (neutral, idle): When the barrels were unloaded in Genoa, nine of them were found to be empty. Those nine were made of red oak, a more porous wood than the others.
+[plate m_fumes]
+[hide]
+[move] push
+NARRATOR (neutral, idle): If alcohol had been leaking for weeks, the hold would have filled with fumes.
+[sfx] hit
+[plate m_bang]
+[hide]
+[move] push
+NARRATOR (neutral, idle): Opening the hatch, a spark, or a sudden rush of vapour, could cause a terrifying blast. A burst of flame and a bang loud enough to shake the whole ship.
+[plate m_sella]
+[hide]
+[move] drift
+NARRATOR (neutral, idle): In two thousand and six, a chemist at University College London, Andrea Sella, recreated that kind of explosion in a model of the hold.
+[sfx] swell
+[plate m_sella_result]
+[hide]
+[move] push
+NARRATOR (neutral, idle): The flash was frightening. But it passed so fast that it left no scorch marks, and nothing caught fire.
+[sfx] heartbeat
+[plate m_the_plan]
+[hide]
+[move] drift
+NARRATOR (neutral, idle): So imagine it. A bang from the hold. Fumes. A captain with his wife and child aboard, sure the whole ship is about to explode.
+[plate m_rope_tow]
+[hide]
+[move] push
+NARRATOR (neutral, idle): He orders everyone into the lifeboat. But he does not let the ship go. He ties the boat to the Mary Celeste with a long, strong rope, so they can wait at a safe distance and climb back aboard if nothing happens.
+[sfx] hit
+[plate m_rope_snaps]
+[hide]
+[move] push
+NARRATOR (neutral, idle): Then the wind picks up. The ship surges forward. And the rope snaps.
+[sfx] creak
+[plate m_ship_leaving]
+[hide]
+[move] drift
+NARRATOR (neutral, idle): Remember the main halyard, broken, trailing in the sea behind the ship.
+[sfx] swell
+[plate m_watching]
+[hide]
+[move] drift
+NARRATOR (neutral, idle): The ten people in that little boat would have watched their ship sail away from them, empty, perfectly safe, and impossible to catch.
+[sfx] rumble
+[plate m_ocean_empty]
+[hide]
+[move] push
+NARRATOR (neutral, idle): Whatever happened to them next, the sea kept it. The lifeboat was never found.
+# ============================================ Chapter 8: The curse of the Mary Celeste
+[plate m_unwanted]
+[hide]
+[move] drift
+NARRATOR (neutral, idle): The Mary Celeste herself sailed on for years. But sailors called her cursed, and many refused to sail on her.
+[plate m_owners]
+[hide]
+[move] push
+NARRATOR (neutral, idle): She changed owners again and again, losing money every time.
+[sfx] heartbeat
+[plate m_tuthill]
+[hide]
+[move] push
+NARRATOR (neutral, idle): In eighteen seventy-nine, one of her captains fell ill on a voyage and died, on the remote island of Saint Helena.
+[plate m_parker]
+[hide]
+[move] push
+NARRATOR (neutral, idle): Her last captain was a man named Gilman Parker. And he had a plan.
+[plate m_fake_cargo]
+[hide]
+[move] push
+NARRATOR (neutral, idle): He loaded her with a cargo of almost worthless goods, insured it as if it were worth a fortune, and sailed for Haiti.
+[sfx] hit
+[plate m_reef]
+[hide]
+[move] push
+NARRATOR (neutral, idle): On January the third, eighteen eighty-five, he ran the Mary Celeste straight onto a coral reef. On purpose.
+[plate m_wreck_reef]
+[hide]
+[move] drift
+NARRATOR (neutral, idle): Then he rowed ashore and tried to collect the insurance money.
+[sfx] gavel
+[plate m_fraud_caught]
+[hide]
+[move] push
+NARRATOR (neutral, idle): The insurers found out. Parker was put on trial in Boston for fraud. The jury could not agree.
+[sfx] swell
+[plate m_parker_dies]
+[hide]
+[move] drift
+NARRATOR (neutral, idle): But he never sailed again. His career was ruined, and within months, Gilman Parker was dead.
+[sfx] rumble
+[plate m_curse]
+[hide]
+[move] push
+NARRATOR (neutral, idle): Every captain the ship ever had seemed to come to a bad end. The ship born unlucky had died unlucky.
+# ============================================ Chapter 9: The search
+[plate m_cussler]
+[hide]
+[move] drift
+NARRATOR (neutral, idle): In two thousand and one, a team led by the adventure writer Clive Cussler announced that they had found her wreck, on that reef off Haiti.
+[plate m_wood_test]
+[hide]
+[move] push
+NARRATOR (neutral, idle): But when scientists tested the wood, they found it came from trees that were still growing in the eighteen nineties. Years after the Mary Celeste was wrecked.
+[sfx] hit_soft
+[plate m_not_her]
+[hide]
+[move] drift
+NARRATOR (neutral, idle): It was not her. The remains of the Mary Celeste, like her crew, have never been found.
+# ============================================ Ending: The safest place
+[plate m_end_ship]
+[hide]
+[move] push
+NARRATOR (neutral, idle): Think about how this story really ends.
+[plate m_end_safe]
+[hide]
+[move] push
+NARRATOR (neutral, idle): The Mary Celeste never sank. She was found floating, sound and steady, with food and water for six months on board.
+[sfx] hit
+[plate m_end_twist]
+[hide]
+[move] push
+NARRATOR (neutral, idle): The one thing that killed those ten people was the decision to leave her.
+[sfx] swell
+[plate m_end_sophia]
+[hide]
+[move] drift
+NARRATOR (neutral, idle): Somewhere out there, in that grey water, are a sea captain who made the safest choice he could think of, his wife, his two-year-old daughter, and seven men who trusted him.
+[sfx] rumble
+[plate m_end_question]
+[hide]
+[move] push
+NARRATOR (neutral, idle): What do you think happened on the Mary Celeste? Tell me in the comments. And if you want more of the darkest mysteries in history, subscribe to Crimson Nib.

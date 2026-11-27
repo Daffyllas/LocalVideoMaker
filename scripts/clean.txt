@@ -1,0 +1,1028 @@
+TITLE: How Did Cavemen Stay Clean Without Soap?
+PLATES: clean
+COVER: HOW DID CAVEMEN | STAY CLEAN? | (no soap, no shower)
+FORMAT: 16x9
+STYLE: inkline
+CAMERA: off
+COLOUR: vivid
+CAPTIONS: off
+MUSIC: playful
+SOUNDS: on
+VOICE: narrator | eleven:Eric
+PACE: 0.95
+CAST: grug | stick | short | black | pale | loincloth
+CAST: una | skirt | long | black | pale | gatherer
+CAST: bo | stick | curly | brown | pale | hides | beard
+CAST: doc | stick | short | brown | pale | labcoat | glasses
+CAST: indy | stick | short | brown | tan | explorer
+CAST: dan | stick | short | black | pale | hoodieblue
+CAST: zana | skirt | long | brown | tan | gatherer
+CAST: ra | stick | short | black | bronze | egyptian
+CAST: ea | stick | short | black | olive | sumerian | beard
+CAST: vesp | stick | short | grey | pale | toga
+CAST: julia | skirt | bun | brown | pale | toga
+CAST: catul | stick | curly | brown | pale | toga
+# "How Did Cavemen Stay Clean Without Soap?" - storyteller cut, same voice and mood as
+# sleep / toilet / injury / jealousy / pets: calm, second person, short sentences, no
+# contractions, dry humour, a yes/no question in the hook answered at the end, a reality
+# check, a mid-video subscribe. ONE SENTENCE PER BEAT.
+# Facts (checked): Japanese macaques bathe in hot springs (Jigokudani); chimpanzees groom each
+# other to remove dirt and parasites; human pubic lice came from gorilla lice ~3 million years
+# ago (Reed et al. 2007); clothing lice split from head lice ~83,000-170,000 years ago, a clue
+# to when clothes began (Toups et al. 2011); the Lachish ivory comb, ~1700 BC, "May this tusk
+# root out the lice of the hair and the beard", with louse remains on it (Vainstub et al.
+# 2022); saponin plants (soapwort, yucca root) foam in water; wood ash + water makes lye; Himba
+# women use otjize (butter + red ochre) and daily smoke baths instead of water; olfactory
+# adaptation ("nose blindness"); Babylon ~2800 BC: fat boiled with ash, early soap-like
+# recipes mostly for washing wool and cloth; Ebers papyrus ~1550 BC: oils + alkaline salts;
+# natron; Herodotus 2.37: priests shave the whole body every other day and wash in cold water
+# twice a day and twice a night; Mohenjo-daro Great Bath ~2500 BC; Greek and Roman oil and the
+# strigil; athletes' scraped grime (gloios) sold as medicine; the gladiator face-cream story is
+# not well sourced; Marcus Aurelius, Meditations 8.24 (oil, sweat, dirt, greasy water); Roman
+# fullers washed clothes in urine; Vespasian's urine tax, "money does not stink"; Catullus 39
+# (Egnatius' urine-white teeth); Pliny NH 28.191: Gauls' soap of tallow and ash, for reddening
+# hair; Aretaeus: Gallic soap used on the body.
+# ============================================ cold open
+[scene field]
+[plate s_savanna_dusk]
+[stage] grug
+[world] off
+[do] grug huntdirty
+[shot] wide
+[move] still
+NARRATOR (neutral): Imagine you are a caveman, and you just spent the whole day hunting.
+[world] off
+[do] grug mudlayers
+[shot] wide
+[move] still
+NARRATOR (neutral): You are covered in mud. And sweat. And blood. And a little bit of smoke.
+[world] off
+[do] grug flybuzz
+[shot] mid
+[move] still
+NARRATOR (neutral): The flies have noticed you.
+[world] off
+[do] grug beardbug
+[shot] mid
+[move] still
+NARRATOR (neutral): Your hair has twigs in it. And something is moving in your beard.
+[scene cave]
+[plate pl_cave_slab]
+[stage] una, grug
+[world] off
+[do] una sniffwhoa
+[do] grug flybuzz
+[shot] wide
+[move] still
+NARRATOR (neutral): You come home to the cave, and your partner takes one sniff.
+[scene cave]
+[plate pl_cave_slab]
+[stage] grug
+[world] off
+[do] grug nosoapcards
+[shot] wide
+[move] still
+NARRATOR (neutral): There is no soap. No shower. No shampoo. No deodorant.
+[world] off
+[do] grug pointup
+[shot] mid
+[move] still
+NARRATOR (neutral): So here is the question.
+[world] off
+[pop question above]
+[do] grug stinkcloud
+[shot] wide
+[move] still
+NARRATOR (neutral): Did cavemen ever wash? Or did everyone just stink, all the time?
+[title] HOW DID CAVEMEN | STAY CLEAN?
+[scene cave]
+[plate pl_cave_slab]
+[stage] grug
+[world] off
+[do] grug pointup readcomments@comments
+[shot] mid
+[move] still
+NARRATOR (neutral): But first, a quick yes or no in the comments.
+[world] off
+[pop question above]
+[do] grug sniffarmpit
+[shot] wide
+[move] still
+NARRATOR (neutral): Did cavemen stink?
+[world] off
+[do] grug pointup proud@end
+[shot] mid
+[move] still
+NARRATOR (neutral): Hold on to that answer. I am asking again at the end.
+# ============================================ animals
+[scene field]
+[plate ad_meadow_green]
+[stage] doc
+[world] off
+[label] ANIMALS DO IT
+[do] doc shrug
+[shot] mid
+[move] still
+NARRATOR (neutral): Let us start with something simple. Animals stay clean without soap all the time.
+[world] off
+[do] doc catlick
+[shot] wide
+[move] still
+NARRATOR (neutral): Cats lick themselves for hours every day.
+[world] off
+[do] doc dustbird
+[shot] wide
+[move] still
+NARRATOR (neutral): Birds take baths in dust, to shake out the bugs.
+[world] off
+[do] doc elephantmud
+[shot] wide
+[move] still
+NARRATOR (neutral): Elephants throw mud on their backs, like sunscreen.
+[world] off
+[do] doc pigmud
+[shot] wide
+[move] still
+NARRATOR (neutral): Pigs roll in mud too. It cools them down, and when it dries, the bugs come off with it.
+[scene field]
+[plate pl_hotspring]
+[stage] doc
+[world] off
+[cue] Japan | label SNOW MONKEYS
+[do] doc snowmonkey
+[shot] wide
+[move] still
+NARRATOR (neutral): And in Japan, snow monkeys sit in hot springs in the middle of winter.
+[scene forest]
+[plate ad_forest_floor]
+[stage] doc
+[world] off
+[do] doc chimpwatch
+[shot] wide
+[move] still
+NARRATOR (neutral): Our closest cousins, the chimpanzees, have another trick.
+[world] off
+[do] doc chimpgroom
+[shot] wide
+[move] still
+NARRATOR (neutral): They clean each other.
+[world] off
+[do] doc chimpgroom2
+[shot] wide
+[move] still
+NARRATOR (neutral): A chimp will spend hours picking dirt, dead skin and little bugs out of a friend's fur.
+[world] off
+[do] doc chimphug
+[shot] mid
+[move] still
+NARRATOR (neutral): It keeps them clean. And it keeps them friends.
+[scene cave]
+[plate pl_cave_slab]
+[stage] grug
+[world] off
+[do] grug pointup
+[shot] mid
+[move] still
+NARRATOR (neutral): So the very first way humans stayed clean was probably the same.
+[scene cave]
+[plate pl_cave_slab]
+[stage] una, grug
+[world] off
+[do] una groomhead
+[do] grug groomsit
+[shot] wide
+[move] still
+NARRATOR (neutral): Fingers, and a friend.
+# ============================================ lice
+[scene field]
+[plate ad_meadow_green]
+[stage] grug
+[world] off
+[label] LICE
+[do] grug liceitch
+[shot] wide
+[move] still
+NARRATOR (neutral): Because the real enemy was not dirt. It was lice.
+[scene lab]
+[plate pl_lab]
+[stage] doc
+[world] off
+[do] doc licecard
+[shot] wide
+[move] still
+NARRATOR (neutral): Tiny bugs that live in your hair and drink your blood.
+[world] off
+[do] doc licetimeline
+[shot] wide
+[move] still
+NARRATOR (neutral): And lice are older than humans. Our ape ancestors already had them.
+[world] off
+[cue] gorillas | label FROM GORILLAS
+[do] doc gorillalice
+[shot] wide
+[move] still
+NARRATOR (neutral): One kind of human louse even jumped over from gorillas, about three million years ago.
+[world] off
+[do] doc facecover
+[shot] mid
+[move] still
+NARRATOR (neutral): Nobody knows exactly how. And honestly, nobody wants to know.
+[scene cave]
+[plate pl_cave_slab]
+[stage] grug
+[world] off
+[pop question above]
+[do] grug liceitch
+[shot] mid
+[move] still
+NARRATOR (neutral): So how do you fight lice with no shampoo?
+[scene cave]
+[plate pl_cave_slab]
+[stage] una, grug
+[world] off
+[do] una licecrush
+[do] grug groomsit
+[shot] wide
+[move] still
+NARRATOR (neutral): You pick them out, one by one, and crush them between your nails.
+[scene cave]
+[plate pl_cave_slab]
+[stage] grug
+[world] off
+[do] grug headshave
+[shot] wide
+[move] still
+NARRATOR (neutral): Or you get rid of the hair completely.
+[scene lab]
+[plate pl_lab]
+[stage] doc
+[world] off
+[do] doc pointup
+[shot] mid
+[move] still
+NARRATOR (neutral): Scientists even used lice to find out when we started wearing clothes.
+[world] off
+[do] doc liceclothes
+[shot] wide
+[move] still
+NARRATOR (neutral): Body lice are a special kind that can only live in clothing.
+[world] off
+[cue] hundred | label ~100,000+ YEARS AGO
+[do] doc licedna
+[shot] wide
+[move] still
+NARRATOR (neutral): Their DNA says they split from head lice somewhere around one hundred thousand years ago.
+[scene field]
+[plate ad_meadow_green]
+[stage] grug
+[world] off
+[do] grug licemove
+[shot] wide
+[move] still
+NARRATOR (neutral): So that is roughly when people started wearing clothes all the time. And the lice moved in.
+[scene cave]
+[plate pl_dig]
+[stage] indy
+[world] off
+[do] indy combfind
+[shot] wide
+[move] still
+NARRATOR (neutral): Later, people made combs to fight them.
+[world] off
+[cue] Israel | label ~3,700 YEARS OLD
+[do] indy combcard
+[shot] wide
+[move] still
+NARRATOR (neutral): In Israel, archaeologists found an ivory comb about three thousand seven hundred years old.
+[scene library]
+[plate pl_museum]
+[stage] doc
+[world] off
+[do] doc combtext
+[shot] wide
+[move] still
+NARRATOR (neutral): It has one of the oldest sentences ever written in an alphabet.
+[world] off
+[do] doc combread
+[shot] wide
+[move] still
+NARRATOR (neutral): And the sentence says: may this tusk root out the lice of the hair and the beard.
+[world] off
+[do] doc combmagnify
+[shot] wide
+[move] still
+NARRATOR (neutral): When scientists looked closer, they found a dead louse still stuck in the comb.
+[scene cave]
+[plate pl_cave_slab]
+[stage] grug
+[world] off
+[do] grug bellylaugh
+[shot] wide
+[move] still
+NARRATOR (neutral): The oldest sentence in the alphabet is about lice. Humans have priorities.
+# ============================================ the caveman toolkit
+[scene field]
+[plate s_nile_marsh]
+[stage] grug
+[world] off
+[label] THE CAVEMAN KIT
+[pop question above]
+[do] grug shrug
+[shot] mid
+[move] still
+NARRATOR (neutral): So what did cavemen use to wash?
+[world] off
+[do] grug riverdip
+[shot] wide
+[move] still
+NARRATOR (neutral): First, water. Rivers, lakes and the sea.
+[world] off
+[do] grug riversplash
+[shot] wide
+[move] still
+NARRATOR (neutral): In summer, that is lovely.
+[scene field]
+[plate s_tundra_day]
+[stage] grug
+[world] off
+[do] grug icewater
+[shot] wide
+[move] still
+NARRATOR (neutral): In the Ice Age, it is a terrible idea.
+[scene field]
+[plate s_nile_marsh]
+[stage] grug
+[world] off
+[do] grug sandscrub
+[shot] wide
+[move] still
+NARRATOR (neutral): Second, sand and grit, to scrub off the dirt, like a rough sponge.
+[scene cave]
+[plate pl_cave_slab]
+[stage] una
+[world] off
+[do] una ashscoop
+[shot] wide
+[move] still
+NARRATOR (neutral): Third, ash from the fire.
+[world] off
+[do] una ashmix
+[shot] wide
+[move] still
+NARRATOR (neutral): Mix wood ash with water, and you get something slippery that cuts through grease.
+[world] off
+[cue] lye | label LYE
+[do] una lyeshow
+[shot] mid
+[move] still
+NARRATOR (neutral): That slippery stuff is called lye. Remember it. It will be important later.
+[scene field]
+[plate ad_meadow_green]
+[stage] zana
+[world] off
+[do] zana pickplant
+[shot] wide
+[move] still
+NARRATOR (neutral): Fourth, plants.
+[world] off
+[cue] soapwort | label SOAPWORT
+[do] zana plantfoam
+[shot] wide
+[move] still
+NARRATOR (neutral): Some plants, like soapwort and yucca root, make real foam when you rub them in water.
+[world] off
+[do] zana foamhair
+[shot] mid
+[move] still
+NARRATOR (neutral): Nature's shampoo.
+[scene cave]
+[plate pl_cave_slab]
+[stage] grug
+[world] off
+[do] grug bonescrape
+[shot] wide
+[move] still
+NARRATOR (neutral): Fifth, scraping. A smooth stick or a bone, to scrape the sweat and grease off your skin.
+[scene field]
+[plate s_nile_marsh]
+[stage] grug
+[world] off
+[do] grug mudpeel
+[shot] wide
+[move] still
+NARRATOR (neutral): And mud. Rub it on, let it dry, and peel it off. The dirt comes with it.
+[scene cave]
+[plate pl_cave_snow]
+[stage] grug
+[world] off
+[do] grug icewater fatlotion@fat
+[shot] wide
+[move] still
+NARRATOR (neutral): In the cold, people probably rubbed animal fat into their skin too, like a lotion, to stop it cracking.
+[scene cave]
+[plate pl_cave_slab]
+[stage] una
+[world] off
+[do] una smokecloud
+[shot] wide
+[move] still
+NARRATOR (neutral): And finally, the most surprising one. Smoke.
+[scene field]
+[plate s_savanna_dusk]
+[stage] zana
+[world] off
+[cue] Namibia | label NAMIBIA
+[do] zana nowater
+[shot] wide
+[move] still
+NARRATOR (neutral): In Namibia today, Himba women are not allowed to wash with water.
+[world] off
+[do] zana smokebath
+[shot] wide
+[move] still
+NARRATOR (neutral): Instead, every day, they bend over smoking herbs and let the smoke clean their skin.
+[world] off
+[cue] otjize | label OTJIZE
+[do] zana otjize
+[shot] wide
+[move] still
+NARRATOR (neutral): Then they cover their skin and hair with butter mixed with red earth, called otjize.
+[world] off
+[do] zana redshine
+[shot] wide
+[move] still
+NARRATOR (neutral): It protects them from the sun, from bugs, and it smells good.
+[scene field]
+[plate s_tundra_day]
+[stage] grug
+[world] off
+[do] grug steamspot
+[shot] wide
+[move] still
+NARRATOR (neutral): And in some places, people got lucky.
+[scene field]
+[plate pl_hotspring]
+[stage] grug
+[world] off
+[do] grug hotsoak
+[shot] wide
+[move] still
+NARRATOR (neutral): They had hot springs. A natural hot bath, with no fire needed.
+# ============================================ did they stink
+[scene cave]
+[plate pl_cave_slab]
+[stage] grug
+[world] off
+[do] grug sniffarmpit
+[shot] mid
+[move] still
+NARRATOR (neutral): But be honest. Did cavemen smell?
+[scene living]
+[plate s_bedroom_night]
+[stage] dan
+[world] off
+[do] dan nosepinch
+[shot] wide
+[move] still
+NARRATOR (neutral): To us, today, probably yes.
+[scene cave]
+[plate pl_cave_slab]
+[stage] grug
+[world] off
+[do] grug shrug
+[shot] mid
+[move] still
+NARRATOR (neutral): But to them? Probably not much.
+[scene lab]
+[plate pl_lab]
+[stage] doc
+[world] off
+[cue] blindness | label NOSE BLINDNESS
+[do] doc noseblind
+[shot] wide
+[move] still
+NARRATOR (neutral): Your nose gets used to smells very fast. Scientists call it nose blindness.
+[world] off
+[do] doc sweatdrop
+[shot] wide
+[move] still
+NARRATOR (neutral): And here is a funny fact. Fresh sweat has almost no smell at all.
+[world] off
+[do] doc bacteriaeat
+[shot] wide
+[move] still
+NARRATOR (neutral): The smell comes from tiny bacteria on your skin, eating your sweat.
+[world] off
+[do] doc bacteriamore
+[shot] wide
+[move] still
+NARRATOR (neutral): So no washing means more bacteria. And more bacteria means more smell.
+[scene cave]
+[plate pl_cave_slab]
+[stage] grug
+[world] off
+[do] grug tribesmoke
+[shot] wide
+[move] still
+NARRATOR (neutral): If everyone in the tribe smells like smoke and sweat, nobody notices.
+[world] off
+[do] grug smokeflies
+[shot] wide
+[move] still
+NARRATOR (neutral): And smoke actually helps. It covers smells, and it keeps bugs away.
+[scene cave]
+[plate pl_cave_slab]
+[stage] dan
+[world] off
+[do] dan cavevisit
+[shot] wide
+[move] still
+NARRATOR (neutral): A new person walking in, though? That person you would notice.
+# ============================================ reality check + subscribe
+[scene cave]
+[plate pl_cave_slab]
+[stage] grug
+[world] off
+[label] REALITY CHECK
+[do] grug pointup
+[shot] mid
+[move] still
+NARRATOR (neutral): Now, a reality check.
+[scene cave]
+[plate pl_dig]
+[stage] indy
+[world] off
+[do] indy dig_nothing
+[shot] wide
+[move] still
+NARRATOR (neutral): Washing leaves no bones and no tools behind.
+[world] off
+[do] indy dig_nothing shrug@bath
+[shot] wide
+[move] still
+NARRATOR (neutral): We cannot dig up a bath from forty thousand years ago.
+[scene lab]
+[plate pl_lab]
+[stage] doc
+[world] off
+[do] doc cleanclues licecard@lice
+[shot] wide
+[move] still
+NARRATOR (neutral): So a lot of this is a careful guess, built from animals, lice, and people who live without soap today.
+[scene cave]
+[plate pl_cave_slab]
+[stage] grug
+[world] off
+[do] grug pointup wincheer@subscribe
+[shot] mid
+[move] still
+NARRATOR (neutral): By the way, if you are enjoying this, hit like and subscribe.
+[world] off
+[do] grug soapbar
+[shot] wide
+[move] still
+NARRATOR (neutral): It is free. Unlike soap, back then.
+# ============================================ the first soap
+[scene library]
+[plate pl_mesopotamia]
+[stage] ea
+[world] off
+[label] THE FIRST SOAP
+[pop question above]
+[do] ea shrug
+[shot] mid
+[move] still
+NARRATOR (neutral): So who invented soap?
+[scene cave]
+[plate pl_cave_slab]
+[stage] una
+[world] off
+[do] una lyeshow
+[shot] mid
+[move] still
+NARRATOR (neutral): Remember the lye? The slippery ash water?
+[scene library]
+[plate pl_mesopotamia]
+[stage] ea
+[world] off
+[cue] Babylon | label BABYLON
+[do] ea readtablet soapboil@boil
+[shot] wide
+[move] still
+NARRATOR (neutral): About four thousand eight hundred years ago, in Babylon, people wrote down a recipe: boil animal fat with ash.
+[world] off
+[do] ea soapequation
+[shot] wide
+[move] still
+NARRATOR (neutral): Fat plus lye. That is the basic recipe for soap, even today.
+[world] off
+[do] ea shrug
+[shot] mid
+[move] still
+NARRATOR (neutral): But here is the funny part. They mostly did not use it on people.
+[scene library]
+[plate pl_sumer_stage]
+[stage] ea
+[world] off
+[do] ea woolwash
+[shot] wide
+[move] still
+NARRATOR (neutral): They used it to wash wool and cloth.
+[scene library]
+[plate pl_egypt_hall]
+[stage] ra
+[world] off
+[do] ra papyrus perfume@oils
+[shot] wide
+[move] still
+NARRATOR (neutral): In Egypt, a medical scroll about three and a half thousand years old mixes oils with alkaline salts, to treat skin problems.
+[scene cave]
+[plate pl_cave_slab]
+[stage] grug
+[world] off
+[do] grug soapjealous
+[shot] wide
+[move] still
+NARRATOR (neutral): So for a long time, your clothes got soap, and you did not.
+# ============================================ egypt and the indus
+[scene library]
+[plate pl_egypt_hall]
+[stage] ra
+[world] off
+[label] EGYPT
+[do] ra proud
+[shot] wide
+[move] still
+NARRATOR (neutral): The ancient Egyptians were famous for being clean.
+[scene field]
+[plate s_nile_marsh]
+[stage] ra
+[world] off
+[cue] natron | label NATRON
+[do] ra natron
+[shot] wide
+[move] still
+NARRATOR (neutral): They washed with natron, a natural salt from dry lakes that cleans skin and kills smells.
+[scene library]
+[plate pl_egypt_hall]
+[stage] ra
+[world] off
+[do] ra perfume
+[shot] wide
+[move] still
+NARRATOR (neutral): They mixed oils with plants and salts into creams and perfumes.
+[world] off
+[do] ra showerslab coldwash@poured
+[shot] wide
+[move] still
+NARRATOR (neutral): Rich Egyptians even had a bathroom: a stone slab where a servant poured water over them, and a drain to take it away.
+[world] off
+[do] ra headcone
+[shot] wide
+[move] still
+NARRATOR (neutral): And paintings show party guests with strange cones on their heads.
+[world] off
+[do] ra headcone conemelt@melted
+[shot] wide
+[move] still
+NARRATOR (neutral): Some experts think they were made of scented fat that slowly melted in the heat. Nobody is completely sure.
+[world] off
+[do] ra pointup
+[shot] mid
+[move] still
+NARRATOR (neutral): And the priests were extreme.
+[world] off
+[do] ra baldshave shiverbath@lice
+[shot] wide
+[move] still
+NARRATOR (neutral): The Greek historian Herodotus wrote that they shaved their whole body every other day, so no lice could live on them.
+[world] off
+[do] ra coldwash
+[shot] wide
+[move] still
+NARRATOR (neutral): And they washed in cold water twice every day, and twice every night.
+[world] off
+[do] ra shiverbath
+[shot] mid
+[move] still
+NARRATOR (neutral): Four cold baths a day. Just to be safe.
+[scene field]
+[plate pl_great_bath]
+[stage] indy
+[world] off
+[cue] Mohenjo | label THE GREAT BATH
+[do] indy binocs pointbath@giant
+[shot] wide
+[move] still
+NARRATOR (neutral): Even earlier, about four thousand five hundred years ago, the city of Mohenjo daro in the Indus Valley built a giant public bath.
+[world] off
+[do] indy brickseal
+[shot] wide
+[move] still
+NARRATOR (neutral): Bricks sealed with tar, so not a drop leaked out.
+[scene field]
+[plate pl_great_bath]
+[stage] grug
+[world] off
+[do] grug poolswim
+[shot] wide
+[move] still
+NARRATOR (neutral): One of the oldest public pools in the world.
+# ============================================ greece and rome
+[scene tavern]
+[plate pl_roman_bath]
+[stage] vesp
+[world] off
+[label] GREECE AND ROME
+[do] vesp shrug
+[shot] mid
+[move] still
+NARRATOR (neutral): Then came the Greeks and Romans. And they had a very strange way of getting clean.
+[scene field]
+[plate ad_meadow_green]
+[stage] catul
+[world] off
+[do] catul athleterun
+[shot] wide
+[move] still
+NARRATOR (neutral): Greek athletes trained naked in the gymnasium, and got very, very sweaty.
+[scene field]
+[plate ad_meadow_green]
+[stage] vesp
+[world] off
+[do] vesp oilrub
+[shot] wide
+[move] still
+NARRATOR (neutral): No soap. Instead, they rubbed olive oil all over their body.
+[world] off
+[do] vesp oilshine
+[shot] wide
+[move] still
+NARRATOR (neutral): The oil soaked up the dirt and sweat.
+[world] off
+[cue] strigil | label STRIGIL
+[do] vesp strigil
+[shot] wide
+[move] still
+NARRATOR (neutral): Then a slave scraped it all off with a curved metal tool called a strigil.
+[world] off
+[do] vesp googoo
+[shot] wide
+[move] still
+NARRATOR (neutral): The grey goo that came off was not always thrown away.
+[world] off
+[do] vesp goosell
+[shot] wide
+[move] still
+NARRATOR (neutral): The scrapings from famous athletes were sold as medicine.
+[scene tavern]
+[plate pl_roman_bath]
+[stage] julia
+[world] off
+[do] julia facecream shrug@Historians
+[shot] wide
+[move] still
+NARRATOR (neutral): Some stories even say rich Romans bought gladiator sweat as face cream. Historians are not sure that one is true.
+[scene tavern]
+[plate pl_roman_bath]
+[stage] vesp
+[world] off
+[do] vesp bathwave
+[shot] wide
+[move] still
+NARRATOR (neutral): The Romans also loved their public baths.
+[world] off
+[do] vesp bathday
+[shot] wide
+[move] still
+NARRATOR (neutral): Hot rooms, warm pools, cold pools, massages and snacks. A whole day out.
+[world] off
+[do] vesp earscover
+[shot] wide
+[move] still
+NARRATOR (neutral): It was also very loud. The writer Seneca lived above a bath and complained about the noise.
+[world] off
+[do] vesp earscover armpitpluck@plucker
+[shot] wide
+[move] still
+NARRATOR (neutral): Grunting weightlifters, sellers shouting about sausages, and a hair plucker pulling out armpit hairs while his customers screamed.
+[world] off
+[do] vesp bathcrowd
+[shot] wide
+[move] still
+NARRATOR (neutral): The biggest ones could hold more than a thousand people at once.
+[world] off
+[cue] hypocaust | label HYPOCAUST
+[do] vesp hypocaust
+[shot] wide
+[move] still
+NARRATOR (neutral): The floors were heated by fires burning underneath, in a system called a hypocaust.
+[scene tavern]
+[plate pl_roman_bath]
+[stage] julia
+[world] off
+[do] julia bathban
+[shot] wide
+[move] still
+NARRATOR (neutral): Some baths even let men and women bathe together, until later emperors banned it.
+[scene tavern]
+[plate pl_roman_bath]
+[stage] vesp
+[world] off
+[do] vesp dirtywater
+[shot] wide
+[move] still
+NARRATOR (neutral): But the water was not changed very often.
+[world] off
+[do] vesp eww
+[shot] mid
+[move] still
+NARRATOR (neutral): The emperor Marcus Aurelius described his bath as oil, sweat, dirt and greasy water.
+[scene tavern]
+[plate pl_roman_bath]
+[stage] catul
+[world] off
+[pop question above]
+[do] catul shrug
+[shot] mid
+[move] still
+NARRATOR (neutral): And how did Romans wash their clothes?
+[world] off
+[do] catul peepot
+[shot] wide
+[move] still
+NARRATOR (neutral): With urine.
+[scene field]
+[plate pl_sumer_stage]
+[stage] catul
+[world] off
+[do] catul peecollect
+[shot] wide
+[move] still
+NARRATOR (neutral): The ammonia in old urine cuts through grease, so laundries collected it in big pots on the street.
+[world] off
+[do] catul stomp
+[shot] wide
+[move] still
+NARRATOR (neutral): Workers then stomped the clothes in it, like grapes.
+[scene tavern]
+[plate pl_roman_bath]
+[stage] vesp
+[world] off
+[do] vesp coinsmell
+[shot] wide
+[move] still
+NARRATOR (neutral): The emperor Vespasian even put a tax on it.
+[world] off
+[cue] money | label MONEY DOES NOT STINK
+[do] vesp coinsniff
+[shot] mid
+[move] still
+NARRATOR (neutral): When his son complained, he held up a coin and said: money does not stink.
+[scene tavern]
+[plate pl_roman_bath]
+[stage] catul
+[world] off
+[do] catul pointlaugh whiteteeth@white
+[shot] wide
+[move] still
+NARRATOR (neutral): The poet Catullus even made fun of a man whose teeth were super white, because he brushed them with urine.
+[world] off
+[do] catul soapbar soapgaul@Gauls
+[shot] wide
+[move] still
+NARRATOR (neutral): And real soap for your body? The Romans wrote that the Gauls, in France, made it from fat and ash.
+[world] off
+[do] catul redhair
+[shot] wide
+[move] still
+NARRATOR (neutral): But the Gauls mostly used it to dye their hair red.
+[scene tavern]
+[plate pl_roman_bath]
+[stage] grug
+[world] off
+[do] grug bathclosed
+[shot] wide
+[move] still
+NARRATOR (neutral): And after Rome fell, many bathhouses in Europe closed.
+[scene lab]
+[plate pl_lab]
+[stage] doc
+[world] off
+[do] doc doctorwarn
+[shot] wide
+[move] still
+NARRATOR (neutral): Centuries later, some doctors even warned that hot water opened your skin to disease.
+[scene tavern]
+[plate pl_roman_bath]
+[stage] vesp
+[world] off
+[do] vesp proud
+[shot] wide
+[move] still
+NARRATOR (neutral): So in some ways, a Roman was cleaner than a person living a thousand years after him.
+# ============================================ the answer
+[scene field]
+[plate s_savanna_dusk]
+[stage] grug
+[world] off
+[do] grug pointup
+[shot] mid
+[move] still
+NARRATOR (neutral): So now, go back to the beginning.
+[world] off
+[do] grug mudlayers
+[shot] wide
+[move] still
+NARRATOR (neutral): You, a caveman, covered in mud and sweat, with flies all around you.
+[world] off
+[pop question above]
+[do] grug sniffarmpit
+[shot] mid
+[move] still
+NARRATOR (neutral): Did cavemen stink?
+[scene living]
+[plate s_bedroom_night]
+[stage] dan
+[world] off
+[do] dan nosepinch
+[shot] wide
+[move] still
+NARRATOR (neutral): To our noses today, almost certainly, yes.
+[scene field]
+[plate s_nile_marsh]
+[stage] grug
+[world] off
+[do] grug shrug
+[shot] mid
+[move] still
+NARRATOR (neutral): But they were not just dirty and lazy.
+[world] off
+[do] grug toolkitrow
+[shot] wide
+[move] still
+NARRATOR (neutral): They used rivers, sand, ash, foaming plants, smoke, and a friend's fingers to pick out the lice.
+[scene library]
+[plate pl_sumer_stage]
+[stage] ea
+[world] off
+[do] ea woolwash
+[shot] wide
+[move] still
+NARRATOR (neutral): And when they finally invented soap, they used it on their sheep first.
+[scene tavern]
+[plate pl_roman_bath]
+[stage] vesp
+[world] off
+[do] vesp strigil
+[shot] wide
+[move] still
+NARRATOR (neutral): The Romans scraped themselves with oil, and washed their clothes in urine.
+[scene living]
+[plate s_bedroom_night]
+[stage] dan
+[world] off
+[do] dan showersong
+[shot] wide
+[move] still
+NARRATOR (neutral): Today, you can take a hot shower with soap every single morning.
+[scene cave]
+[plate pl_cave_slab]
+[stage] grug
+[world] off
+[do] grug soapbar
+[shot] wide
+[move] still
+NARRATOR (neutral): That would have looked like magic to a caveman. And like a waste of perfectly good fat.
+[world] off
+[pop question above]
+[do] grug stinkcloud
+[shot] wide
+[move] still
+NARRATOR (neutral): So answer me again. Yes or no. Did cavemen stink?
+[world] off
+[do] grug readcomments
+[shot] mid
+[move] still
+NARRATOR (neutral): Tell me in the comments. I read every one.
+[world] off
+[do] grug pointup wincheer@subscribe
+[shot] wide
+[move] still
+NARRATOR (neutral): And if this made you smile, like the video and subscribe.
+[scene living]
+[plate s_bedroom_night]
+[stage] dan
+[world] off
+[do] dan showersong
+[shot] wide
+[move] still
+NARRATOR (neutral): Then go and enjoy your shower.
+[world] off
+[do] dan soapthumb
+[shot] wide
+[move] still
+NARRATOR (neutral): Your ancestors would have killed for it. Well, they would have killed a mammoth for the fat.
+[music off]
+[plate pl_cave_slab]
+[end] HOW DID CAVEMEN STAY CLEAN? | Did they stink? Yes or no - tell me in the comments.

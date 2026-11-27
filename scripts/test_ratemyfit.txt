@@ -1,0 +1,60 @@
+TITLE: Rate My Fit
+COVER: RATE IT | 1 TO 10
+FORMAT: 9x16
+STYLE: pastel
+CAPTIONS: none
+MUSIC: strut
+CAST: max | stick | short | black | tan | shoes:low | wrist:watch | neck:chain
+
+[title] RATE THE FIT | 1 to 10
+
+# ------------------------------------------------------------------- fit 1
+[scene closet]
+[stage] max
+[wear] max gymbro
+[shot] fit
+MAX (fitfront, smug):
+
+[label] FIT 1
+MAX (turntoside):
+
+MAX (backpose):
+
+[shot] fit
+MAX (shoeflex, proud):
+
+# ------------------------------------------------------------------- fit 2
+[trans] handcover
+[wear] max coach
+[shot] fit
+MAX (fitfront, confident):
+
+[label] FIT 2
+MAX (armscrossed, smug):
+
+MAX (watchshow, proud):
+
+# ------------------------------------------------------------------- fit 3
+[trans] spin
+[wear] max merchant
+[shot] fit
+MAX (fitfront, smug):
+
+[label] FIT 3
+MAX (handsinpockets, bored):
+
+MAX (shoulderpose):
+
+# --------------------------------------------------------------------- ask
+[scene creatorstudio]
+[stage] max
+[wear] max off
+[hold] max phone
+[look] max camera
+[shot] mid
+MAX (showphone, awkward):
+
+[counter] BE HONEST | 1-2-3
+MAX (shrug, deadpan):
+
+[end] W OR L? | tell me in the comments

@@ -1,0 +1,128 @@
+TITLE: Three Fits Three Plans
+COVER: THREE FITS | THREE PLANS | (one of them is a lie)
+FORMAT: 9x16
+STYLE: pastel
+CAPTIONS: none
+CAMERA: off
+SOUNDS: on
+MUSIC: strut
+TRANSITION: cut
+
+CAST: max | stick | short | black | tan
+CAST: max | shoes:loafer | wrist:watch | neck:chain
+
+# =====================================================================
+[title big] THREE FITS | three plans
+
+# ------------------------------------------------------------ fit one
+# Dinner. Loafers, watch, chain - the fit that is trying, and it knows it.
+[scene closet]
+[stage] max
+[wear] max off
+[shot] fit
+[move] push
+MAX (fitfront, smug):
+
+[label] FIT ONE
+[shot] fit
+[move] push
+MAX (turntoside, confident):
+
+[shot] fit
+[move] left
+MAX (backpose):
+
+[shot] fit
+MAX (watchshow, proud):
+
+[shot] fit
+[move] pull
+MAX (shoeflex, smug):
+
+[label] DINNER, 8PM
+[shot] fit
+[move] right
+MAX (handsinpockets, confident):
+
+# ------------------------------------------------------------ fit two
+# Gym. Runners, a wrist band, nothing on the neck. The transition is the
+# whole point of a fashion reel, so this one gets the hand across the lens.
+[trans] handcover
+[scene driveway]
+[stage] max
+[wear] max gymbro
+[hold] max bag
+[shot] fit
+[move] push
+MAX (fitfront, focused):
+
+[label] FIT TWO
+[shot] fit
+[move] up
+MAX (turntoside, focused):
+
+[hold] max none
+[shot] fit
+[move] pull
+MAX (doublebicep, smug):
+
+[shot] fit
+[move] push
+MAX (leanoncar, confident):
+
+[label] GYM, 6AM
+[shot] fit
+[move] left
+MAX (armscrossed, focused):
+
+# ---------------------------------------------------------- fit three
+[trans] spin
+[scene creatorstudio]
+[stage] max
+[wear] max newbie
+[hold] max none
+[shot] fit
+MAX (fitfront, neutral):
+
+[label] FIT THREE
+[shot] fit
+[move] push
+MAX (lookdownatfit, bored):
+
+[shot] fit
+[move] right
+MAX (shoeflex, deadpan):
+
+# --------------------------------------------------------- the truth
+[trans] snap
+[scene gamingroom]
+[stage] max
+[hold] max controller
+[look] max phone
+[shot] mid
+[move] pull
+MAX (gaming, blissed):
+
+[shot] mid
+[move] push
+[counter] PLANS TONIGHT | 0
+[move] push
+MAX (gaming, happy):
+
+[music quiet]
+[shot] mid
+[label] 6:41 PM
+[move] left
+MAX (gaming, blissed):
+
+[shot] close
+[move] push
+[pause] 1.0
+
+[scene gamingroom]
+[stage] max
+[shot] mid
+[move] push
+MAX (victory, wired):
+
+[end big] FIT THREE WINS | every single time

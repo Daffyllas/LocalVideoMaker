@@ -1,0 +1,1105 @@
+TITLE: Were Ancient Humans Jealous?
+PLATES: jealous
+COVER: WERE CAVEMEN | JEALOUS? | (the answer is older than us)
+FORMAT: 16x9
+STYLE: inkline
+CAMERA: off
+COLOUR: vivid
+CAPTIONS: off
+MUSIC: playful
+SOUNDS: on
+VOICE: narrator | eleven:Eric
+PACE: 0.95
+CAST: grug | stick | short | black | pale | loincloth
+CAST: una | skirt | long | black | pale | gatherer
+CAST: bo | stick | curly | brown | pale | hides | beard
+CAST: kid | child | short | black | tan | loincloth
+CAST: doc | stick | short | brown | pale | labcoat | glasses
+CAST: indy | stick | short | brown | tan | explorer
+CAST: rich | stick | short | black | olive | king | beard
+CAST: ea | stick | short | black | olive | sumerian | beard
+CAST: ra | stick | short | black | bronze | egyptian
+CAST: nikos | stick | curly | black | olive | toga | beard
+CAST: kalli | skirt | bun | black | olive | toga
+CAST: vesp | stick | short | grey | pale | toga
+CAST: julia | skirt | bun | brown | pale | toga
+CAST: cat | stick | curly | brown | pale | toga
+CAST: nea | stick | short | black | pale | hides | beard | height:0.9
+CAST: zana | skirt | long | brown | pale | gatherer
+# "Were Ancient Humans Jealous?" - storyteller cut, same voice and mood as sleep /
+# toilet / injury: calm, second person, short sentences, no contractions, dry humour,
+# a yes/no question in the hook answered at the end, a reality check, a mid-video
+# subscribe. ONE SENTENCE PER BEAT.
+# Facts (checked): dogs - Harris & Prouvost, PLOS ONE 2014: 36 dogs, owners played with a
+# stuffed animated dog, a jack-o'-lantern and a pop-up book; about a third tried to get
+# between owner and toy dog, about a quarter snapped at it; titi monkeys - Maninger, Bales
+# et al., Frontiers in Ecology and Evolution 2017: males watching their partner with a
+# stranger male, more activity in the cingulate cortex (social pain) and lateral septum,
+# testosterone and cortisol up; capuchins - Brosnan & de Waal, Nature 2003: cucumber vs
+# grapes, the cheated monkey refused or threw the cucumber; infants show jealousy-like
+# reactions by about six months (Hart & Carrington 2002); !Kung "insulting the meat"
+# (R. B. Lee, "Eating Christmas in the Kalahari", 1969); !Kung meat belongs to the
+# owner of the arrow and hunters lend arrows; partible paternity in lowland South America,
+# Bari children with secondary fathers more likely to survive (Beckerman et al. 1998);
+# Hammurabi laws 129 and 132 (adultery: both bound and thrown in the water unless the
+# husband pardons; a wife only accused jumps into the river); Ptahhotep's maxims warn men
+# visiting a house to keep away from the women; ancient Greek binding spells on lead
+# tablets (katadesmoi), some to win a lover or split a couple; Hera's jealousy in myth;
+# Augustus' Lex Julia de adulteriis (18 BC) and the exile of his daughter Julia to
+# Pandateria (2 BC).
+# ============================================ cold open
+[scene field]
+[plate ad_meadow_green]
+[stage] grug
+[world] off
+[do] grug fishproud
+[shot] wide
+[move] still
+NARRATOR (neutral): Imagine you are a caveman, and today you caught a fish.
+[world] off
+[do] grug fishproud proud@proud
+[shot] wide
+[move] still
+NARRATOR (neutral): A nice one. You carry it home, very proud.
+[scene field]
+[plate ad_meadow_green]
+[stage] grug, bo
+[world] off
+[do] grug fishproud
+[do] bo bigfish
+[shot] wide
+[move] still
+NARRATOR (neutral): Then another caveman walks in. With a much bigger fish.
+[scene field]
+[plate ad_meadow_green]
+[stage] una, bo
+[world] off
+[do] una smileat
+[do] bo bigfish
+[shot] wide
+[move] still
+NARRATOR (neutral): And your partner smiles at him.
+[scene field]
+[plate ad_meadow_green]
+[stage] grug
+[world] off
+[do] grug jealousburn
+[shot] mid
+[move] still
+NARRATOR (neutral): Suddenly, something burns inside your chest.
+[world] off
+[do] grug jealousburn glare@stare
+[shot] wide
+[move] still
+NARRATOR (neutral): Your face goes hot. Your fists close. You stare at that fish like it insulted your family.
+[world] off
+[cue] Jealousy | label JEALOUSY
+[do] grug greenmonster
+[shot] mid
+[move] still
+NARRATOR (neutral): That feeling has a name. Jealousy.
+[world] off
+[do] grug heartpound
+[shot] wide
+[move] still
+NARRATOR (neutral): Your heart beats faster. Your stomach drops. Your brain treats it like a danger.
+[scene field]
+[plate ad_meadow_green]
+[stage] una, grug
+[world] off
+[do] una shrug
+[do] grug mateguard
+[shot] wide
+[move] still
+NARRATOR (neutral): Jealousy is the fear of losing what you have.
+[scene field]
+[plate ad_meadow_green]
+[stage] grug, bo
+[world] off
+[do] grug envyfish
+[do] bo bigfish
+[shot] wide
+[move] still
+NARRATOR (neutral): Envy is wanting what someone else has. Like that fish.
+[scene cave]
+[plate pl_cave_slab]
+[stage] grug
+[world] off
+[do] grug pointup
+[shot] mid
+[move] still
+NARRATOR (neutral): But here is the question.
+[world] off
+[pop question above]
+[do] grug shrug
+[shot] wide
+[move] still
+NARRATOR (neutral): Did cavemen really feel it? Or did we invent jealousy later, with houses, money and marriage?
+[title] WERE ANCIENT HUMANS | JEALOUS?
+[scene cave]
+[plate pl_cave_slab]
+[stage] grug
+[world] off
+[do] grug pointup readcomments@comments
+[shot] mid
+[move] still
+NARRATOR (neutral): But first, a quick yes or no in the comments.
+[world] off
+[pop question above]
+[do] grug jealousburn
+[shot] wide
+[move] still
+NARRATOR (neutral): Were ancient humans jealous, just like us?
+[world] off
+[do] grug pointup proud@end
+[shot] mid
+[move] still
+NARRATOR (neutral): Hold on to that answer. I am asking again at the end.
+# ============================================ animals
+[scene living]
+[plate ad_hospital_room]
+[stage] doc
+[world] off
+[label] ANIMALS
+[do] doc dogpet
+[shot] wide
+[move] still
+NARRATOR (neutral): Let us start somewhere surprising. With your dog.
+[world] off
+[do] doc dogjealous
+[shot] wide
+[move] still
+NARRATOR (neutral): In twenty fourteen, scientists asked dog owners to ignore their dogs, and play with a toy dog instead.
+[world] off
+[do] doc dogtoy
+[shot] mid
+[move] still
+NARRATOR (neutral): A toy dog that barked and wagged its tail.
+[world] off
+[do] doc dogangry
+[shot] wide
+[move] still
+NARRATOR (neutral): The real dogs did not like it at all.
+[world] off
+[do] doc dogshove
+[shot] mid
+[move] still
+NARRATOR (neutral): About a third tried to push in between their owner and the toy.
+[world] off
+[do] doc dogsnap
+[shot] wide
+[move] still
+NARRATOR (neutral): About a quarter of them snapped at it.
+[world] off
+[do] doc dogbook
+[shot] wide
+[move] still
+NARRATOR (neutral): When the owners played with a pumpkin lantern or a book instead, the dogs barely cared.
+[world] off
+[do] doc dogsnap gasp@jealous
+[shot] wide
+[move] still
+NARRATOR (neutral): So the dogs were not bored. They were jealous.
+[scene forest]
+[plate pl_sulawesi]
+[stage] doc
+[world] off
+[do] doc titicouple
+[shot] wide
+[move] still
+NARRATOR (neutral): Then there are titi monkeys, small monkeys that stay with one partner for life.
+[world] off
+[do] doc titiwatch
+[shot] wide
+[move] still
+NARRATOR (neutral): Scientists let a male watch his partner sit next to a stranger.
+[scene lab]
+[plate pl_lab]
+[stage] doc
+[world] off
+[do] doc brainscan
+[shot] wide
+[move] still
+NARRATOR (neutral): Then they scanned his brain.
+[world] off
+[do] doc brainpain
+[shot] mid
+[move] still
+NARRATOR (neutral): The part that lit up is the same part linked to social pain in humans.
+[world] off
+[do] doc hormonebars
+[shot] wide
+[move] still
+NARRATOR (neutral): His stress hormone went up. So did his testosterone.
+[scene lab]
+[plate pl_lab]
+[stage] doc
+[world] off
+[do] doc greenmonster
+[shot] wide
+[move] still
+NARRATOR (neutral): And there is envy too, which is jealousy's little cousin.
+[world] off
+[do] doc capuchin
+[shot] wide
+[move] still
+NARRATOR (neutral): Two capuchin monkeys did the same task. One got a cucumber. The other got a grape.
+[world] off
+[do] doc cucumberthrow
+[shot] wide
+[move] still
+NARRATOR (neutral): The one with the cucumber looked at the grape, and threw his cucumber right back.
+[world] off
+[do] doc capuangry
+[shot] mid
+[move] still
+NARRATOR (neutral): Same work. Worse pay. He was furious.
+[scene living]
+[plate ad_hospital_room]
+[stage] una, kid
+[world] off
+[do] una dollhug
+[do] kid babycry
+[shot] wide
+[move] still
+NARRATOR (neutral): And human babies? By about six months old, many get upset when their mother cuddles a doll.
+[scene living]
+[plate ad_hospital_room]
+[stage] kid
+[world] off
+[do] kid babycry
+[shot] mid
+[move] still
+NARRATOR (neutral): Nobody teaches them that.
+[scene living]
+[plate ad_hospital_room]
+[stage] una, kid
+[world] off
+[do] una carrybaby
+[do] kid jealousburn
+[shot] wide
+[move] still
+NARRATOR (neutral): And every parent knows what happens when a second baby arrives.
+[scene living]
+[plate ad_hospital_room]
+[stage] kid
+[world] off
+[do] kid babycry
+[shot] wide
+[move] still
+NARRATOR (neutral): Suddenly the big brother wants to be carried again too.
+[scene lab]
+[plate pl_lab]
+[stage] doc
+[world] off
+[pop question above]
+[do] doc shrug
+[shot] mid
+[move] still
+NARRATOR (neutral): Why does that matter?
+[world] off
+[do] doc timeline
+[shot] wide
+[move] still
+NARRATOR (neutral): Because if dogs, monkeys and babies feel it, jealousy is much older than the first city.
+[world] off
+[do] doc timelineold
+[shot] mid
+[move] still
+NARRATOR (neutral): It is probably older than humans.
+# ============================================ why jealousy exists
+[scene field]
+[plate ad_meadow_green]
+[stage] grug
+[world] off
+[label] WHY?
+[do] grug jealousburn
+[shot] wide
+[move] still
+NARRATOR (neutral): So why would nature give us such an uncomfortable feeling?
+[scene field]
+[plate pl_campfire]
+[stage] grug, una, bo, zana
+[world] off
+[do] grug sitwatch
+[do] una sitwatch
+[do] bo sitwatch
+[do] zana sitwatch
+[shot] wide
+[move] still
+NARRATOR (neutral): Think about life in a small band of hunters and gatherers.
+[scene field]
+[plate pl_campfire]
+[stage] una, grug
+[world] off
+[do] una carrybaby
+[do] grug bringmeat
+[shot] wide
+[move] still
+NARRATOR (neutral): Raising a child took years. And it took two people, often more.
+[scene field]
+[plate ad_meadow_green]
+[stage] grug
+[world] off
+[do] grug losepartner
+[shot] wide
+[move] still
+NARRATOR (neutral): Losing your partner could mean losing food, protection, and help with the children.
+[world] off
+[cue] alarm | label AN ALARM
+[do] grug alarmbell
+[shot] mid
+[move] still
+NARRATOR (neutral): So jealousy works like an alarm.
+[scene field]
+[plate ad_meadow_green]
+[stage] grug, bo
+[world] off
+[do] grug alarmbell
+[do] bo smileat
+[shot] wide
+[move] still
+NARRATOR (neutral): Ring, ring. Someone might take what you need.
+[scene field]
+[plate ad_meadow_green]
+[stage] una, grug, bo
+[world] off
+[do] una shrug
+[do] grug mateguard
+[do] bo bigfish
+[shot] wide
+[move] still
+NARRATOR (neutral): And the alarm makes you do something about it.
+[world] off
+[do] una shrug
+[do] grug mateguard glare@sharper
+[do] bo bigfish
+[shot] wide
+[move] still
+NARRATOR (neutral): Stay closer. Guard more. Look sharper.
+[scene forest]
+[plate ad_forest_floor]
+[stage] doc
+[world] off
+[do] doc chimpchase
+[shot] wide
+[move] still
+NARRATOR (neutral): Chimpanzees do the same. A big male will chase other males away from a female he wants.
+[world] off
+[cue] guarding | label MATE GUARDING
+[do] doc chimpguard
+[shot] mid
+[move] still
+NARRATOR (neutral): Scientists call it mate guarding. It is not romantic. But it works.
+[scene field]
+[plate pl_campfire]
+[stage] grug, una
+[world] off
+[do] grug proud
+[do] una proud
+[shot] wide
+[move] still
+NARRATOR (neutral): Most hunter-gatherer marriages were one man and one woman.
+[scene field]
+[plate ad_meadow_green]
+[stage] una, grug, zana
+[world] off
+[do] una jealousburn
+[do] grug proud
+[do] zana jealousburn
+[shot] wide
+[move] still
+NARRATOR (neutral): Some men had two wives.
+[world] off
+[do] una glare
+[do] grug gasp
+[do] zana glare
+[shot] wide
+[move] still
+NARRATOR (neutral): Ask anyone in those families. It did not always go smoothly.
+# ============================================ hunter-gatherers
+[scene cave]
+[plate pl_dig]
+[stage] indy
+[world] off
+[label] HUNTER-GATHERERS
+[do] indy shrug
+[shot] wide
+[move] still
+NARRATOR (neutral): But cavemen did not leave diaries.
+[scene field]
+[plate pl_cave_sunset]
+[stage] indy
+[world] off
+[do] indy binocs shrug@history
+[shot] wide
+[move] still
+NARRATOR (neutral): So scientists study the hunter-gatherers who still live today, to see how people may have lived for most of history.
+[scene field]
+[plate pl_cave_sunset]
+[stage] grug, bo
+[world] off
+[do] grug fightrival
+[do] bo fightrival
+[shot] wide
+[move] still
+NARRATOR (neutral): Among the Kung people of the Kalahari Desert, a lot of arguments started the same way.
+[scene field]
+[plate pl_cave_sunset]
+[stage] una, bo
+[world] off
+[do] una kiss
+[do] bo kiss
+[shot] wide
+[move] still
+NARRATOR (neutral): Over love affairs.
+[scene field]
+[plate pl_cave_sunset]
+[stage] grug, bo
+[world] off
+[do] grug smash
+[do] bo gasp
+[shot] wide
+[move] still
+NARRATOR (neutral): Some of those fights became truly dangerous.
+[scene field]
+[plate pl_cave_sunset]
+[stage] una
+[world] off
+[do] una proud pointup@tricks
+[shot] wide
+[move] still
+NARRATOR (neutral): So these groups had clever tricks to keep jealousy and envy from tearing the camp apart.
+[scene field]
+[plate pl_cave_sunset]
+[stage] bo
+[world] off
+[label] INSULT THE MEAT
+[do] bo meatbrag
+[shot] wide
+[move] still
+NARRATOR (neutral): Trick number one. Insult the meat.
+[scene field]
+[plate pl_cave_sunset]
+[stage] bo, grug
+[world] off
+[do] bo bringmeat
+[do] grug shrug
+[shot] wide
+[move] still
+NARRATOR (neutral): When a hunter brought home a big animal, nobody said thank you.
+[scene field]
+[plate pl_cave_sunset]
+[stage] grug, bo
+[world] off
+[do] grug meatinsult
+[do] bo meatsad
+[shot] wide
+[move] still
+NARRATOR (neutral): They said, is that all? It is just a bag of bones.
+[scene field]
+[plate pl_cave_sunset]
+[stage] grug
+[world] off
+[do] grug politeargue
+[shot] mid
+[move] still
+NARRATOR (neutral): A Kung man once explained why.
+[scene field]
+[plate pl_cave_sunset]
+[stage] bo
+[world] off
+[do] bo crownbrag smash@hurt
+[shot] wide
+[move] still
+NARRATOR (neutral): If a young hunter gets too proud, he starts to think he is a chief. And then he might hurt someone.
+[scene field]
+[plate pl_cave_sunset]
+[stage] grug, bo
+[world] off
+[do] grug meatinsult
+[do] bo meatsad
+[shot] wide
+[move] still
+NARRATOR (neutral): So they cooled his heart with jokes.
+[scene field]
+[plate pl_cave_sunset]
+[stage] grug, bo
+[world] off
+[label] SWAP ARROWS
+[do] grug arrowswap
+[do] bo arrowswap
+[shot] wide
+[move] still
+NARRATOR (neutral): Trick number two. Swap arrows.
+[world] off
+[do] grug proud
+[do] bo bringmeat
+[shot] wide
+[move] still
+NARRATOR (neutral): The meat belonged to the person who owned the arrow, not the one who shot it.
+[world] off
+[do] grug handshake
+[do] bo handshake
+[shot] wide
+[move] still
+NARRATOR (neutral): So hunters lent each other arrows, and the credit got shared around.
+[world] off
+[do] grug bellylaugh
+[do] bo bellylaugh
+[shot] wide
+[move] still
+NARRATOR (neutral): Nobody could brag. Nobody had to be jealous.
+[scene field]
+[plate pl_campfire]
+[stage] una, zana
+[world] off
+[label] GOSSIP
+[do] una gossip
+[do] zana gossip
+[shot] wide
+[move] still
+NARRATOR (neutral): Trick number three. Gossip.
+[world] off
+[do] una gossip
+[do] zana gossip
+[shot] wide
+[move] still
+NARRATOR (neutral): In a camp of thirty people, if someone cheated, everyone knew by sunset.
+[world] off
+[do] una gossip
+[do] zana gossip pointlaugh@courtroom
+[shot] wide
+[move] still
+NARRATOR (neutral): Gossip was the newspaper, the police and the courtroom, all at once.
+[scene forest]
+[plate pl_sulawesi]
+[stage] indy
+[world] off
+[do] indy binocs
+[shot] wide
+[move] still
+NARRATOR (neutral): And in parts of the Amazon, some peoples had an even stranger idea.
+[scene forest]
+[plate pl_sulawesi]
+[stage] grug, kid, bo
+[world] off
+[cue] father | label MORE THAN ONE FATHER
+[do] kid twodads
+[do] grug proud
+[do] bo proud
+[shot] wide
+[move] still
+NARRATOR (neutral): They believed a baby could have more than one father.
+[world] off
+[do] kid twodads
+[do] grug bringmeat
+[do] bo bringmeat
+[shot] wide
+[move] still
+NARRATOR (neutral): So both men helped to feed and protect the child.
+[world] off
+[do] kid kidhold
+[do] grug proud
+[do] bo proud
+[shot] wide
+[move] still
+NARRATOR (neutral): Among the Bari people, children with a second father were more likely to survive.
+[scene forest]
+[plate pl_sulawesi]
+[stage] grug, bo
+[world] off
+[do] grug handshake
+[do] bo handshake
+[shot] wide
+[move] still
+NARRATOR (neutral): Jealousy did not disappear. But rivals became helpers.
+[scene cave]
+[plate pl_cave_slab]
+[stage] grug
+[world] off
+[do] grug gasp
+[shot] mid
+[move] still
+NARRATOR (neutral): And here is a fun one.
+[scene lab]
+[plate pl_lab]
+[stage] doc
+[world] off
+[cue] Neanderthal | label NEANDERTHAL DNA
+[do] doc dnahelix
+[shot] wide
+[move] still
+NARRATOR (neutral): Most people alive today carry a little bit of Neanderthal DNA.
+[scene field]
+[plate ad_meadow_green]
+[stage] una, nea
+[world] off
+[do] una shywave
+[do] nea shywave
+[shot] wide
+[move] still
+NARRATOR (neutral): That means, long ago, humans and Neanderthals had children together.
+[scene field]
+[plate ad_meadow_green]
+[stage] grug, bo
+[world] off
+[do] grug jealousburn
+[do] bo gasp
+[shot] wide
+[move] still
+NARRATOR (neutral): Now picture the faces of everyone else in the tribe.
+[scene field]
+[plate ad_meadow_green]
+[stage] grug
+[world] off
+[do] grug greenmonster
+[shot] mid
+[move] still
+NARRATOR (neutral): Somebody, somewhere, was definitely jealous.
+[scene field]
+[plate ad_meadow_green]
+[stage] grug, una
+[world] off
+[do] grug kiss
+[do] una kiss
+[shot] wide
+[move] still
+NARRATOR (neutral): And we know Stone Age people loved deeply, because of how they buried each other.
+[scene cave]
+[plate pl_dig]
+[stage] indy
+[world] off
+[cue] Italy | label ~6,000 YEARS OLD
+[do] indy brushskel
+[shot] wide
+[move] still
+NARRATOR (neutral): In Italy, archaeologists found two skeletons about six thousand years old, buried in a hug.
+[scene library]
+[plate pl_museum]
+[stage] doc
+[world] off
+[do] doc loverscard
+[shot] wide
+[move] still
+NARRATOR (neutral): They are called the Lovers of Valdaro.
+[scene field]
+[plate pl_cave_sunset]
+[stage] grug, una
+[world] off
+[do] grug kiss alarmbell@afraid
+[do] una kiss
+[shot] wide
+[move] still
+NARRATOR (neutral): Where there is love like that, there is usually someone afraid to lose it.
+# ============================================ reality check + subscribe
+[scene cave]
+[plate pl_cave_slab]
+[stage] grug
+[world] off
+[label] REALITY CHECK
+[do] grug pointup
+[shot] mid
+[move] still
+NARRATOR (neutral): Now, a reality check.
+[scene cave]
+[plate pl_dig]
+[stage] indy
+[world] off
+[do] indy dig_nothing
+[shot] wide
+[move] still
+NARRATOR (neutral): Feelings do not turn into fossils.
+[world] off
+[do] indy dig_nothing shrug@thought
+[shot] wide
+[move] still
+NARRATOR (neutral): We cannot dig up a jealous thought from forty thousand years ago.
+[scene field]
+[plate pl_cave_sunset]
+[stage] indy
+[world] off
+[do] indy binocs shrug@modern
+[shot] wide
+[move] still
+NARRATOR (neutral): Living hunter-gatherers are not cavemen either. They are modern people, with their own long history.
+[scene lab]
+[plate pl_lab]
+[stage] doc
+[world] off
+[do] doc cluewall
+[shot] wide
+[move] still
+NARRATOR (neutral): So all of this is a careful guess, built from many clues.
+[scene cave]
+[plate pl_cave_slab]
+[stage] grug
+[world] off
+[do] grug pointup wincheer@subscribe
+[shot] mid
+[move] still
+NARRATOR (neutral): By the way, if you are enjoying this, hit like and subscribe.
+[world] off
+[do] grug jealousburn bellylaugh@Actually
+[shot] wide
+[move] still
+NARRATOR (neutral): Do not make the other channels jealous. Actually, do.
+# ============================================ written down
+[scene library]
+[plate pl_mesopotamia]
+[stage] ea
+[world] off
+[label] WRITTEN IN STONE
+[do] ea readtablet
+[shot] wide
+[move] still
+NARRATOR (neutral): The moment people started writing, jealousy showed up almost right away.
+[scene library]
+[plate pl_sumer_stage]
+[stage] rich
+[world] off
+[cue] Hammurabi | label HAMMURABI
+[do] rich lawstone
+[shot] wide
+[move] still
+NARRATOR (neutral): About three thousand seven hundred years ago, King Hammurabi of Babylon carved his laws into stone.
+[world] off
+[do] rich lawcheat
+[shot] wide
+[move] still
+NARRATOR (neutral): And some of them were about cheating.
+[world] off
+[do] rich lawstone riverthrow@thrown
+[shot] wide
+[move] still
+NARRATOR (neutral): If a married woman was caught with another man, both could be tied up and thrown into the water.
+[world] off
+[do] rich forgive
+[shot] wide
+[move] still
+NARRATOR (neutral): Unless the husband forgave her. Then the king could forgive the other man too.
+[scene field]
+[plate ad_meadow_green]
+[stage] una
+[world] off
+[pop question above]
+[do] una gasp
+[shot] mid
+[move] still
+NARRATOR (neutral): And if a wife was only accused, without proof?
+[scene field]
+[plate ad_meadow_green]
+[stage] una
+[world] off
+[do] una riverjump
+[shot] wide
+[move] still
+NARRATOR (neutral): She could be asked to jump into the river. If she survived, she was innocent.
+[scene library]
+[plate pl_sumer_stage]
+[stage] rich
+[world] off
+[do] rich lawstone
+[shot] mid
+[move] still
+NARRATOR (neutral): Jealousy, written into the law.
+[scene library]
+[plate pl_egypt_hall]
+[stage] ra
+[world] off
+[cue] Ptahhotep | label PTAHHOTEP
+[do] ra papyrus
+[shot] wide
+[move] still
+NARRATOR (neutral): In ancient Egypt, a wise man named Ptahhotep wrote advice for young men.
+[world] off
+[do] ra ptahwarn
+[shot] wide
+[move] still
+NARRATOR (neutral): If you visit a friend's house, he said, stay away from the women there.
+[world] off
+[do] ra losepartner
+[shot] wide
+[move] still
+NARRATOR (neutral): Many men have been ruined that way.
+[world] off
+[do] ra lovepoem
+[shot] wide
+[move] still
+NARRATOR (neutral): The Egyptians also wrote love poems, more than three thousand years old.
+[world] off
+[do] ra lovepoem jealousburn@jealous
+[shot] wide
+[move] still
+NARRATOR (neutral): And some of them sound a lot like a jealous text message.
+# ============================================ greece and rome
+[scene field]
+[plate ad_meadow_green]
+[stage] kalli
+[world] off
+[label] GREECE
+[do] kalli heraangry
+[shot] wide
+[move] still
+NARRATOR (neutral): The ancient Greeks put jealousy right at the top. In their gods.
+[scene field]
+[plate ad_meadow_green]
+[stage] kalli, nikos
+[world] off
+[do] kalli heraangry
+[do] nikos shywave
+[shot] wide
+[move] still
+NARRATOR (neutral): Hera, queen of the gods, was famous for her jealousy, because her husband Zeus kept falling in love with other women.
+[scene field]
+[plate ad_meadow_green]
+[stage] kalli
+[world] off
+[do] kalli heraangry
+[shot] mid
+[move] still
+NARRATOR (neutral): In the myths, she punished his lovers again and again.
+[world] off
+[do] kalli shrug
+[shot] mid
+[move] still
+NARRATOR (neutral): Real Greeks did something sneakier.
+[world] off
+[do] kalli cursetablet cursebury@buried
+[shot] wide
+[move] still
+NARRATOR (neutral): They scratched spells onto thin sheets of lead, and buried them.
+[world] off
+[do] kalli curselove
+[shot] mid
+[move] still
+NARRATOR (neutral): Some spells were to make someone fall in love with them.
+[world] off
+[do] kalli cursebreak
+[shot] wide
+[move] still
+NARRATOR (neutral): Others were to break up a couple they were jealous of.
+[scene field]
+[plate ad_meadow_green]
+[stage] kalli
+[world] off
+[cue] Zelos | label ZELOS
+[do] kalli greenmonster
+[shot] mid
+[move] still
+NARRATOR (neutral): The Greeks even had a word for this feeling. Zelos.
+[world] off
+[cue] zeal | label ZEAL + JEALOUS
+[do] kalli greenmonster pointup@zeal
+[shot] wide
+[move] still
+NARRATOR (neutral): From that one word, we get both zeal and jealous.
+[scene cave]
+[plate pl_dig]
+[stage] indy
+[world] off
+[do] indy dig_tablet
+[shot] wide
+[move] still
+NARRATOR (neutral): Archaeologists have found hundreds of these curse tablets.
+[scene tavern]
+[plate pl_roman_bath]
+[stage] vesp
+[world] off
+[label] ROME
+[do] vesp augustlaw
+[shot] wide
+[move] still
+NARRATOR (neutral): And the Romans? Emperor Augustus made cheating a crime.
+[scene tavern]
+[plate pl_roman_bath]
+[stage] julia
+[world] off
+[do] julia gasp
+[shot] wide
+[move] still
+NARRATOR (neutral): Then his own daughter, Julia, was accused of breaking that law.
+[scene field]
+[plate ad_meadow_green]
+[stage] julia
+[world] off
+[do] julia exileboat
+[shot] wide
+[move] still
+NARRATOR (neutral): He did not forgive her. He sent her away to a tiny island.
+[scene tavern]
+[plate pl_roman_bath]
+[stage] vesp
+[world] off
+[do] vesp sighpalm
+[shot] wide
+[move] still
+NARRATOR (neutral): Even an emperor could not control jealousy. Not even in his own family.
+[scene tavern]
+[plate pl_roman_bath]
+[stage] cat
+[world] off
+[do] cat lovepoem
+[shot] wide
+[move] still
+NARRATOR (neutral): A Roman poet named Catullus fell in love with a woman he called Lesbia.
+[world] off
+[do] cat lovepoem jealousburn@lovers
+[shot] wide
+[move] still
+NARRATOR (neutral): She had other lovers. So he wrote poems about it.
+[world] off
+[do] cat jealousburn heartpound@tearing
+[shot] wide
+[move] still
+NARRATOR (neutral): His most famous one is only two lines long. I hate her, and I love her, and it is tearing me apart.
+# ============================================ the answer
+[scene field]
+[plate ad_meadow_green]
+[stage] grug
+[world] off
+[do] grug pointup
+[shot] wide
+[move] still
+NARRATOR (neutral): So now, go back to the beginning.
+[world] off
+[do] grug fishproud
+[shot] mid
+[move] still
+NARRATOR (neutral): You, a caveman, holding your little fish.
+[scene field]
+[plate ad_meadow_green]
+[stage] una, bo
+[world] off
+[do] una smileat
+[do] bo bigfish
+[shot] wide
+[move] still
+NARRATOR (neutral): Your partner smiling at the man with the bigger fish.
+[scene field]
+[plate ad_meadow_green]
+[stage] grug
+[world] off
+[pop question above]
+[do] grug jealousburn
+[shot] wide
+[move] still
+NARRATOR (neutral): Were ancient humans jealous?
+[world] off
+[do] grug wincheer
+[shot] mid
+[move] still
+NARRATOR (neutral): Almost certainly, yes.
+[world] off
+[do] grug greenmonster
+[shot] wide
+[move] still
+NARRATOR (neutral): Dogs feel it. Monkeys feel it. Babies feel it. Our ancestors felt it too.
+[scene library]
+[plate pl_sumer_stage]
+[stage] rich
+[world] off
+[do] rich lawstone
+[shot] wide
+[move] still
+NARRATOR (neutral): What changed over time was not the feeling. It was the rules around it.
+[scene field]
+[plate pl_campfire]
+[stage] grug, una
+[world] off
+[do] grug mateguard
+[do] una proud
+[shot] wide
+[move] still
+NARRATOR (neutral): Jealousy can protect love.
+[scene field]
+[plate ad_meadow_green]
+[stage] grug
+[world] off
+[do] grug campsplit
+[shot] wide
+[move] still
+NARRATOR (neutral): But it can also burn the whole camp down.
+[scene cave]
+[plate pl_cave_slab]
+[stage] grug
+[world] off
+[do] grug phonescroll
+[shot] wide
+[move] still
+NARRATOR (neutral): And today, we have found a whole new way to feel it.
+[world] off
+[do] grug phonescroll jealousburn@fish
+[shot] wide
+[move] still
+NARRATOR (neutral): We scroll through photos of other people's perfect lives, and their perfect fish.
+[scene field]
+[plate pl_campfire]
+[stage] grug, una
+[world] off
+[do] grug sitwatch
+[do] una sitwatch
+[shot] wide
+[move] still
+NARRATOR (neutral): Our brains are still the brains of hunters, sitting around one small fire.
+[scene field]
+[plate pl_cave_sunset]
+[stage] grug, bo
+[world] off
+[do] grug meatinsult
+[do] bo meatsad
+[shot] wide
+[move] still
+NARRATOR (neutral): Hunters used jokes and swapped arrows. Kings used laws. Greeks used curses.
+[scene cave]
+[plate pl_cave_slab]
+[stage] grug
+[world] off
+[do] grug pointup
+[shot] mid
+[move] still
+NARRATOR (neutral): And the best trick of all is still the oldest one.
+[scene field]
+[plate pl_campfire]
+[stage] grug, bo
+[world] off
+[do] grug sharefish
+[do] bo sharefish
+[shot] wide
+[move] still
+NARRATOR (neutral): Share the fish.
+[scene cave]
+[plate pl_cave_slab]
+[stage] grug
+[world] off
+[pop question above]
+[do] grug jealousburn
+[shot] wide
+[move] still
+NARRATOR (neutral): So answer me again. Yes or no. Were ancient humans jealous, just like us?
+[world] off
+[do] grug readcomments
+[shot] mid
+[move] still
+NARRATOR (neutral): Tell me in the comments. I read every one.
+[world] off
+[do] grug pointup wincheer@subscribe
+[shot] wide
+[move] still
+NARRATOR (neutral): And if this made you smile, like the video and subscribe.
+[scene field]
+[plate ad_meadow_green]
+[stage] grug
+[world] off
+[do] grug jealousburn
+[shot] wide
+[move] still
+NARRATOR (neutral): Next time you feel that burning in your chest, remember.
+[world] off
+[do] grug alarmbell
+[shot] mid
+[move] still
+NARRATOR (neutral): It is not a bug. It is a very, very old alarm.
+[music off]
+[plate pl_cave_slab]
+[end] WERE ANCIENT HUMANS JEALOUS? | Yes or no - tell me in the comments.

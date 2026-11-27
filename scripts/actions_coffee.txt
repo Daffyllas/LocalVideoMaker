@@ -1,0 +1,17 @@
+TITLE: Actions coffee
+STYLE: inkline
+FORMAT: both
+CAPTIONS: pop
+[visual board] JUST A LITTLE COFFEE
+[item] jug | | jug | 100 | orange
+[item] cup | | cup | 0 | teal
+[item] spill | | puddle | 0 | orange
+[place] jug | 25 | 35 | 12
+[place] cup | 65 | 49 | 10
+[place] spill | 65 | 68 | 20
+[action] pour | jug | cup
+NARRATOR: Just a little coffee. That is definitely enough.
+[action] spill | cup | spill
+NARRATOR: And now the table has coffee too.
+NARRATOR: The cup is empty. The mess is still here.
+[visual off]

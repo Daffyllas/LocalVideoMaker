@@ -1,0 +1,48 @@
+TITLE: Two Minutes Away
+COVER: TWO MINUTES | AWAY
+FORMAT: 9x16
+STYLE: pastel
+CAPTIONS: pop
+CAST: mia | skirt | long | brown | tan
+MUSIC: tense
+
+[scene bed]
+[stage] mia
+[hold] mia phone
+[look] mia phone
+MIA (lie, blissed):
+
+[notification] TAXI | 2 minutes away
+[shot] close
+MIA (shockphone, shock):
+
+[scene closet messy]
+[stage] mia
+[hold] mia none
+MIA (search, panic):
+
+[hold] mia clothes
+MIA (dress, wired):
+
+[scene vanity messy]
+[stage] mia
+[hold] mia brush
+[look] mia down
+MIA (makeup, strain):
+
+[notification] TAXI | Your driver has arrived
+MIA (freeze, awkward):
+
+[scene hallway]
+[stage] mia
+[hold] mia none
+MIA (search, panic):
+
+[pop key]
+[hold] mia keys
+MIA (celebrate, happy):
+
+[notification] TAXI | Trip cancelled
+MIA (facepalm, exhausted):
+
+[end] EVERY SINGLE TIME | see you in the next one

@@ -1,0 +1,43 @@
+# ============================================================
+#  THE TWO MINUTES BEFORE I DO  -  a wedding, two characters
+#  Every word here is valid vocabulary, so it renders clean.
+# ============================================================
+
+STYLE: pastel
+CAPTIONS: off
+TITLE: The Two Minutes Before I Do
+COVER: TWO MINUTES | BEFORE | I DO
+VOICE: narrator | clone:voice0
+VOICE: tom | 41
+VOICE: mia | 300
+
+CAST: tom | black | beard
+CAST: mia | blond
+
+[scene field]
+[stage] tom
+NARRATOR: Tom has been standing in this field for eleven minutes and he has completely forgotten how arms work.
+TOM (dazed): Do I hold them like this? Have I always held them like this?
+
+[stage] tom, mia
+NARRATOR: Mia arrives, and discovers she has forgotten every word of the speech she practised for three weeks.
+MIA (shock): I had a whole speech. It is entirely gone.
+
+[diagram meter] COMPOSURE
+NARRATOR: This is completely normal. Adrenaline quietly shuts down the exact parts of your brain you were relying on.
+NARRATOR: Memory, fine motor control and most of your vocabulary all leave the building at the same moment.
+
+[scene field]
+[stage] tom, mia
+[label] THE VOWS
+TOM (happy): For what it is worth, I forgot mine as well.
+MIA (happy): Good. Then we are even, and nobody can prove anything.
+
+[list] WHAT NOBODY REMEMBERS | Their own vows | Where they put the ring | The photographer's name | How to walk normally
+
+[stage] tom, mia
+NARRATOR: They said the two words that actually mattered, and forgot almost everything on either side of them.
+MIA (happy): That was the best two minutes of my entire life.
+TOM (dazed): I genuinely still do not know what I did with my arms.
+
+[end] CONGRATULATIONS. | Nobody remembers the speech anyway.

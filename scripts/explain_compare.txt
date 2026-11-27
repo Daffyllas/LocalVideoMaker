@@ -1,0 +1,15 @@
+TITLE: Visual compare
+STYLE: inkline
+FORMAT: both
+CAPTIONS: pop
+[visual compare] WATCH WHAT CHANGES
+[item] first | First | bar | 100 | teal
+[item] second | Second | bar | 100 | orange
+NARRATOR: Both start with the same amount.
+[animate] first | value | 70 | 0 | 100
+[animate] second | value | 20 | 0 | 100
+NARRATOR: One lasts longer. The other runs out faster.
+NARRATOR: Now you can see the difference.
+[visual off]
+
+NARRATOR: End of example.

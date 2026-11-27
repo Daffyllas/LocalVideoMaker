@@ -1,0 +1,39 @@
+TITLE: I'm Done
+COVER: I'M DONE | (i was not done)
+FORMAT: 9x16
+STYLE: pastel
+CAPTIONS: none
+MUSIC: tense
+CAST: max | stick | short | black | tan | hold:controller
+
+[scene gamingroom]
+[stage] max
+[hold] max headset
+[look] max camera
+MAX (headseton, wired):
+
+[hold] max controller
+[look] max phone
+[shot] mid
+MAX (gaming, strain):
+
+[label] 1 HP
+MAX (gaming, panic):
+
+[sfx] buzz
+[counter] DEFEAT | 0 - 1
+MAX (rage, yell):
+
+[shot] close
+MAX (freeze, deadpan):
+
+[pause] 1.2
+
+[title] I'M DONE
+
+[scene gamingroom]
+[stage] max
+[shot] mid
+MAX (gaming, neutral):
+
+[end] ONE MORE | see you in the next one

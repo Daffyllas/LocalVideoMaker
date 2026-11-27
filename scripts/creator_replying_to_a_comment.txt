@@ -1,0 +1,35 @@
+TITLE: Replying To This One
+COVER: REPLYING TO | THIS ONE
+FORMAT: 9x16
+STYLE: pastel
+CAPTIONS: pop
+CAST: mia | skirt | long | brown | tan
+NARRATOR BODY: mia
+MUSIC: thinking
+
+[scene living]
+[stage] mia
+[hold] mia phone
+[look] mia phone
+[shot] mid
+MIA (scroll, neutral):
+
+[comment] user_9210 | why does she walk like that | 12.4K
+[shot] close
+MIA (shockphone, shock):
+
+MIA (bored, bored): Twelve thousand people agreed with this.
+
+[look] mia camera
+MIA (showphone, smug): So I filmed myself walking.
+
+[comment] off
+[scene street]
+[stage] mia
+[hold] mia none
+MIA (rush, wired):
+
+[label] IT IS WORSE
+MIA (facepalm, embarrassed):
+
+[end] THEY WERE RIGHT | see you in the next one

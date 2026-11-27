@@ -1,0 +1,838 @@
+TITLE: How Did Ancient Humans Go to the Toilet?
+PLATES: toilet
+COVER: HOW DID CAVEMEN | GO TO THE TOILET? | (it's worse than you think)
+FORMAT: 16x9
+STYLE: inkline
+CAMERA: off
+COLOUR: vivid
+CAPTIONS: off
+MUSIC: playful
+SOUNDS: on
+VOICE: narrator | eleven:Eric
+PACE: 0.95
+CAST: grug | stick | short | black | pale | loincloth
+CAST: una | skirt | long | black | pale | gatherer
+CAST: bo | stick | curly | brown | pale | hides | beard
+CAST: nea | stick | short | black | pale | furs | huge | beard | height:0.9
+CAST: ea | stick | short | black | olive | sumerian | beard
+CAST: dev | stick | short | black | tan | peasant
+CAST: rich | stick | short | black | olive | king | beard
+CAST: marcus | stick | short | brown | pale | toga
+CAST: rufus | stick | curly | black | olive | toga | beard
+CAST: titus | stick | short | black | pale | toga
+CAST: vesp | stick | short | grey | pale | king
+CAST: nikos | stick | curly | black | olive | toga | beard
+CAST: li | stick | short | black | pale | peasant
+CAST: wen | stick | long | black | pale | monk
+CAST: ra | stick | short | black | bronze | egyptian
+CAST: sir | stick | short | brown | pale | knight
+CAST: doc | stick | short | brown | pale | labcoat | glasses
+CAST: indy | stick | short | brown | tan | explorer
+# "How Did Ancient Humans Go to the Toilet?" - storyteller cut, same voice and
+# mood as pleasure_story / sleep: calm, second person, short sentences, no
+# contractions, dry humour, a yes/no question in the hook answered at the end,
+# a reality check, a mid-video subscribe. ONE SENTENCE PER BEAT.
+# Facts (checked): oldest human faeces, El Salt, Spain, ~50,000 yrs, Neanderthal,
+# meat + plants (Sistiaga et al. 2014); Mesopotamian built toilets from at least
+# the early 3rd millennium BC, pits of perforated ceramic rings, fewer than half
+# the houses at Nippur and Ur had one (ANE Today); Babylonian toilet demon Shulak;
+# Mohenjo-daro house toilets draining to covered street sewers (~2500 BC);
+# Jerusalem, Armon Hanatziv: 2,700-yr-old private limestone toilet over a cesspit,
+# 30-40 bowls found, perhaps aromatic oils, "only the rich could afford toilets"
+# (Smithsonian 2019); Roman public latrines, benches side by side, e.g. 20 seats
+# at Ostia, Martial's dinner-hunter, sewer gas could catch fire, Fortuna painted
+# on the walls (PopSci / Koloski-Ostrow); tersorium, sponge on a stick rinsed in
+# water or vinegar, its use still debated (NatGeo); fullers used urine, Vespasian's
+# urine tax, "pecunia non olet"; Roman latrines did not cut parasites, waste used
+# as fertiliser (Mitchell, Parasitology 2016); Greek pessoi, pebbles and pottery
+# shards (Charitos et al., BMJ 2012); Han dynasty latrine-over-pigsty models
+# (Art Institute of Chicago); Silk Road hygiene sticks wrapped in cloth, ~2,000
+# yrs, parasite eggs (Xuanquanzhi); Yan Zhitui, 6th c., would not use paper with
+# the Classics on it; 1393 Ming court: 720,000 sheets a year, ~60 x 90 cm, 15,000
+# soft perfumed sheets for the emperor's family; Gayetty's paper 1857 (Wikipedia
+# "Toilet paper"); before it, newspapers and corn cobs.
+# ============================================ cold open
+[scene field]
+[plate ad_meadow_green]
+[stage] grug
+[do] grug urge
+[shot] wide
+[move] still
+NARRATOR (neutral): Imagine you are a caveman, and nature is calling.
+[do] grug notp
+[shot] wide
+[move] still
+NARRATOR (neutral): There is no bathroom. No door. No toilet paper.
+[pop question above]
+[do] grug urge
+[shot] mid
+[move] still
+NARRATOR (neutral): So where do you go?
+[do] grug leafwipe
+[shot] mid
+[move] still
+NARRATOR (neutral): And more importantly, what do you wipe with?
+[pop clock right]
+[do] grug urge
+[shot] wide
+[move] still
+NARRATOR (neutral): For most of human history, this was a real problem. Every single day.
+[scene field]
+[plate ad_meadow_green]
+[stage] rich, li, sir, nikos
+[do] rich queue
+[do] li queue
+[do] sir queue
+[do] nikos queue
+[shot] wide
+[move] still
+NARRATOR (neutral): For kings and farmers, soldiers and philosophers. Everybody has to go.
+[scene field]
+[plate ad_meadow_green]
+[stage] grug
+[do] grug leafwipe yuck@disgusting
+[shot] wide
+[move] still
+NARRATOR (neutral): And the answers people came up with were clever, strange, and sometimes completely disgusting.
+[title] HOW DID ANCIENT HUMANS | GO TO THE TOILET?
+[scene cave]
+[plate pl_cave_fire]
+[stage] grug
+[pop question above]
+[do] grug shrug
+[shot] mid
+[move] still
+NARRATOR (neutral): So what did people really do, before the toilet as we know it?
+[scene cave]
+[plate pl_cave_slab]
+[stage] grug
+[do] grug pointup readcomments@comments
+[shot] mid
+[move] still
+NARRATOR (neutral): But first, give me a quick yes or no in the comments.
+[pop question above]
+[do] grug urge
+[shot] wide
+[move] still
+NARRATOR (neutral): Would you survive one day in the past without toilet paper?
+[do] grug pointup proud@end
+[shot] mid
+[move] still
+NARRATOR (neutral): Hold on to that answer. I am asking again at the end.
+# ============================================ cavemen
+[scene forest]
+[plate ad_forest_floor]
+[stage] grug
+[label] THE CAVEMEN
+[do] grug gaze
+[shot] far
+[move] still
+NARRATOR (neutral): Let us start with the cavemen.
+[do] grug bushgo
+[shot] wide
+[move] still
+NARRATOR (neutral): For hundreds of thousands of years, the toilet was simply outside.
+[do] grug bushgo
+[shot] mid
+[move] still
+NARRATOR (neutral): Behind a bush. Away from camp. Ideally, downhill.
+[do] grug squat
+[shot] wide
+[move] still
+NARRATOR (neutral): And they did not sit. They squatted, like billions of people still do today.
+[do] grug fliespile
+[shot] wide
+[move] still
+NARRATOR (neutral): Why away from camp? Because poop brings flies, and flies bring sickness.
+[do] grug sniffcat
+[shot] wide
+[move] still
+NARRATOR (neutral): And hungry animals could follow the smell.
+[pop question above]
+[do] grug leafwipe
+[shot] mid
+[move] still
+NARRATOR (neutral): So what did a caveman wipe with?
+[do] grug wipeoptions
+[shot] wide
+[move] still
+NARRATOR (neutral): Whatever nature offered. Leaves. Grass. Moss. Smooth stones.
+[scene snow]
+[plate ad_winter_field]
+[stage] grug
+[do] grug snowwipe
+[shot] mid
+[move] still
+NARRATOR (neutral): And in winter, snow.
+[scene forest]
+[plate ad_forest_floor]
+[stage] grug
+[do] grug waterwash
+[shot] wide
+[move] still
+NARRATOR (neutral): In many places, people simply used water and their left hand. Many still do.
+[scene forest]
+[plate ad_forest_floor]
+[stage] grug
+[do] grug itchyleaf
+[shot] wide
+[move] still
+NARRATOR (neutral): Choose the wrong leaf, and you would remember it for days.
+[scene cave]
+[plate pl_dig]
+[stage] indy
+[do] indy dig_poop
+[shot] wide
+[move] still
+NARRATOR (neutral): How do we know any of this? Because some of it is still here.
+[do] indy dig_poop proud@discovered
+[shot] wide
+[move] still
+NARRATOR (neutral): In Spain, at a site called El Salt, scientists found the oldest human poop ever discovered.
+[scene cave]
+[plate pl_cave_fire]
+[stage] nea
+[cue] fifty | label ~50,000 YEARS OLD
+[do] nea proud
+[shot] wide
+[move] still
+NARRATOR (neutral): It is about fifty thousand years old, and it came from a Neanderthal.
+[scene lab]
+[plate pl_lab]
+[stage] doc
+[do] doc grindpoop
+[shot] wide
+[move] still
+NARRATOR (neutral): Scientists ground it into powder and studied it.
+[scene cave]
+[plate pl_cave_fire]
+[stage] nea
+[do] nea eatmeat eatberries@plants
+[shot] wide
+[move] still
+NARRATOR (neutral): It showed that Neanderthals ate meat, but also plants.
+[do] nea eatberries
+[shot] mid
+[move] still
+NARRATOR (neutral): One tiny fossil poop changed what we know about their whole diet.
+[scene library]
+[plate pl_museum]
+[stage] doc
+[cue] coprolite | label COPROLITE
+[do] doc poopcase
+[shot] wide
+[move] still
+NARRATOR (neutral): Fossil poop even has a fancy name. A coprolite.
+[do] doc poopcase proud@Proudly
+[shot] mid
+[move] still
+NARRATOR (neutral): And yes, museums put them on display. Proudly.
+# ============================================ the first toilets
+[scene tavern]
+[plate pl_mesopotamia]
+[stage] ea
+[label] THE FIRST TOILETS
+[do] ea gaze
+[shot] far
+[move] still
+NARRATOR (neutral): Then people started living in towns, and everything changed.
+[stage] ea, dev, rich
+[do] ea queue
+[do] dev queue
+[do] rich queue
+[shot] wide
+[move] still
+NARRATOR (neutral): Thousands of people in one place, all needing to go.
+[stage] ea
+[cue] five | label ~5,000 YEARS AGO
+[do] ea firsttoilet
+[shot] wide
+[move] still
+NARRATOR (neutral): In Mesopotamia, almost five thousand years ago, people built some of the first real toilets.
+[do] ea pitrings
+[shot] wide
+[move] still
+NARRATOR (neutral): A seat of mud brick, over a deep pit lined with clay rings.
+[do] ea queue
+[shot] mid
+[move] still
+NARRATOR (neutral): But fewer than half of the houses had one.
+[do] ea potday
+[shot] wide
+[move] still
+NARRATOR (neutral): Everybody else used a pot, a hole outside, or the street.
+[do] ea toiletdemon
+[shot] wide
+[move] still
+NARRATOR (neutral): And the Babylonians believed something lived down there.
+[do] ea toiletdemon
+[shot] mid
+[move] still
+NARRATOR (neutral): A demon called Shulak. The lurker of the bathroom.
+[do] ea sicktoilet
+[shot] wide
+[move] still
+NARRATOR (neutral): If you got sick after a visit to the toilet, Shulak got the blame.
+[scene tavern]
+[plate pl_great_bath]
+[stage] dev
+[do] dev gaze
+[shot] far
+[move] still
+NARRATOR (neutral): Further east, in the Indus Valley, the city of Mohenjo-daro did something amazing.
+[do] dev drainflush
+[shot] wide
+[move] still
+NARRATOR (neutral): Many homes had a toilet, connected by drains to covered sewers under the street.
+[do] dev drainflush
+[shot] mid
+[move] still
+NARRATOR (neutral): The street drains had covers that workers could lift, to clean them out.
+[cue] four | label ~4,500 YEARS AGO
+[do] dev drainflush proud@years
+[shot] wide
+[move] still
+NARRATOR (neutral): That was about four and a half thousand years ago.
+[do] dev shrug
+[shot] mid
+[move] still
+NARRATOR (neutral): Some cities today still do not have that.
+[scene cave]
+[plate pl_dig]
+[stage] indy
+[cue] two | label ~2,700 YEARS OLD
+[do] indy dig_seat
+[shot] wide
+[move] still
+NARRATOR (neutral): In Jerusalem, archaeologists found a private toilet about two thousand seven hundred years old.
+[do] indy dig_seat
+[shot] mid
+[move] still
+NARRATOR (neutral): It was carved from smooth limestone, with a hole in the middle, over a deep pit.
+[scene throneroom]
+[plate pl_egypt_hall]
+[stage] rich
+[do] rich throne
+[shot] wide
+[move] still
+NARRATOR (neutral): Only the rich could afford one.
+[do] rich airfresh
+[shot] wide
+[move] still
+NARRATOR (neutral): And around it, archaeologists found dozens of little bowls.
+[do] rich airfresh
+[shot] mid
+[move] still
+NARRATOR (neutral): They may have held perfumed oils. Ancient air freshener.
+[scene throneroom]
+[plate pl_egypt_hall]
+[stage] ra
+[do] ra egyptseat
+[shot] wide
+[move] still
+NARRATOR (neutral): In ancient Egypt, some rich homes also had a seat of limestone.
+[do] ra sandpot
+[shot] wide
+[move] still
+NARRATOR (neutral): Under the seat sat a pot, filled with sand.
+[stage] dev
+[do] dev carrypot
+[shot] wide
+[move] still
+NARRATOR (neutral): When the pot was full, a servant carried it away.
+[do] dev carrypot yuck@dream
+[shot] mid
+[move] still
+NARRATOR (neutral): Being the toilet servant was not a dream job.
+# ============================================ rome
+[scene tavern]
+[plate pl_roman_bath]
+[stage] marcus
+[label] ANCIENT ROME
+[do] marcus proud
+[shot] wide
+[move] still
+NARRATOR (neutral): And then came the Romans.
+[stage] marcus, rufus, titus
+[do] marcus latrine
+[do] rufus latrine
+[do] titus latrine
+[shot] wide
+[move] still
+NARRATOR (neutral): Rome had public toilets. And I mean very public.
+[pop cross above]
+[do] marcus latrine
+[do] rufus latrineshy
+[do] titus latrine
+[shot] far
+[move] still
+NARRATOR (neutral): Long stone benches with holes, side by side. No walls. No doors.
+[do] marcus latrine
+[do] rufus latrine
+[do] titus latrine
+[shot] mid
+[move] still
+NARRATOR (neutral): Some were beautiful, with marble seats, statues and running water at your feet.
+[cue] twenty | label 20+ SEATS
+[do] marcus latrine
+[do] rufus latrine
+[do] titus latrine
+[shot] wide
+[move] still
+NARRATOR (neutral): Some had room for twenty people or more.
+[do] marcus latrinechat
+[do] rufus latrinechat
+[do] titus latrinechat
+[shot] wide
+[move] still
+NARRATOR (neutral): And people did not just sit there. They chatted.
+[do] marcus latrinechat
+[do] rufus latrinechat
+[do] titus latrinechat
+[shot] mid
+[move] still
+NARRATOR (neutral): Business. Gossip. The news of the day.
+[stage] rufus
+[do] rufus latrinewait
+[shot] wide
+[move] still
+NARRATOR (neutral): One Roman poet mocked a man who sat in the toilets all day, hoping somebody would invite him to dinner.
+[stage] marcus
+[do] marcus pointup
+[shot] mid
+[move] still
+NARRATOR (neutral): Now, the famous part.
+[scene cave]
+[plate pl_dig]
+[stage] indy
+[do] indy dig_woodseat
+[shot] wide
+[move] still
+NARRATOR (neutral): At Vindolanda, a Roman fort in Britain, archaeologists even found a wooden toilet seat almost two thousand years old.
+[do] indy dig_woodseat proud@museum
+[shot] mid
+[move] still
+NARRATOR (neutral): It is the only one ever found. And yes, it is in a museum.
+[scene tavern]
+[plate pl_roman_bath]
+[stage] marcus
+[cue] tersorium | label TERSORIUM
+[do] marcus spongestick
+[shot] wide
+[move] still
+NARRATOR (neutral): Next to the seats there was often a sponge on a stick. The tersorium.
+[do] marcus spongerinse
+[shot] wide
+[move] still
+NARRATOR (neutral): Many historians think Romans wiped with it, then rinsed it in water or vinegar.
+[stage] marcus, rufus
+[do] marcus spongepass
+[do] rufus spongehorror
+[shot] wide
+[move] still
+NARRATOR (neutral): And then, maybe, left it there for the next person.
+[scene library]
+[plate pl_museum]
+[stage] doc
+[pop question above]
+[do] doc shrug
+[shot] wide
+[move] still
+NARRATOR (neutral): Historians still argue about this. Some think it was only for cleaning the toilet.
+[scene cave]
+[plate pl_cave_slab]
+[stage] grug
+[do] grug leafwipe proud@own
+[shot] mid
+[move] still
+NARRATOR (neutral): Either way, I would bring my own.
+[scene tavern]
+[plate pl_roman_bath]
+[stage] marcus
+[do] marcus latrine
+[shot] wide
+[move] still
+NARRATOR (neutral): Roman toilets had other dangers too.
+[do] marcus latrinefire
+[shot] wide
+[move] still
+NARRATOR (neutral): Gas from the sewer could catch fire, and flames could burst out from under the seats.
+[do] marcus toiletdemon
+[shot] wide
+[move] still
+NARRATOR (neutral): Romans also feared demons and creatures crawling up from below.
+[do] marcus fortunawall
+[shot] wide
+[move] still
+NARRATOR (neutral): So they painted Fortuna, the goddess of luck, on the walls. Just in case.
+[cue] Cloacina | label CLOACINA
+[do] marcus fortunawall
+[shot] mid
+[move] still
+NARRATOR (neutral): They even had a goddess of the sewer. Her name was Cloacina.
+[do] marcus sewerpeek
+[shot] wide
+[move] still
+NARRATOR (neutral): Rome's great sewer, the Cloaca Maxima, was built about two and a half thousand years ago. Parts of it still work today.
+[do] marcus graffiti
+[shot] wide
+[move] still
+NARRATOR (neutral): The walls were also covered in graffiti.
+[do] marcus graffiti
+[shot] mid
+[move] still
+NARRATOR (neutral): One Roman poet even told writers to copy his poems on the toilet walls, so everybody would read them.
+[scene tavern night]
+[plate pl_mesopotamia]
+[stage] marcus
+[do] marcus chamberpot
+[shot] wide
+[move] still
+NARRATOR (neutral): At home, at night, Romans used a chamber pot.
+[stage] marcus, rufus
+[do] marcus windowpour
+[do] rufus splashed
+[shot] wide
+[move] still
+NARRATOR (neutral): And many simply emptied it out of the window, into the street.
+[stage] rufus
+[do] rufus angrylaw
+[shot] wide
+[move] still
+NARRATOR (neutral): It happened so often that Roman law let you sue if something landed on you.
+[stage] titus
+[do] titus urinepot
+[shot] wide
+[move] still
+NARRATOR (neutral): And the Romans wasted nothing. Not even urine.
+[do] titus urinewash
+[shot] wide
+[move] still
+NARRATOR (neutral): Laundries collected it in pots, because it helped get the dirt out of clothes.
+[do] titus urinewash
+[shot] mid
+[move] still
+NARRATOR (neutral): Workers stomped the togas clean in tubs of it.
+[scene throneroom]
+[plate pl_egypt_hall]
+[stage] vesp
+[do] vesp urinetax
+[shot] wide
+[move] still
+NARRATOR (neutral): Emperor Vespasian even put a tax on it.
+[stage] vesp, titus
+[do] vesp smellcoin
+[do] titus sniffcoin
+[shot] wide
+[move] still
+NARRATOR (neutral): When his son complained, he held a coin under his nose and asked if it smelled bad.
+[cue] Pecunia | label PECUNIA NON OLET
+[do] vesp proud
+[do] titus shrug
+[shot] mid
+[move] still
+NARRATOR (neutral): Money does not stink. Pecunia non olet.
+[scene lab]
+[plate pl_lab]
+[stage] doc
+[do] doc shrug
+[shot] wide
+[move] still
+NARRATOR (neutral): So did all these toilets make Romans healthier? Not really.
+[do] doc worms
+[shot] wide
+[move] still
+NARRATOR (neutral): A study found that Romans were still full of worms and parasites.
+[scene field]
+[plate pl_wheat]
+[stage] li
+[do] li fertilize
+[shot] wide
+[move] still
+NARRATOR (neutral): Partly because they spread human waste on their fields, as fertilizer.
+# ============================================ reality check + subscribe
+[scene library]
+[plate pl_museum]
+[stage] doc
+[do] doc pointup
+[shot] wide
+[move] still
+NARRATOR (neutral): Now, a quick reality check.
+[do] doc blankscroll
+[shot] wide
+[move] still
+NARRATOR (neutral): Most ancient people never wrote about their toilet habits.
+[do] doc poopcase
+[shot] wide
+[move] still
+NARRATOR (neutral): We have drains, stone seats, fossil poop, and a few jokes from old poets.
+[do] doc readtablet shrug@argued
+[shot] mid
+[move] still
+NARRATOR (neutral): So some details, like that sponge, are still argued about.
+[scene cave]
+[plate pl_cave_slab]
+[stage] grug
+[do] grug pointup wincheer@subscribe
+[shot] mid
+[move] still
+NARRATOR (neutral): If you are enjoying this, hit like and subscribe.
+[do] grug shywave proud@going
+[shot] close
+[move] still
+NARRATOR (neutral): It really helps a small channel like this one keep going.
+# ============================================ greece
+[scene field]
+[plate ad_meadow_green]
+[stage] nikos
+[label] ANCIENT GREECE
+[do] nikos pickpebbles
+[shot] wide
+[move] still
+NARRATOR (neutral): The ancient Greeks had a different solution. Rocks.
+[cue] pessoi | label PESSOI
+[do] nikos pickpebbles
+[shot] mid
+[move] still
+NARRATOR (neutral): Small smooth pebbles, or pieces of broken pottery, called pessoi.
+[do] nikos threestones
+[shot] wide
+[move] still
+NARRATOR (neutral): An old saying claimed that three stones were enough to wipe.
+[do] nikos enemyshard
+[shot] wide
+[move] still
+NARRATOR (neutral): Some historians even think people wiped with pottery that had their enemies' names on it.
+[do] nikos itchyleaf
+[shot] wide
+[move] still
+NARRATOR (neutral): Doctors today think rough stones like that caused some very painful problems.
+# ============================================ china
+[scene riverbank]
+[plate pl_jiahu]
+[stage] li
+[label] ANCIENT CHINA
+[do] li pigtoilet
+[shot] wide
+[move] still
+NARRATOR (neutral): In ancient China, some farms had something even stranger. The pig toilet.
+[do] li pigtoilet
+[shot] wide
+[move] still
+NARRATOR (neutral): The toilet was built right above the pig pen.
+[do] li pigtoilet
+[shot] mid
+[move] still
+NARRATOR (neutral): What fell down, the pigs ate.
+[scene field]
+[plate pl_wheat]
+[stage] li
+[do] li fertilize
+[shot] wide
+[move] still
+NARRATOR (neutral): The pigs' manure then fertilized the fields.
+[scene riverbank]
+[plate pl_jiahu]
+[stage] li
+[do] li eatmeat
+[shot] mid
+[move] still
+NARRATOR (neutral): And then the people ate the pigs.
+[do] li cycle
+[shot] wide
+[move] still
+NARRATOR (neutral): Recycling, two thousand years ago.
+[do] li pigtoilet
+[shot] wide
+[move] still
+NARRATOR (neutral): On Korea's Jeju Island, pig toilets were still in use in the twentieth century.
+[do] li hygienestick
+[shot] wide
+[move] still
+NARRATOR (neutral): Along the Silk Road, travellers used sticks wrapped in cloth.
+[scene lab]
+[plate pl_lab]
+[stage] doc
+[do] doc worms
+[shot] wide
+[move] still
+NARRATOR (neutral): Scientists found some that are two thousand years old, and the cloth still held parasite eggs.
+[scene tavern]
+[plate pl_sumer_stage]
+[stage] wen
+[do] wen papersheet
+[shot] wide
+[move] still
+NARRATOR (neutral): And then China invented something the whole world would one day fight over in supermarkets. Toilet paper.
+[do] wen scholarpaper
+[shot] wide
+[move] still
+NARRATOR (neutral): Around fifteen hundred years ago, a scholar wrote that he would never use paper with the words of the great classics on it.
+[cue] seven | label 720,000 SHEETS A YEAR
+[do] wen papermountain
+[shot] wide
+[move] still
+NARRATOR (neutral): In 1393, the emperor's court used seven hundred and twenty thousand sheets a year.
+[do] wen bigsheet
+[shot] wide
+[move] still
+NARRATOR (neutral): Each sheet was about sixty by ninety centimeters. Bigger than a towel.
+[scene throneroom]
+[plate pl_egypt_hall]
+[stage] vesp
+[do] vesp perfumesheet
+[shot] wide
+[move] still
+NARRATOR (neutral): And the emperor's own family got fifteen thousand extra soft, perfumed sheets.
+[scene tavern]
+[plate pl_sumer_stage]
+[stage] wen, ea
+[cue] 851 | label YEAR 851
+[do] wen papersheet
+[do] ea gasp
+[shot] wide
+[move] still
+NARRATOR (neutral): When an Arab traveller visited China in the year 851, he wrote, in shock, that the Chinese wiped with paper instead of washing with water.
+# ============================================ middle ages
+[scene field]
+[plate ad_meadow_green]
+[stage] sir
+[label] THE MIDDLE AGES
+[do] sir gaze
+[shot] far
+[move] still
+NARRATOR (neutral): Now jump forward, to the castles of the Middle Ages.
+[do] sir garderobe
+[shot] wide
+[move] still
+NARRATOR (neutral): Their toilet was a little stone room, sticking out of the castle wall.
+[do] sir garderobe
+[shot] wide
+[move] still
+NARRATOR (neutral): The hole went straight down. Into the moat.
+[do] sir moatno
+[shot] mid
+[move] still
+NARRATOR (neutral): Which is one more reason never to swim in a castle moat.
+[do] sir clothesmoths
+[shot] wide
+[move] still
+NARRATOR (neutral): Some say people even hung their clothes in there, hoping the smell would keep the moths away.
+[scene campsite night]
+[plate pl_campfire]
+[stage] bo
+[do] bo gongfarmer
+[shot] wide
+[move] still
+NARRATOR (neutral): And in Tudor England, somebody had to empty the cesspits.
+[do] bo gongfarmer
+[shot] wide
+[move] still
+NARRATOR (neutral): They were called gong farmers, and they were only allowed to work at night.
+[do] bo gongfarmer paycoins@paid
+[shot] mid
+[move] still
+NARRATOR (neutral): It was a horrible job. But it paid well.
+# ============================================ modern
+[scene living]
+[plate ad_hospital_room]
+[stage] sir
+[cue] 1596 | label 1596
+[do] sir flushqueen
+[shot] wide
+[move] still
+NARRATOR (neutral): The first flushing toilet in England was built in 1596, by Sir John Harington, for Queen Elizabeth the First.
+[do] sir flushqueen bellylaugh@jokes
+[shot] wide
+[move] still
+NARRATOR (neutral): He named it the Ajax. And he wrote a whole book about it, full of toilet jokes.
+[do] sir shrug
+[shot] mid
+[move] still
+NARRATOR (neutral): It was so far ahead of its time that almost nobody copied it, for nearly two hundred years.
+[scene living]
+[plate ad_hospital_room]
+[stage] grug
+[do] grug tpbox
+[shot] wide
+[move] still
+NARRATOR (neutral): And the roll you know? That came much, much later.
+[cue] 1857 | label 1857
+[do] grug tpbox
+[shot] wide
+[move] still
+NARRATOR (neutral): In America, the first packaged toilet paper went on sale in 1857.
+[do] grug newspaperwipe corncob@corn
+[shot] wide
+[move] still
+NARRATOR (neutral): Before that, many people used old newspapers. And corn cobs.
+[do] grug corncob
+[shot] close
+[move] still
+NARRATOR (neutral): Yes. Corn cobs.
+# ============================================ the answer
+[scene cave]
+[plate pl_cave_fire]
+[stage] grug
+[do] grug talk
+[shot] mid
+[move] still
+NARRATOR (neutral): So now, go back to the beginning.
+[do] grug urge
+[shot] wide
+[move] still
+NARRATOR (neutral): We pictured cavemen with nothing.
+[do] grug pointup
+[shot] mid
+[move] still
+NARRATOR (neutral): But everywhere, people found an answer.
+[do] grug leafwipe pickpebbles@Pebbles spongestick@Sponges pigtoilet@Pigs papersheet@Paper
+[shot] wide
+[move] still
+NARRATOR (neutral): Leaves. Pebbles. Sponges. Pigs. Paper.
+[do] grug proud yuck@disgusting shrug@human
+[shot] wide
+[move] still
+NARRATOR (neutral): Some were clever. Some were disgusting. All of them were human.
+[do] grug urge
+[shot] wide
+[move] still
+NARRATOR (neutral): So the next time the toilet paper runs out, do not panic.
+[do] grug threestones
+[shot] mid
+[move] still
+NARRATOR (neutral): You could always try three smooth stones.
+[scene cave]
+[plate pl_cave_slab]
+[stage] grug
+[do] grug pointup
+[shot] mid
+[move] still
+NARRATOR (neutral): So answer me again.
+[pop question above]
+[do] grug urge
+[shot] wide
+[move] still
+NARRATOR (neutral): Yes or no. Would you survive one day in the past without toilet paper?
+[do] grug readcomments
+[shot] mid
+[move] still
+NARRATOR (neutral): Tell me in the comments. I read every one.
+[do] grug pointup wincheer@subscribe
+[shot] wide
+[move] still
+NARRATOR (neutral): And if this made you laugh, like the video and subscribe.
+[scene living]
+[plate ad_hospital_room]
+[stage] grug
+[do] grug moderntoilet
+[shot] wide
+[move] still
+NARRATOR (neutral): Next time you sit down, be grateful for one small thing.
+[do] grug hugroll
+[shot] mid
+[move] still
+NARRATOR (neutral): Nobody is handing you a sponge.
+[music off]
+[plate pl_cave_slab]
+[end] WOULD YOU SURVIVE WITHOUT TOILET PAPER? | Yes or no - tell me in the comments.

@@ -1,0 +1,15 @@
+TITLE: crash test
+FORMAT: 16x9
+STYLE: sketch
+CAPTIONS: pop
+CAST: sam | stick | short | brown | tan
+
+[scene street]
+[stage] sam
+[prop] wall | fence | 80 | 93 | 26
+[prop] car | car | 8 | 93 | 22
+[anim] car | x | 64 | on crashed | 1.1
+[anim] car | rot | -16 | on crashed | 0.25
+[shots] wide | close on wall
+NARRATOR (shock, point): He looked down for one second, and then he crashed into the wall.
+[end] X

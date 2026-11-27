@@ -1,0 +1,23 @@
+TITLE: Actions parcel
+STYLE: inkline
+FORMAT: both
+CAPTIONS: pop
+CAST: alex | stick | short | brown | tan
+CAST: jo | skirt | long | black | tan
+[visual board] CAN YOU HOLD THIS?
+[item] alex | | actor:alex | 100 | teal
+[item] jo | | actor:jo | 100 | orange
+[item] parcel | | box | 100 | orange
+[item] table | | box | 100 | blue
+[place] alex | 17 | 42 | 16
+[place] jo | 68 | 42 | 16
+[place] parcel | 38 | 47 | 7
+[place] table | 83 | 64 | 10
+[action] pick | alex | parcel
+NARRATOR: It looked lighter before I picked it up.
+[action] give | alex | jo
+NARRATOR: Can you hold this? Brilliant. Thank you.
+[action] put | jo | table
+NARRATOR: The table can take the next shift.
+NARRATOR: There. Everybody is happy.
+[visual off]

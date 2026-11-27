@@ -1,0 +1,127 @@
+TITLE: A Toothache Could Kill You 40,000 Years Ago
+PLATES: toothache_comic
+COVER: A TOOTHACHE | COULD KILL YOU | 40,000 years ago
+COVER LAYOUT: bg:toothache_comic_cover.png | t1:4,6,10,#ffd23f | t2:4,25,6,#fbfbf7 | t3:4,35,6,#e8493f
+FORMAT: 16x9
+STYLE: inkline
+COLOUR: vivid
+CAPTIONS: pop
+MUSIC: thinking
+SOUNDS: on
+VOICE: narrator | eleven:Christopher
+PACE: 1.05
+# toothache_2min - the 2-minute cut, painted in art style 5 (COMIC: bold colour
+# graphic novel, serious tone). One picture per sentence.
+#   1. ai_cartoon_lab\MAKE_PLATES_TOOTHACHE_COMIC.bat   (23 pictures, about 15 minutes)
+#   2. video_maker\RENDER_TOOTHACHE_2MIN.bat
+[scene cave]
+[plate c_night_fire]
+[hide]
+[move] push
+NARRATOR (neutral, idle): It is the middle of the night, forty thousand years ago, and one tooth is keeping you awake.
+[plate c_jaw_heartbeat]
+[hide]
+[move] push
+NARRATOR (neutral, idle): Now it is a drum. Your whole jaw beats with your heart.
+[plate c_no_dentist]
+[hide]
+[move] left
+NARRATOR (neutral, idle): There is no dentist. No painkiller.
+[plate c_stare]
+[hide]
+[move] hit
+NARRATOR (shock, idle): And this can kill you.
+[label] WHY A TOOTH CAN KILL
+[music dread]
+[plate c_tooth_walnut]
+[hide]
+[move] push
+NARRATOR (neutral, idle): A tooth is like a walnut. A hard shell, and a soft, living core full of nerve and blood.
+[plate c_core_swells]
+[hide]
+[move] push
+NARRATOR (neutral, idle): Let germs through the shell, and the core swells.
+[plate c_bone_box]
+[hide]
+[move] push
+NARRATOR (neutral, idle): But it is trapped in a box of bone, and bone does not stretch.
+[plate c_nerve_crushed]
+[hide]
+[move] push
+NARRATOR (neutral, idle): So the swelling crushes the nerve. That is the pain.
+[plate c_blister_jaw]
+[hide]
+[move] push
+NARRATOR (neutral, idle): Then pus builds up at the root, like a blister inside your jaw.
+[plate c_neck_path]
+[hide]
+[move] down
+NARRATOR (shock, idle): If it bursts through the gum, you live. If it drains into your neck, it can close your airway.
+[label] WHAT THEY DID
+[music thinking]
+[scene forest]
+[plate c_poplar]
+[hide]
+[move] push
+NARRATOR (neutral, idle): So what did people do? In Spain, a Neanderthal with an abscess was chewing poplar bark.
+[plate c_aspirin]
+[hide]
+[move] push
+NARRATOR (neutral, idle): Poplar holds salicin, which your body turns into the same thing as aspirin.
+[plate c_icy_water]
+[hide]
+[move] drift
+NARRATOR (neutral, idle): Others held icy water in the mouth. Cold shrinks the blood vessels, and the pressure eases.
+[label] 14,000 YEARS AGO
+[music dark]
+[scene mountain]
+[plate c_dolomites]
+[hide]
+[move] push
+NARRATOR (neutral, idle): Then, fourteen thousand years ago in Italy, somebody went further.
+[plate c_flint_scrape]
+[hide]
+[move] push
+NARRATOR (neutral, idle): They scraped the rot out of a young man's tooth with a sharp flint.
+[plate c_drill_today]
+[hide]
+[move] push
+NARRATOR (neutral, idle): Take out the rot, and the germs lose their home. That is what a dentist's drill does today.
+[label] 9,000 YEARS AGO
+[scene desert]
+[plate c_bow_drill]
+[hide]
+[move] push
+NARRATOR (neutral, idle): In Pakistan, bead makers drilled holes into living people's teeth, with a bow drill.
+[label] 6,500 YEARS AGO
+[scene forest]
+[plate c_beeswax]
+[hide]
+[move] push
+NARRATOR (neutral, idle): In Slovenia, someone sealed a cracked tooth with beeswax. It may be the oldest filling ever found.
+[label] THE LAST RESORT
+[music dread]
+[scene cave]
+[plate c_pull]
+[hide]
+[move] push
+NARRATOR (neutral, idle): And when nothing else worked: a cord, a friend with strong hands, and one terrible second.
+[plate c_healed]
+[hide]
+[move] drift
+NARRATOR (neutral, idle): We find their jaws healed over, in people who lived on for decades.
+[music off]
+[plate c_3am]
+[hide]
+[move] push
+NARRATOR (neutral, idle): The next time a tooth wakes you at three in the morning, remember that young man in Italy, holding still by the fire.
+[plate c_museum]
+[hide]
+[move] drift
+NARRATOR (neutral, idle): His scratched tooth is the oldest proof we have of one human fixing another.
+[plate c_choice]
+[hide]
+[move] push
+NARRATOR (neutral, idle): So. Bark, flint, or string. Which one are you picking?
+[plate c_stare]
+[end] BARK, FLINT OR STRING? | Tell me in the comments.

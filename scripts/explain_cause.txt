@@ -1,0 +1,17 @@
+TITLE: Visual cause
+STYLE: inkline
+FORMAT: both
+CAPTIONS: pop
+[visual cause] WATCH WHAT CHANGES
+[item] first | First | cell | 100 | teal
+[item] second | Second | cell | 100 | red
+[place] first | 28 | 45 | 12
+[place] second | 72 | 45 | 16
+[connect] first | second | contact
+NARRATOR: Watch what happens when they meet.
+[animate] first | x | 65 | 0 | 70
+[animate] second | size | 23 | 70 | 100
+NARRATOR: The first reaches the second, and it grows.
+[visual off]
+
+NARRATOR: End of example.

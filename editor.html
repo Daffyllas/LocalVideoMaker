@@ -1,0 +1,3147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Video Maker</title>
+<style>
+  :root{
+    --bg:#14151a; --panel:#1c1e25; --panel2:#23262f; --line:#31343f;
+    --ink:#e8eaf0; --dim:#9aa0b0; --accent:#f5c451; --ok:#79c98a; --bad:#e8776c;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;height:100vh;display:flex;flex-direction:column;
+       background:var(--bg);color:var(--ink);
+       font:14px/1.5 "Segoe UI",system-ui,-apple-system,sans-serif}
+  header{display:flex;align-items:center;gap:12px;padding:10px 14px;
+         background:var(--panel);border-bottom:1px solid var(--line);flex:none}
+  header h1{font-size:15px;margin:0;font-weight:600;letter-spacing:.2px}
+  header .sp{flex:1}
+  button{background:var(--panel2);color:var(--ink);border:1px solid var(--line);
+         border-radius:7px;padding:7px 12px;font-size:13px;cursor:pointer;font-family:inherit}
+  button:hover{background:#2c2f3a;border-color:#454a58}
+  button.primary{background:var(--accent);color:#231d09;border-color:var(--accent);font-weight:640}
+  button.primary:hover{filter:brightness(1.08)}
+  button:disabled{opacity:.45;cursor:default}
+  select{background:var(--panel2);color:var(--ink);border:1px solid var(--line);
+         border-radius:7px;padding:7px 9px;font-family:inherit;font-size:13px}
+  main{flex:1;display:flex;min-height:0}
+  .left{flex:1.05;display:flex;flex-direction:column;min-width:0;border-right:1px solid var(--line)}
+  .right{flex:1;display:flex;flex-direction:column;min-width:0;background:var(--panel)}
+
+  .palette{display:flex;flex-wrap:wrap;gap:5px;padding:8px 10px;
+           background:var(--panel);border-bottom:1px solid var(--line)}
+  .palette .grp{display:flex;align-items:center;gap:4px;margin-right:8px}
+  .palette .lbl{color:var(--dim);font-size:11px;text-transform:uppercase;
+                letter-spacing:.6px;margin-right:2px}
+  .chip{background:#282b35;border:1px solid var(--line);border-radius:6px;
+        padding:3px 8px;font-size:12px;cursor:pointer;color:#cdd2de}
+  .chip:hover{background:#343846;color:#fff;border-color:#4b5164}
+
+  .editor{flex:1;display:flex;min-height:0;position:relative}
+  #gutter{padding:14px 8px 14px 12px;background:#191b21;color:#5a6072;
+          text-align:right;font:13px/1.62 ui-monospace,Consolas,monospace;
+          user-select:none;overflow:hidden;flex:none;border-right:1px solid var(--line)}
+  #gutter div.err{color:var(--bad);font-weight:700}
+  #wrap{flex:1;position:relative;min-width:0}
+  /* The highlight layer and the textarea must agree on EVERY metric or the
+     coloured text drifts away from the caret. Same font, same padding, same
+     wrapping rules, same box - only the colours differ. */
+  #hl,#text{position:absolute;inset:0;margin:0;border:0;
+        padding:14px 14px 14px 10px;font:13px/1.62 ui-monospace,Consolas,monospace;
+        tab-size:2;white-space:pre-wrap;word-break:break-word;
+        overflow-y:auto;overflow-x:hidden}
+  #hl{background:transparent;color:var(--ink);pointer-events:none;z-index:0}
+  #text{background:transparent;color:transparent;caret-color:var(--ink);
+        outline:0;resize:none;z-index:1}
+  #text::selection{background:rgba(120,150,210,.35)}
+  .k-meta{color:#c39be8}      /* STYLE: FORMAT: TITLE: VOICE: CAST: ... */
+  .k-name{color:#e8b563;font-weight:600}   /* who is speaking */
+  .k-dir{color:#7fd1c0}       /* the (mood, pose) after a name */
+  .k-cmd{color:#7aa7e8}       /* [scene living] and friends */
+  .k-arg{color:#9fb6d8}       /* what follows the directive */
+  .k-note{color:#5f6675;font-style:italic}  /* # comments */
+  .k-err{background:rgba(226,90,90,.16);border-radius:3px}
+  #measure{position:absolute;visibility:hidden;white-space:pre;
+           font:13px/1.62 ui-monospace,Consolas,monospace}
+  #status{flex:none;padding:7px 14px;border-top:1px solid var(--line);
+          background:var(--panel);font-size:12.5px;min-height:32px}
+  #status.ok{color:var(--dim)} #status.bad{color:var(--bad)}
+  #status.warn{color:var(--accent)}
+
+  .previewwrap{flex:none;padding:12px;display:flex;flex-direction:column;gap:8px;
+               max-height:46vh;border-bottom:1px solid var(--line)}
+  .previewhead{display:flex;align-items:center;gap:8px}
+  .previewhead .t{color:var(--dim);font-size:11px;text-transform:uppercase;letter-spacing:.6px}
+  .previewhead .sp{flex:1}
+  #prevshot,#nextshot{font-size:17px;line-height:1;padding:3px 11px;min-width:34px}
+  #prevshot[disabled],#nextshot[disabled]{opacity:.35;cursor:default}
+  #shot{width:100%;max-height:34vh;background:#0d0e12;border:1px solid var(--line);
+        border-radius:8px;min-height:170px;object-fit:contain;display:block}
+  #shot.portrait{max-height:34vh;width:auto;margin:0 auto}
+  /* A shot is not one picture - the meter drains, the clock spins, the camera
+     drifts, the captions light up. This is where in the shot you are looking. */
+  .scrub{display:flex;align-items:center;gap:9px}
+  .scrub input{flex:1;accent-color:var(--accent);height:16px;cursor:pointer}
+  .scrub .t{color:var(--dim);font:11px ui-monospace,monospace;min-width:34px;
+            text-align:right}
+  .scrub .lbl{min-width:auto;text-transform:uppercase;letter-spacing:.5px;
+              font-family:inherit;font-size:10.5px}
+  .scrubhint{color:#6d7385;font-size:11px;line-height:1.45;margin:-2px 0 0}
+
+  .shots{flex:1;overflow:auto;padding:6px 8px 14px}
+  .shot{display:flex;gap:8px;align-items:baseline;padding:6px 9px;border-radius:7px;
+        cursor:pointer;border:1px solid transparent}
+  .shot:hover{background:var(--panel2)}
+  .shot.sel{background:#2b2f3c;border-color:#454b5e}
+  .shot .n{color:#5f6474;font:11px ui-monospace,monospace;flex:none;width:22px;text-align:right}
+  .shot .who{color:var(--accent);font-size:11.5px;flex:none;min-width:52px;
+             text-transform:uppercase;letter-spacing:.4px}
+  .shot .tx{color:#c3c8d6;font-size:12.5px;overflow:hidden;text-overflow:ellipsis;
+            white-space:nowrap;flex:1}
+  .shot .tag{font-size:10.5px;color:#8d93a4;background:#262932;border-radius:4px;
+             padding:1px 6px;flex:none}
+  .shot .tag.cam{font-weight:600;letter-spacing:.3px}
+  .shot .tag.cam.close{color:#f0c46a;background:#332a15}
+  .shot .tag.cam.mid{color:#8fc2e0;background:#1d2b34}
+  .shot .tag.cam.wide{color:#8d93a4;background:#262932}
+
+  .tabs{display:flex;gap:4px;padding:8px 10px 0;flex:none}
+  .tab{border-radius:7px 7px 0 0;border-bottom:0;background:transparent;color:var(--dim)}
+  .tab.sel{background:var(--panel2);color:var(--ink)}
+  /* overflow-anchor:none - when the picker grids are rebuilt every child is
+     replaced, so the browser's scroll anchoring loses the node it was holding
+     on to and re-anchors somewhere else. That is the panel sliding a few
+     hundred pixels the moment you click a swatch: nothing in the code moves
+     it, the browser does. */
+  #tab-voices,#tab-look,#tab-shots,#tab-add,#tab-cover,#tab-music{flex:1;
+        overflow:auto;min-height:0;overflow-anchor:none}
+  /* the step grid: one row per instrument, one cell per sixteenth */
+  /* four bars is 64 steps and will not fit any panel, so the grid scrolls
+     sideways inside its own box rather than pushing the page wide */
+  #gridwrap{overflow-x:auto;overflow-y:hidden;padding-bottom:4px}
+  #grid{display:grid;gap:3px;align-items:center;min-width:min-content;
+        grid-template-columns:74px repeat(var(--steps,16), minmax(15px,1fr))}
+  #grid .lbl{font-size:12px;color:var(--dim);text-align:right;padding-right:6px;
+        white-space:nowrap}
+  #grid .num{font-size:10px;color:var(--dim);text-align:center;opacity:.55}
+  #grid .cell{height:21px;border-radius:4px;background:var(--panel);
+        border:1px solid var(--line);cursor:pointer}
+  /* the downbeat of every beat is shaded, so you can see where you are */
+  #grid .cell.beat{background:#242938}
+  #grid .cell.on{background:var(--accent);border-color:var(--accent)}
+  #grid .cell.acc{background:#fff3c4;border-color:#fff3c4;
+        box-shadow:0 0 0 1px var(--accent) inset}
+  #grid .cell:hover{border-color:var(--accent)}
+  /* the step being heard right now */
+  #grid .cell.at{box-shadow:0 0 0 2px var(--ink) inset}
+  #grid .num.at{color:var(--accent);opacity:1;font-weight:700}
+  /* an instrument silenced for listening only - it still renders */
+  #grid .lbl{cursor:pointer;user-select:none}
+  #grid .lbl:hover{color:var(--ink)}
+  #grid .lbl.mute{text-decoration:line-through;opacity:.45}
+  #grid .cell.mute{opacity:.28}
+  .mrow{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:0 0 10px}
+  .mrow input[type=text],.mrow input[type=number],.mrow select{
+        background:var(--panel);color:var(--ink);border:1px solid var(--line);
+        border-radius:7px;padding:6px 8px;font:inherit;font-size:13px}
+  .mrow input[type=number]{width:72px}
+  #tunename{width:120px}
+  #tunechords{width:180px}
+  /* The cover is laid out here and drawn identically by the renderer, so the
+     text has to be the SAME typeface - otherwise the preview lies about where
+     things sit and how much room they take. */
+  @font-face{font-family:'vmbold';src:url('/api/font') format('truetype');
+             font-display:swap}
+  /* reserve the shape before the picture arrives, so the page does not jump
+     and the text has a height to be sized against */
+  .coverstage{position:relative;width:100%;background:#0d0e12;border-radius:8px;
+              border:1px solid var(--line);overflow:hidden;user-select:none;
+              aspect-ratio:16/9}
+  .coverstage.portrait{aspect-ratio:9/16}
+  /* the narrow cap is for the side panel only; full screen sizes it itself */
+  #tab-cover .coverstage.portrait{max-width:min(100%,340px);margin:0 auto}
+  .coverstage img{display:block;width:100%;height:100%;object-fit:cover}
+  .ct{position:absolute;font-family:'vmbold',Impact,sans-serif;cursor:grab;
+      white-space:pre;line-height:1;text-transform:none;
+      paint-order:stroke fill;-webkit-text-stroke:0.11em #16141a;
+      transform-origin:left top}
+  .ct:hover{outline:1px dashed rgba(245,196,81,.7);outline-offset:3px}
+  .ct.sel{outline:2px solid var(--accent);outline-offset:3px}
+  .ct.drag{cursor:grabbing}
+  .swatchdot{width:20px;height:20px;border-radius:5px;border:1px solid #4b5164;
+             cursor:pointer;padding:0}
+  .swatchdot.none{background:repeating-linear-gradient(45deg,#2b2f3a 0 4px,#171921 4px 8px)}
+  .fxl{color:var(--dim);font-size:11px;text-transform:uppercase;letter-spacing:.5px;
+       min-width:52px}
+  #tab-cover input[type=range]{accent-color:var(--accent);cursor:pointer}
+  #coverfull input[type=range]{accent-color:var(--accent);cursor:pointer}
+  /* the start-here chooser: a blank page is the worst thing to hand somebody */
+  #exwrap{display:none;position:fixed;inset:0;z-index:70;background:#0b0c10cc;
+          align-items:center;justify-content:center;padding:24px}
+  #exwrap.show{display:flex}
+  #exbox{background:var(--panel);border:1px solid var(--line);border-radius:14px;
+         padding:20px;max-width:620px;width:100%;max-height:86vh;overflow:auto}
+  #exbox h3{margin:0 0 4px;font-size:17px}
+  #exlist{display:flex;flex-direction:column;gap:9px;margin:14px 0 0}
+  #exlist button{text-align:left;padding:11px 13px;line-height:1.35}
+  #exlist button b{display:block;font-size:14px}
+  #exlist button span{color:var(--dim);font-size:12px}
+  #coverfull{display:none;position:fixed;inset:0;z-index:60;background:#0e0f14;
+             flex-direction:column}
+  #coverfull.show{display:flex}
+  #coverfull .fullbar{display:flex;align-items:center;gap:12px;padding:10px 14px;
+        background:var(--panel);border-bottom:1px solid var(--line);flex:none}
+  #coverfull .fullbar .t{color:var(--dim);font-size:12px}
+  #coverfull .fullbar .sp{flex:1}
+  #coverfull .fullbody{flex:1;display:flex;min-height:0}
+  #fullstage{flex:1;min-width:0;display:flex;align-items:center;
+             justify-content:center;padding:22px}
+  /* sized in JS: with an explicit height, aspect-ratio has nothing left to
+     decide, and with an explicit width the picture overflows a short window.
+     Only the smaller of the two fits, and which one that is depends on the
+     window - so the fit is worked out rather than declared. */
+  #fullstage .coverstage{margin:auto}
+  #fullside{width:340px;flex:none;overflow:auto;padding:14px;
+            border-left:1px solid var(--line);background:var(--panel);
+            display:flex;flex-direction:column;gap:12px}
+  /* a long option name must not push the control out of the panel */
+  #fullside select,#fullside input{min-width:0;max-width:100%}
+  #fullside .card{flex:none}
+  @media (max-width:1100px){ #fullside{width:290px} }
+  .fxv{color:var(--dim);font:11px ui-monospace,monospace;min-width:26px;text-align:right}
+  button.on{background:var(--accent);color:#231d09;border-color:var(--accent);font-weight:640}
+  .swatchdot.sel{outline:2px solid var(--accent);outline-offset:1px}
+  .chips{display:flex;flex-wrap:wrap;gap:6px;align-items:flex-start}
+  .swgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:8px}
+  .swgrid.wide{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+  /* the Add tab tiles are whole frames, so they want to be small and many */
+  .swgrid.tile{grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:7px}
+  .swgrid.tile .sw span{font-size:10.5px}
+  .sw{background:#16181e;border:1px solid var(--line);border-radius:8px;padding:5px;
+      cursor:pointer;text-align:center;transition:border-color .12s,transform .12s}
+  .sw:hover{border-color:var(--accent);transform:translateY(-2px)}
+  .sw.sel{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent) inset}
+  /* Reserve the space BEFORE the picture arrives. Without an aspect ratio an
+     unloaded image is zero pixels tall, so rebuilding the grid collapsed the
+     panel, the scroll position clamped to the shorter page, and then the
+     images loaded and pushed everything back down - which reads as the page
+     sliding under your finger every time you click a swatch. */
+  .sw img{width:100%;aspect-ratio:1/1;object-fit:contain;display:block;
+          border-radius:5px;background:#efece4}
+  .swgrid.wide .sw img{aspect-ratio:16/9}
+  .sw span{display:block;font-size:11px;color:#c3c8d6;margin-top:4px;
+           text-transform:lowercase;letter-spacing:.2px}
+  .vpane{padding:12px;display:flex;flex-direction:column;gap:12px}
+  .card{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:14px}
+  .ctitle{font-weight:640;margin-bottom:8px;font-size:13.5px}
+  .hint{color:var(--dim);font-size:12.5px;margin:0 0 10px}
+  .hint.small{font-size:11.5px;margin:10px 0 0;line-height:1.5}
+  .phrase{background:#16181e;border:1px solid var(--line);border-radius:8px;
+          padding:12px 14px;font-size:15px;line-height:1.6;margin-bottom:12px;color:#e6e9f2}
+  .row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+  .row input{flex:1;min-width:130px;background:#16181e;border:1px solid var(--line);
+             border-radius:7px;padding:7px 10px;color:var(--ink);font-family:inherit;font-size:13px}
+  .rectime{color:var(--bad);font:12px ui-monospace,monospace;margin-top:8px;min-height:16px}
+  button.recording{background:var(--bad);color:#fff;border-color:var(--bad)}
+  .engine{border-radius:8px;padding:10px 12px;font-size:12.5px;border:1px solid}
+  .engine.ok{background:rgba(121,201,138,.10);border-color:rgba(121,201,138,.35);color:#bfe6c8}
+  .engine.no{background:rgba(232,119,108,.10);border-color:rgba(232,119,108,.35);color:#f0c0ba}
+  .vrow{display:flex;align-items:center;gap:8px;padding:7px 0;border-bottom:1px solid var(--line)}
+  .vrow:last-child{border-bottom:0}
+  .vrow .nm{font-weight:620;flex:1}
+  .vrow .se{color:var(--dim);font:11px ui-monospace,monospace}
+  code{background:#16181e;padding:1px 5px;border-radius:4px;font-size:11.5px;color:var(--accent)}
+  #log{display:none;position:absolute;inset:0;background:rgba(12,13,17,.97);
+       padding:22px;overflow:auto;font:12.5px/1.6 ui-monospace,Consolas,monospace;
+       white-space:pre-wrap;color:#c9cedb;z-index:5}
+  #log.show{display:block}
+  #log h2{font:600 15px/1.4 "Segoe UI",sans-serif;color:#fff;margin:0 0 12px}
+  #log .done{color:var(--ok);font-weight:700} #log .fail{color:var(--bad);font-weight:700}
+  #log .took{color:var(--dim);font-weight:400;font-size:.72em}
+  #rclock{color:var(--dim);font-weight:400;font-size:.7em;
+          font-family:ui-monospace,Consolas,monospace}
+</style>
+</head>
+<body>
+<header>
+  <h1>Video Maker</h1>
+  <span class="sp"></span>
+  <select id="style" title="how it is drawn"><option value="sketch">sketch</option><option value="pastel">pastel</option><option value="pixel">pixel</option><option value="chibi">Chibi</option><option value="inkline">Inkline</option></select>
+  <select id="fmt" title="which cuts to render - each one is a separate render"><option value="both">both cuts</option><option value="16x9">wide only</option><option value="9x16">phone only</option></select>
+  <button id="save">Save</button>
+  <button id="examples">Start from an example</button>
+  <button id="render" class="primary">Render video</button>
+</header>
+
+<main>
+  <div class="left">
+    <div class="editor">
+      <div id="gutter"></div><span id="measure">0</span>
+      <div id="wrap">
+        <pre id="hl" aria-hidden="true"></pre>
+        <textarea id="text" spellcheck="false" placeholder="NARRATOR: Type your first line here."></textarea>
+      </div>
+      <div id="log"></div>
+    </div>
+    <div id="status" class="ok">Loading…</div>
+  </div>
+
+  <div class="right">
+    <!-- The preview lives ABOVE the tabs, not inside one of them. Dressing a
+         character in a panel that has hidden the picture of that character is
+         the kind of thing only the person who wrote it can tolerate. -->
+    <div class="previewwrap">
+      <div class="previewhead">
+        <button id="prevshot" title="previous shot (Alt+Left)">&#8249;</button>
+        <button id="nextshot" title="next shot (Alt+Right)">&#8250;</button>
+        <span class="t" id="shotlabel">Preview</span>
+        <span class="sp"></span>
+        <button id="aspect">9:16</button>
+      </div>
+      <img id="shot" alt="preview">
+      <div class="scrub">
+        <span class="t lbl">time in shot</span>
+        <input id="attime" type="range" min="0" max="100" value="35"
+               title="where in the shot you are looking - preview only, it changes nothing">
+        <span class="t" id="attimelbl">35%</span>
+      </div>
+      <p class="scrubhint">Preview only — nothing here changes your script. A shot
+        is not one picture: over its length the meter moves, the clock turns, the
+        camera drifts in and pop captions light up word by word. The video always
+        plays the whole shot; this is just where you are looking inside it.</p>
+    </div>
+    <div class="tabs">
+      <button class="tab sel" data-tab="shots">Shots</button>
+      <button class="tab" data-tab="look">Look</button>
+      <button class="tab" data-tab="creator">Creator</button>
+      <button class="tab" data-tab="explain">Explain</button>
+      <button class="tab" data-tab="add">Add</button>
+      <button class="tab" data-tab="cover">Cover</button>
+      <button class="tab" data-tab="music">Music</button>
+      <button class="tab" data-tab="voices">Voices</button>
+      <button class="tab" data-tab="brief">Brief</button>
+      <button class="tab" data-tab="review">Check</button>
+    </div>
+    <div id="tab-shots">
+    <div class="shots" id="shots"></div>
+    </div>
+
+    <div id="tab-look" style="display:none">
+      <div class="vpane">
+        <p class="hint" style="margin:0">The preview above stays put while you
+          work here. Put the cursor on a dialogue line, then click a face or a
+          pose. Scenes go in on their own line.</p>
+        <div class="card">
+          <div class="ctitle">Art style</div>
+          <div class="swgrid" id="sw-style"></div>
+          <p class="hint" style="margin:8px 2px 0">Picking one writes
+            <code>STYLE:</code> at the top of your script, so the preview, the
+            render and this picker can never disagree.</p>
+        </div>
+        <div class="card">
+          <div class="ctitle">Who they are</div>
+          <p class="hint" style="margin:0 2px 8px">Click a shot on the left, then
+            click a picture. It writes a <code>CAST:</code> line for whoever is
+            <em>on screen</em> in that shot.</p>
+          <div class="swgrid" id="sw-body"></div>
+          <div class="ctitle" style="margin:12px 0 8px">Hair</div>
+          <div class="swgrid" id="sw-hairstyle"></div>
+          <div class="ctitle" style="margin:12px 0 8px">Skin</div>
+          <div class="swgrid" id="sw-skin"></div>
+          <div class="ctitle" style="margin:12px 0 8px" id="shirt-title">Shirt</div>
+          <div class="swgrid" id="sw-shirt"></div>
+          <div class="ctitle" style="margin:12px 0 8px">Hair colour</div>
+          <div class="swgrid" id="sw-haircol"></div>
+          <div class="ctitle" style="margin:12px 0 8px">Extras</div>
+          <div class="swgrid" id="sw-extra"></div>
+          <div class="ctitle" style="margin:12px 0 8px">Build</div>
+          <p class="hint" style="margin:0 2px 8px">How much muscle. Separate
+            from body type - <code>heavy</code> is fat, this is muscle, so the
+            same person can be both or neither.</p>
+          <div class="swgrid" id="sw-build"></div>
+          <div class="ctitle" style="margin:12px 0 8px">Costume</div>
+          <p class="hint" style="margin:0 2px 8px">One word, and it changes the
+            whole silhouette - the garment, the headpiece and the colour of
+            every limb. Click it again to take it off.</p>
+          <div class="swgrid" id="sw-garb"></div>
+        </div>
+        <div class="card">
+          <div class="ctitle">Moods</div>
+          <div class="swgrid" id="sw-mood"></div>
+        </div>
+        <div class="card">
+          <div class="ctitle">Poses</div>
+          <div class="swgrid" id="sw-pose"></div>
+        </div>
+        <div class="card">
+          <div class="ctitle">Locations</div>
+          <div class="swgrid wide" id="sw-scene"></div>
+        </div>
+        <div class="card">
+          <div class="ctitle">Variants <span class="hint">the same place, in a
+            different state &mdash; add the word after the location</span></div>
+          <div class="swgrid wide" id="sw-variant"></div>
+        </div>
+        <div class="card">
+          <div class="ctitle">Crowds <span class="hint">people who are only
+            scenery: no names, no lines. Drawn once and kept, so forty of them
+            cost the same as none. Put it <b>after</b> the location &mdash;
+            changing place empties it</span></div>
+          <div class="swgrid wide" id="sw-crowd"></div>
+        </div>
+        <div class="card">
+          <div class="ctitle">Effects <span class="hint">what is happening on
+            this shot. Lasts one beat, then stops &mdash; and click one to hear
+            it, every effect has a sound of its own</span></div>
+          <div class="swgrid wide" id="sw-fx"></div>
+        </div>
+        <div class="card">
+          <div class="ctitle">Camera moves <span class="hint">how the shot
+            travels across one line. Never chosen for you. This is the fix for
+            a shot that sits still while the narration carries on &mdash; the
+            yellow box is where the frame ends up</span></div>
+          <div class="swgrid wide" id="sw-move"></div>
+        </div>
+        <div class="card">
+          <div class="ctitle">Marks <span class="hint">somebody draws on the
+            picture while they talk. It gets drawn on over the first third of
+            the line, the way a hand would</span></div>
+          <div class="swgrid wide" id="sw-mark"></div>
+        </div>
+        <div class="card">
+          <div class="ctitle">Transitions <span class="hint">how one shot
+            becomes the next, caught halfway through. One
+            <code>TRANSITION: dissolve</code> line at the top does every change
+            of place for you &mdash; these are for the one join you want
+            different</span></div>
+          <div class="swgrid wide" id="sw-trans"></div>
+        </div>
+        <div class="card">
+          <div class="ctitle">Diagrams <span class="hint">a picture of your
+            numbers. Clicking one writes it out already filled in &mdash; change
+            the words and the numbers to yours</span></div>
+          <div class="swgrid wide" id="sw-chart"></div>
+        </div>
+        <div class="card">
+          <div class="ctitle">Objects <span class="hint">swings into the next
+            shot and is gone again, on whichever side the person is not.
+            Add <code>left</code>, <code>right</code> or <code>above</code> to
+            place it yourself, or <code>quiet</code> to land it in silence.
+            Click one to hear it</span></div>
+          <div class="swgrid" id="sw-pop"></div>
+        </div>
+      </div>
+    </div>
+
+    <div id="tab-creator" style="display:none">
+      <div class="vpane">
+        <p class="hint" style="margin:0">Everything a recurring character needs
+          to behave like somebody who posts things. Put the cursor on a line
+          first: an action attaches to whoever is on that line, and the rest
+          goes in as its own line above it.</p>
+
+        <div class="card"><div class="ctitle">Actions <span class="hint">what
+          the body is doing. A phone action brings its own phone &mdash; you do
+          not have to say [hold] phone as well</span></div>
+          <div class="swgrid" id="cr-pose"></div></div>
+
+        <div class="card"><div class="ctitle">The fit check <span class="hint">
+          front, side, back, shoes, watch. A male fashion video is those five
+          shots in some order &mdash; use <b>[shot] fit</b> with them, which
+          frames head to toe instead of cutting the legs off</span></div>
+          <div class="swgrid" id="cr-fit"></div></div>
+
+        <div class="card"><div class="ctitle">Gaming, tech and cars</div>
+          <div class="swgrid" id="cr-gear"></div></div>
+
+        <div class="card"><div class="ctitle">Worn <span class="hint">shoes,
+          the watch, the chain. These go on a CAST line and stay on &mdash;
+          they are not poses</span></div>
+          <div class="swgrid" id="cr-shoes"></div>
+          <div class="swgrid" id="cr-wrist"></div>
+          <div class="swgrid" id="cr-neck"></div></div>
+
+        <div class="card"><div class="ctitle">In their hand <span class="hint">
+          not a pose. It stays in their hand through standing, sitting, running
+          and lying on the floor, until you write [hold] none</span></div>
+          <div class="swgrid" id="cr-hold"></div></div>
+
+        <div class="card"><div class="ctitle">Where they look <span class="hint">
+          the smallest line in the whole format and one of the most useful
+          &mdash; somebody holding a phone while staring down the lens is a
+          mannequin</span></div>
+          <div class="swgrid" id="cr-gaze"></div></div>
+
+        <div class="card"><div class="ctitle">The phone's own furniture <span
+          class="hint">a banner goes up on a beat of its own and STAYS up over
+          the reaction, until the room changes or you write it off. Type your
+          own words over the ones it hands you</span></div>
+          <div class="swgrid tile" id="cr-social"></div></div>
+
+        <div class="card"><div class="ctitle">Things that pop in</div>
+          <div class="swgrid" id="cr-object"></div></div>
+
+        <div class="card"><div class="ctitle">Rooms <span class="hint">every one
+          of these also works with <b>messy</b> &mdash; [scene creatorstudio
+          messy]</span></div>
+          <div class="swgrid" id="cr-scene"></div></div>
+      </div>
+    </div>
+
+    <div id="tab-explain" style="display:none"><div class="vpane">
+      <div class="card"><div class="ctitle">Make the picture explain the words</div>
+      <p class="hint">Choose an example, insert it at the cursor, then adapt its narration and labels. Objects keep their final positions and values into the next shot. Use the preview slider to inspect the change.</p>
+      <label>Heading <input id="explain-title" value="WATCH WHAT CHANGES" maxlength="100"></label><br>
+      <label>First label <input id="explain-a" value="Before" maxlength="80"></label><br>
+      <label>Second label <input id="explain-b" value="After" maxlength="80"></label>
+      <div id="explain-examples" style="display:grid;gap:10px;margin-top:16px"></div>
+      <p class="hint">These are editable visual examples. Adapt the actions to your story; the app does not infer arbitrary scenes from narration.</p></div>
+    </div></div>
+    <div id="tab-add" style="display:none">
+      <div class="vpane">
+        <p class="hint" style="margin:0">These go in as their own line, at the
+          shot you have selected.</p>
+        <div class="card"><div class="ctitle">Camera</div>
+          <p class="hint" style="margin:0 0 8px">How close the frame sits for the
+             shot you have selected. Left alone the app picks one for every shot
+             - wide on a new place, close on a strong face - so the framing
+             changes on lines you never wrote anything on. <b>CAMERA: off</b>
+             stops that: every shot stays wide until you say otherwise.
+             <b>Right back</b> is never picked for you &mdash; it stands twice
+             as far away as wide, so the room wins and the people are small
+             in it.</p>
+          <div class="chips" id="add-camera"></div></div>
+        <div class="card"><div class="ctitle">Subtitles</div>
+          <div class="chips" id="add-caption"></div></div>
+        <div class="card"><div class="ctitle">Cards</div>
+          <div class="chips" id="add-cards"></div></div>
+        <div class="card"><div class="ctitle">Diagrams and charts <span
+             class="hint">the three pictures, then the six shapes for
+             numbers. Each chart comes out already filled in &mdash; type your
+             own words and numbers over it</span></div>
+          <div class="chips" id="add-diagram"></div></div>
+        <div class="card"><div class="ctitle">People on screen</div>
+          <div class="chips" id="add-cast"></div></div>
+        <div class="card"><div class="ctitle">Timing and sound</div>
+          <div class="chips" id="add-more"></div></div>
+        <div class="card"><div class="ctitle">Effect sounds <span class="hint">
+             every [fx] and every [pop] makes a noise of its own. This line
+             goes at the top and decides which of them do. One object can be
+             silenced on its own with <code>[pop clock quiet]</code></span></div>
+          <div class="chips" id="add-sound"></div></div>
+        <div class="card"><div class="ctitle">Music</div>
+          <p class="hint" id="mushint" style="margin:0 0 8px"></p>
+          <div class="chips" id="add-music"></div></div>
+      </div>
+    </div>
+
+    <div id="tab-brief" style="display:none">
+      <div class="vpane">
+        <div class="card">
+          <div class="ctitle">Brief <span class="hint">the decisions that come
+            before a word is written</span></div>
+          <p class="hint" style="margin:0 0 10px">Two jobs. It becomes a
+            <b>prompt</b> you paste into whichever AI you already have open &mdash;
+            nothing runs here, so nothing costs anything. And it becomes a set
+            of <b>targets</b>: say three minutes and the Check tab tells you
+            when you are at four; say fast and it holds you to a tighter band
+            between visual changes.</p>
+          <div id="brieffields"></div>
+        </div>
+        <div class="card">
+          <div class="ctitle">The prompt</div>
+          <div style="display:flex;gap:10px;align-items:baseline;margin-bottom:8px">
+            <label style="flex:0 0 150px;font-weight:600">Shape example</label>
+            <select id="briefex" style="flex:1;min-width:140px"></select>
+            <span class="hint" style="flex:1.1;margin:0">one of your own
+              finished scripts, carried in the prompt as the shape to copy.
+              This is the biggest single lever on what comes back</span>
+          </div>
+          <p class="hint" style="margin:0 0 8px" id="briefband"></p>
+          <button id="briefcopy" class="primary">Copy the prompt</button>
+          <button id="briefshow">Show it</button>
+          <span class="hint" id="briefsaid" style="margin-left:10px"></span>
+          <pre id="briefprompt" style="display:none;white-space:pre-wrap;
+               max-height:420px;overflow:auto;margin-top:10px;font-size:12px;
+               background:rgba(0,0,0,.25);padding:10px;border-radius:6px"></pre>
+        </div>
+      </div>
+    </div>
+
+    <div id="tab-review" style="display:none">
+      <div class="vpane">
+        <div class="card">
+          <div class="ctitle">Check <span class="hint">everything about this
+            script you can know without rendering it. No internet, no model,
+            no cost &mdash; it is arithmetic over what the parser already
+            read, and it takes a few milliseconds</span></div>
+          <p class="hint" style="margin:0 0 10px">The point is the
+            twenty-five minutes. Cloning a voice runs about seven times slower
+            than real time, so finding a ten-second dead patch in your first
+            minute <b>after</b> the render is finding it too late.</p>
+          <button id="dorev" class="primary">Check the script</button>
+          <button id="dofix" disabled>Copy the fixes</button>
+          <span class="hint" id="revrate" style="margin-left:10px"></span>
+          <p class="hint" style="margin:10px 0 0"><b>Copy the fixes</b> turns
+            everything below into an instruction &mdash; your script, the
+            numbered problems, and an order to fix those and change nothing
+            else. Paste it back into the same AI, paste the answer here, and
+            check again. Two rounds beats any single prompt.</p>
+        </div>
+        <div id="revout"></div>
+      </div>
+    </div>
+
+    <div id="tab-music" style="display:none">
+      <div class="vpane">
+        <div class="card">
+          <p class="hint" style="margin:0 0 8px">Fifty-two beats to start from,
+             grouped by what they are for. Each brings its own speed, chords and
+             arrangement, so you do not have to know any music to use one &mdash;
+             click to hear it, then move whatever you do not like.
+             <b>MUSIC:</b> takes any of these names directly, so most of the time
+             using one is a single line and no block at all.</p>
+          <div id="presets" style="margin:0 0 12px"></div>
+          <div class="mrow">
+            <select id="tunepick"></select>
+            <button id="tunenew">Empty tune</button>
+            <button id="tuneplay" class="primary">Play</button>
+            <label class="hint" id="underwrap"
+                   style="margin:0;display:flex;align-items:center;gap:5px">
+              <input type="checkbox" id="tuneunder"> under my voice</label>
+            <button id="tuneuse">Use in video</button>
+            <button id="tunedel">Delete</button>
+            <span class="hint" id="tunestatus" style="margin:0"></span>
+          </div>
+          <div class="mrow">
+            <label class="hint" style="margin:0">name</label>
+            <input type="text" id="tunename" spellcheck="false">
+            <label class="hint" style="margin:0">tempo</label>
+            <input type="number" id="tunetempo" min="40" max="200" step="1">
+            <label class="hint" style="margin:0">chords</label>
+            <input type="text" id="tunechords" spellcheck="false"
+                   placeholder="Am | Am | F | G">
+            <label class="hint" style="margin:0">bars</label>
+            <select id="tunebars">
+              <option value="1">1</option><option value="2">2</option>
+              <option value="4">4</option>
+            </select>
+          </div>
+          <div id="gridwrap"><div id="grid"></div></div>
+          <p class="hint" style="margin:10px 0 0">Click a step to turn it on,
+             click again for an <b>accent</b>, again to clear it. Drag across
+             to paint a row. <b>Play</b> is instant and needs no render.
+             Everything here is written straight into your script as a
+             <b>TUNE</b> block, so the script stays the thing that matters -
+             you can type it by hand instead if you prefer.</p>
+        </div>
+        <div class="card">
+          <div class="ctitle">Sounds</div>
+          <p class="hint" id="samplehint" style="margin:0"></p>
+        </div>
+      </div>
+    </div>
+
+    <div id="tab-cover" style="display:none">
+      <div class="vpane">
+        <div class="row" style="margin:0 0 2px">
+          <p class="hint" style="margin:0;flex:1">Drag the words where you want
+            them. Everything here is written back into your script, so a cover
+            you liked is still there tomorrow.</p>
+          <button id="covfull" class="primary">Full screen</button>
+        </div>
+
+        <div class="coverstage" id="coverstage">
+          <img id="coverbg" alt="cover">
+          <div class="ct" data-i="0"></div>
+          <div class="ct" data-i="1"></div>
+          <div class="ct" data-i="2"></div>
+        </div>
+
+        <div class="card">
+          <div class="ctitle">The words</div>
+          <div class="row"><input id="cov1" placeholder="big line" maxlength="40"></div>
+          <div class="row" style="margin-top:6px"><input id="cov2" placeholder="middle line" maxlength="40"></div>
+          <div class="row" style="margin-top:6px"><input id="cov3" placeholder="punch line" maxlength="40"></div>
+          <div class="row" id="covbgrow" style="display:none;margin-bottom:7px">
+            <span class="t fxl">picture</span>
+            <input id="covzoom" type="range" min="1" max="4" step="0.05" style="flex:1">
+            <button id="covreset">centre it</button>
+          </div>
+          <p class="hint small" id="covbghint" style="display:none;margin:0 0 7px">
+            Drag the picture to move it. If it will not move, it already fits
+            the frame exactly and there is nothing spare to slide &mdash; zoom
+            in a little first.</p>
+          <p class="hint small" id="covsel">Click a line on the picture to change its size and colour.</p>
+          <div id="covedit" style="display:none">
+            <div class="row">
+              <span class="t fxl">size</span>
+              <input id="covsize" type="range" min="1.5" max="20" step="0.25" style="flex:1">
+              <span class="chips" id="covcols"></span>
+            </div>
+            <div class="row" style="margin-top:7px">
+              <span class="t fxl">tilt</span>
+              <input id="covtilt" type="range" min="-15" max="15" step="1" style="flex:1">
+              <span class="t fxl">block</span>
+              <span class="chips" id="covband"></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="ctitle">The picture</div>
+          <div class="row">
+            <select id="covshot" title="which shot of your script"></select>
+            <select id="covface" title="the face"></select>
+          </div>
+          <div class="row" style="margin-top:8px">
+            <select id="covimg" title="your own picture instead"></select>
+            <button id="covupload">Add a picture…</button>
+            <button id="covdel" title="delete the selected picture" disabled>✕</button>
+            <input id="covfile" type="file" accept="image/png,image/jpeg,image/webp" style="display:none">
+          </div>
+          <p class="hint small">Your pictures live in the <code>covers</code> folder.</p>
+        </div>
+
+        <div class="card">
+          <div class="ctitle">Effects</div>
+          <div class="row">
+            <button id="covcut">Character only, no background</button>
+            <button id="covshadow">Text shadow</button>
+          </div>
+          <div class="row" style="margin-top:9px">
+            <span class="t fxl">glow</span>
+            <span class="chips" id="covglow"></span>
+          </div>
+          <div class="row" style="margin-top:9px">
+            <span class="t fxl">behind</span>
+            <select id="covbgfx" style="flex:1">
+              <option value="">leave it as it is</option>
+              <option value="blur">blurred</option>
+              <option value="dark">darkened</option>
+              <option value="grey">drained of colour</option>
+              <option value="burst">sunburst</option>
+              <option value="wash">colour wash</option>
+              <option value="flat">a flat colour</option>
+            </select>
+            <input id="covflat" type="color" value="#101a3c" style="display:none;width:40px;padding:2px">
+          </div>
+          <div class="row" style="margin-top:9px">
+            <span class="t fxl">punch</span>
+            <input id="covpunch" type="range" min="0.8" max="1.6" step="0.05" style="flex:1">
+            <span class="t fxv" id="covpunchv">1.0</span>
+          </div>
+          <div class="row" style="margin-top:6px">
+            <span class="t fxl">vignette</span>
+            <input id="covvig" type="range" min="0" max="1" step="0.05" style="flex:1">
+            <span class="t fxv" id="covvigv">0</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="tab-voices" style="display:none">
+      <div class="vpane">
+        <div id="engine" class="engine"></div>
+        <div id="installbox" style="display:none">
+          <button id="installbtn" class="primary">Install voice cloning (about 2 GB, one time)</button>
+          <pre id="installlog" style="display:none;background:#16181e;border:1px solid var(--line);
+               border-radius:8px;padding:10px;margin-top:10px;max-height:190px;overflow:auto;
+               font:11.5px/1.5 ui-monospace,monospace;color:#aeb4c4;white-space:pre-wrap"></pre>
+        </div>
+
+        <div class="card">
+          <div class="ctitle">Record a new voice</div>
+          <p class="hint">Read this out loud, clearly, in a quiet room. Ten to
+             thirty seconds is plenty.</p>
+          <div id="phrase" class="phrase">I am recording my own voice, today, so that this application can speak with it later on.</div>
+          <div class="row">
+            <input id="vname" placeholder="voice name (e.g. daffy)" maxlength="24">
+            <button id="rec" class="primary">● Record</button>
+            <button id="newphrase">New phrase</button>
+          </div>
+          <div id="rectime" class="rectime"></div>
+          <audio id="playback" controls style="display:none;width:100%;margin-top:10px"></audio>
+          <div class="row" id="saverow" style="display:none">
+            <button id="savevoice" class="primary">Save this voice</button>
+            <button id="discard">Discard</button>
+          </div>
+          <p class="hint small">Record only your own voice. Cloning someone
+             else without their permission is illegal in a growing number of
+             places, and videos made this way carry an AI-voice watermark.</p>
+        </div>
+
+        <div class="card">
+          <div class="ctitle">Your voices</div>
+          <div id="vlist"></div>
+          <p class="hint small">To use one, put <code>VOICE: narrator | clone:NAME</code>
+             at the top of your script.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<!-- Full screen. The cover editor's own elements are MOVED in here rather than
+     copied: same nodes, same handlers, same state - so there is no second copy
+     of anything to keep in sync. Closing moves them back. -->
+<div id="exwrap">
+  <div id="exbox">
+    <h3>Start from an example</h3>
+    <p class="hint" style="margin:0">Each one is a complete, working script.
+       Render it as it is to see the whole thing work, then change it into
+       whatever you actually wanted.</p>
+    <div id="exlist"></div>
+    <p class="hint" id="exwarn" style="margin:14px 0 0"></p>
+    <div class="row" style="margin:12px 0 0;justify-content:flex-end">
+      <button id="excancel">Cancel</button>
+    </div>
+  </div>
+</div>
+
+<div id="coverfull">
+  <div class="fullbar">
+    <span class="t">Cover — drag the words. Everything saves into your script.</span>
+    <span class="sp"></span>
+    <button id="covaspect" title="which cover you are laying out">9:16</button>
+    <button id="covfullclose">Done  (Esc)</button>
+  </div>
+  <div class="fullbody">
+    <div id="fullstage"></div>
+    <div id="fullside"></div>
+  </div>
+</div>
+
+<script>
+const $ = s => document.querySelector(s);
+const text = $('#text'), gutter = $('#gutter'), statusEl = $('#status');
+let shots = [], sel = 0, portrait = false, errLine = null, checkTimer = null, previewTimer = null;
+let VOCAB = {moods: [], poses: []};
+
+// Is this direction token a pose or a mood? `panic` and `wired` are both, and
+// a bare one means the mood - same rule the parser uses.
+function isPoseTok(t){
+  if (t.startsWith('pose:')) return true;
+  return VOCAB.poses.includes(t) && !VOCAB.moods.includes(t);
+}
+
+const PALETTE = [
+  // Scene, Mood and Pose are not here: they are pictures in the Look tab.
+  ['Camera', [['right back','[shot] far','camera','far'],
+              ['wide','[shot] wide','camera','wide'],['mid','[shot] mid','camera','mid'],
+              ['close-up','[shot] close','camera','close'],
+              ['stop choosing for me','CAMERA: off'],['choose for me','CAMERA: auto']]],
+  ['Subtitles', [['big pop words','CAPTIONS: pop','caption','pop'],
+                 ['narrator bar','CAPTIONS: on','caption','on'],
+                 ['bubbles only','CAPTIONS: off','caption','off'],
+                 ['no text at all','CAPTIONS: none','caption','none']]],
+  ['Cards', [['title','[title] BIG LINE | small line','card','title'],
+             ['list','[list] HEADING | one | two | three','card','list'],
+             ['end card','[end] THE END | subscribe','card','end'],
+             ['note','[note] small print','card','note'],
+             ['banner','[label] HOUR 24','card','banner']]],
+  ['Diagram', [['brain','[diagram brain]','diagram','brain'],
+               ['clock','[diagram clockface]','diagram','clockface'],
+               ['meter','[diagram meter] WILLPOWER | 100 | 20','diagram','meter']]],
+  ['Cast', [['2 on screen','[stage] sam, bob','stage','2'],
+            ['4 on screen','[stage] sam, bob, joe, hank','stage','4'],
+            ['crowd of 6','[stage] sam, bob, joe, hank, pete, earl','stage','6'],
+            ['define person','CAST: bob | grey | beard | hat']]],
+  ['More', [['pause','[pause] 1.5'],['pause to black','[pause black] 1.0'],['sound','[sfx] boom'],
+            ['hide person','[hide]'],['show person','[show]']]],
+  // Every effect and every object makes a noise of its own now. These four go
+  // at the top of the script and decide which of them you actually want.
+  ['Sound', [['effects and objects', 'SOUNDS: on'],
+             ['effects only, silent objects', 'SOUNDS: effects'],
+             ['objects only', 'SOUNDS: objects'],
+             ['no effect sounds at all', 'SOUNDS: off']]],
+];
+
+// Everything that used to sit in the strip above the script now lives in the
+// Add tab, next to the pictures. One place to look for "what can I put in",
+// instead of a bar of words over here and a wall of pictures over there.
+const ADD_TABS = {Camera: 'add-camera', Subtitles: 'add-caption',
+                  Cards: 'add-cards', Diagram: 'add-diagram',
+                  Cast: 'add-cast', More: 'add-more', Sound: 'add-sound'};
+
+// A picture of what the button does beats its name. Anything the renderer can
+// draw gets drawn; the few that have nothing to show stay as words.
+const tileCache = {};
+
+// One at a time. Eighteen tiles firing at once all queue for the renderer -
+// which can only draw one picture at a time, because it keeps the frame size
+// and the style in module globals - and your preview ends up waiting behind
+// the lot of them. In a queue, the worst a preview waits is one tile.
+const tileQ = [];
+let tileBusy = false;
+
+function tileNext(){
+  if (tileBusy || !tileQ.length) return;
+  const job = tileQ.shift();
+  tileBusy = true;
+  fetch('/api/tile', {method:'POST', headers:{'Content-Type':'application/json'},
+      body: JSON.stringify(job.body)})
+    .then(r => r.json()).then(d => {
+      if (d.ok){
+        tileCache[job.key] = 'data:image/png;base64,' + d.png;
+        if (job.img.isConnected) job.img.src = tileCache[job.key];
+      }
+    }).catch(() => {})
+    .finally(() => { tileBusy = false; tileNext(); });
+}
+
+function tileInto(img, kind, name){
+  const key = [kind, name, $('#style').value, portrait,
+               kind === 'camera' || kind === 'caption' ? sel : ''].join('|');
+  if (tileCache[key]){ img.src = tileCache[key]; return; }
+  tileQ.push({key, img, body: {kind, name, text: text.value, index: sel,
+                               style: $('#style').value, portrait}});
+  tileNext();
+}
+
+// ------------------------------------------------------------- start here
+// A blank page is the worst thing to hand someone who has never written one of
+// these. Each example is complete and renderable, so the first thing a new
+// person does can be "press Render and watch it work" rather than "learn a
+// format". Replacing what you have already written is destructive, so that
+// case says so and the change is one Ctrl+Z away either way.
+let EXAMPLES = null;
+async function showExamples(){
+  if (!EXAMPLES){
+    try { EXAMPLES = (await (await fetch('/api/templates')).json()).templates || []; }
+    catch (e) { EXAMPLES = []; }
+  }
+  const list = $('#exlist');
+  list.innerHTML = '';
+  EXAMPLES.forEach(t => {
+    const b = document.createElement('button');
+    b.innerHTML = '<b></b><span></span>';
+    b.querySelector('b').textContent = t.name;
+    b.querySelector('span').textContent = t.why;
+    b.onclick = () => {
+      setScript(t.text, 0);
+      $('#exwrap').classList.remove('show');
+      onEdit();
+      text.scrollTop = 0;
+    };
+    list.appendChild(b);
+  });
+  const written = text.value.replace(/^\s*#.*$/gm, '').trim().length > 0;
+  $('#exwarn').textContent = written
+    ? 'This replaces what is in the editor now. Ctrl+Z puts it back.'
+    : '';
+  $('#exwrap').classList.add('show');
+}
+$('#examples').onclick = showExamples;
+$('#excancel').onclick = () => $('#exwrap').classList.remove('show');
+$('#exwrap').onclick = e => {
+  if (e.target.id === 'exwrap') $('#exwrap').classList.remove('show');
+};
+
+// ------------------------------------------------------------------ tunes
+// A tune lives in the script as a TUNE block. This grid is a second way to
+// look at the same text - click a cell and the block is rewritten, exactly as
+// dragging the cover rewrites COVER LAYOUT. The script stays the source of
+// truth, so nothing here is a setting you can lose.
+// The row names come from the parser's own list via /api/tune-presets, so an
+// instrument added to groove.py turns up here without this file being touched.
+// The literal is only what is used before that answer arrives.
+let PARTS = ['kick','snare','clap','tom','shaker','hat','openhat',
+             'bass','chord','pad','lead'];
+const STEPS = 16;
+let tunes = {};            // what the parser last found in the script
+let cur = null;            // {key, name, tempo, chords, bars, rows}
+let painting = null;       // the value being dragged across a row
+// Silencing a part is an ear thing, not an edit - it changes what you hear
+// while you work and never what gets rendered, so it is deliberately not
+// written to the script.
+const muted = {};
+
+function blankTune(name){
+  const rows = {};
+  PARTS.forEach(p => rows[p] = new Array(STEPS).fill(0));
+  // something audible to start from - an empty grid plays silence, which
+  // looks like the feature is broken rather than empty
+  rows.kick = [1,0,0,0, 0,0,0,0, 1,0,0,0, 0,0,0,0];
+  rows.hat  = [1,0,1,0, 1,0,1,0, 1,0,1,0, 1,0,1,0];
+  return {key:'', name:name, tempo:82, chords:'', bars:1, rows:rows};
+}
+
+function tuneFromCheck(key){
+  const t = tunes[key];
+  const rows = {};
+  const bars = Math.max(1, Math.ceil(Math.max.apply(null,
+      Object.values(t.rows).map(r => r.length).concat([STEPS])) / STEPS));
+  PARTS.forEach(p => {
+    const src = t.rows[p] || '';
+    rows[p] = new Array(bars*STEPS).fill(0).map((_, i) =>
+      src.length ? ({'x':1,'X':2}[src[i % src.length]] || 0) : 0);
+  });
+  return {key:key, name:t.name, tempo:t.tempo, chords:t.chords || '',
+          bars:bars, rows:rows};
+}
+
+function drawGrid(){
+  const g = $('#grid');
+  if (!cur){ g.innerHTML = ''; return; }
+  const n = cur.bars * STEPS;
+  g.style.setProperty('--steps', n);
+  g.innerHTML = '';
+  g.appendChild(document.createElement('div'));       // corner
+  for (let i = 0; i < n; i++){
+    const d = document.createElement('div');
+    d.className = 'num';
+    d.textContent = (i % 4 === 0) ? (i/4 + 1) : '';
+    g.appendChild(d);
+  }
+  PARTS.forEach(p => {
+    const l = document.createElement('div');
+    l.className = 'lbl' + (muted[p] ? ' mute' : '');
+    l.textContent = p;
+    l.title = muted[p] ? 'silenced while you listen - click to bring it back'
+                       : 'click to silence it while you listen';
+    l.onclick = () => { muted[p] = !muted[p]; drawGrid(); };
+    g.appendChild(l);
+    for (let i = 0; i < n; i++){
+      const c = document.createElement('div');
+      const v = cur.rows[p][i] || 0;
+      c.className = 'cell' + (i % 4 === 0 ? ' beat' : '') +
+                    (muted[p] ? ' mute' : '') +
+                    (v === 1 ? ' on' : v === 2 ? ' acc' : '');
+      c.onmousedown = e => {
+        e.preventDefault();
+        painting = ((cur.rows[p][i] || 0) + 1) % 3;
+        setCell(p, i, painting);
+      };
+      c.onmouseenter = () => { if (painting !== null) setCell(p, i, painting); };
+      g.appendChild(c);
+    }
+  });
+}
+
+function setCell(part, i, v){
+  if (cur.rows[part][i] === v) return;
+  cur.rows[part][i] = v;
+  drawGrid();
+  tuneWrite();
+}
+
+document.addEventListener('mouseup', () => { painting = null; });
+
+function stepsText(arr){
+  return arr.map(v => v === 2 ? 'X' : v === 1 ? 'x' : '.').join('');
+}
+
+function tuneBlock(t){
+  const L = ['TUNE: ' + t.name];
+  L.push('  tempo ' + Math.round(t.tempo));
+  if ((t.chords || '').trim()) L.push('  chords ' + t.chords.trim());
+  PARTS.forEach(p => {
+    if ((t.rows[p] || []).some(v => v))
+      L.push('  ' + p.padEnd(8) + stepsText(t.rows[p]));
+  });
+  L.push('END');
+  return L.join('\n');
+}
+
+// Replace the tune's block in the script, or add one if it is new. Matching on
+// the name it had when it was loaded is what lets you rename a tune without
+// leaving the old block behind.
+function tuneWrite(){
+  if (!cur) return;
+  // Changing something in a preset is the moment it stops being a thing you
+  // are listening to and becomes a tune of your own, so that is when it gets
+  // written - under a name that does not collide with the stock one.
+  if (cur.draft){
+    let n = cur.from || cur.name, i = 2;
+    while (tunes[key_(n)]) n = (cur.from || cur.name) + (i++);
+    cur.name = n;
+    cur.draft = false;
+    tuneMode();
+    tuneSay('added to your script as ' + n + ', so you can change it');
+  }
+  const name = (cur.name || '').trim();
+  if (!name) return;
+  const block = tuneBlock(cur);
+  const was = cur.key || name;
+  const re = new RegExp('^[ \\t]*TUNE[ \\t]*:[ \\t]*' +
+      was.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') +
+      '[ \\t]*$[\\s\\S]*?^[ \\t]*END([ \\t]+TUNE)?[ \\t]*$', 'mi');
+  const v = text.value;
+  const at = text.selectionStart;
+  let out = re.test(v) ? v.replace(re, block)
+                       : v.replace(/\s*$/, '') + '\n\n' + block + '\n';
+  // Renaming a tune the script is already playing has to carry the new name
+  // over to whatever asked for it, or the rename quietly breaks the script.
+  if (was !== name){
+    const esc = was.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    out = out.replace(new RegExp('^([ \\t]*MUSIC[ \\t]*:[ \\t]*)' + esc +
+                                 '[ \\t]*$', 'gmi'), '$1' + name)
+             .replace(new RegExp('^([ \\t]*\\[music[ \\t]+)' + esc +
+                                 '([ \\t]*\\])', 'gmi'), '$1' + name + '$2');
+  }
+  setScript(out, at);
+  cur.key = name;
+  onEdit();
+}
+
+function tuneFill(){
+  if (!cur) return;
+  $('#tunename').value = cur.name;
+  $('#tunetempo').value = Math.round(cur.tempo);
+  $('#tunechords').value = cur.chords || '';
+  $('#tunebars').value = String(cur.bars);
+  drawGrid();
+}
+
+function musicTab(){
+  const pick = $('#tunepick');
+  const keys = Object.keys(tunes);
+  const at = cur && cur.key;
+  pick.innerHTML = '';
+  keys.forEach(k => {
+    const o = document.createElement('option');
+    o.value = k; o.textContent = tunes[k].name;
+    pick.appendChild(o);
+  });
+  if (!keys.length){
+    const o = document.createElement('option');
+    o.value = ''; o.textContent = '(no tunes yet)';
+    pick.appendChild(o);
+  }
+  // Something you are only listening to survives a re-parse untouched - it is
+  // not in the script, so the script has nothing to say about it.
+  if (!(cur && cur.draft)){
+    // keep whatever you were editing selected; otherwise take the first
+    if (!cur || (cur.key && !tunes[cur.key])){
+      cur = keys.length ? tuneFromCheck(keys[0]) : blankTune('mytune');
+    } else if (cur.key && tunes[cur.key]){
+      const fresh = tuneFromCheck(cur.key);    // the script may have been typed in
+      if (JSON.stringify(fresh.rows) !== JSON.stringify(cur.rows) ||
+          fresh.tempo !== cur.tempo || fresh.chords !== cur.chords) cur = fresh;
+    }
+    if (cur && cur.key) pick.value = cur.key;
+    else if (at) pick.value = at;
+  }
+  tuneFill();
+  tuneMode();
+  fetch('/api/music').then(r => r.json()).then(d => {
+    buildPresets(d.presets);
+    $('#samplehint').innerHTML =
+      'The six sounds are generated, so this works with nothing installed. '
+      + 'To use your own, drop <b>kick.wav</b>, <b>snare.wav</b>, <b>hat.wav</b>, '
+      + '<b>openhat.wav</b>, <b>bass.wav</b> or <b>chord.wav</b> into <b>'
+      + (d.folder || 'music') + '\\samples</b> - any you put there replace the '
+      + 'generated one, and the rest carry on as they are.';
+  }).catch(() => {});
+}
+
+$('#tunepick').onchange = e => {
+  if (!e.target.value || e.target.value === '~draft') return;
+  cur = tuneFromCheck(e.target.value);
+  tuneFill(); tuneMode(); tuneSay('');
+};
+$('#tunenew').onclick = () => {
+  let n = 'tune', i = 2;
+  while (tunes[n]) n = 'tune' + (i++);
+  cur = blankTune(n);
+  tuneFill();
+  tuneWrite();          // an empty tune you asked for IS a decision, so it lands
+  tuneMode();
+};
+$('#tunename').oninput = () => {
+  const v = $('#tunename').value.trim();
+  if (!v) return;
+  cur.name = v; tuneWrite();
+};
+$('#tunetempo').oninput = () => {
+  const v = parseFloat($('#tunetempo').value);
+  if (!(v >= 40 && v <= 200)) return;
+  cur.tempo = v; tuneWrite();
+};
+$('#tunechords').oninput = () => { cur.chords = $('#tunechords').value; tuneWrite(); };
+$('#tunebars').onchange = () => {
+  const b = parseInt($('#tunebars').value, 10) || 1;
+  const n = b * STEPS;
+  PARTS.forEach(p => {
+    const old = cur.rows[p];
+    // growing repeats what you already wrote rather than adding empty bars,
+    // which is nearly always what you meant by "make it longer"
+    cur.rows[p] = new Array(n).fill(0).map((_, i) => old[i % old.length] || 0);
+  });
+  cur.bars = b;
+  drawGrid(); tuneWrite();
+};
+const key_ = n => (n || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+
+// A preset works by name on its own, so choosing one is one line and no block.
+// Only a tune you have actually changed needs writing out in full.
+$('#tuneuse').onclick = () => {
+  if (!cur || !cur.name) return;
+  const re = /^[ \t]*MUSIC[ \t]*:.*$/mi;
+  const line = 'MUSIC: ' + cur.name;
+  setScript(re.test(text.value) ? text.value.replace(re, line)
+                                : line + '\n' + text.value);
+  onEdit();
+  tuneSay(cur.draft ? 'the whole video now uses ' + cur.name
+                      + ' — one line, no block needed'
+                    : 'the whole video now uses ' + cur.name);
+};
+
+$('#tunedel').onclick = () => {
+  if (!cur || cur.draft || !tunes[cur.key]) return;
+  const esc = cur.name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const block = new RegExp('^[ \\t]*TUNE[ \\t]*:[ \\t]*' + esc +
+      '[ \\t]*$[\\s\\S]*?^[ \\t]*END([ \\t]+TUNE)?[ \\t]*$\\n?', 'mi');
+  let out = text.value.replace(block, '');
+  // if nothing else is called that any more, the lines pointing at it would
+  // stop the script from parsing, so they go too
+  if (!new RegExp('^[ \\t]*TUNE[ \\t]*:[ \\t]*' + esc + '[ \\t]*$', 'mi').test(out)){
+    out = out.replace(new RegExp('^[ \\t]*MUSIC[ \\t]*:[ \\t]*' + esc + '[ \\t]*$\\n?',
+                                 'gmi'), '')
+             .replace(new RegExp('^[ \\t]*\\[music[ \\t]+' + esc + '[ \\t]*\\][ \\t]*$\\n?',
+                                 'gmi'), '');
+  }
+  const gone = cur.name;
+  setScript(out.replace(/\n{3,}/g, '\n\n'));
+  cur = null;
+  onEdit();
+  tuneSay(gone + ' deleted — Ctrl+Z puts it back');
+};
+
+// The twelve starting points. Picking one adds it to the script as an ordinary
+// tune named after itself, so it is yours to edit immediately - it is not a
+// setting that stays attached to anything.
+// Fifty-two chips in one row is a wall, not a choice. They arrive carrying a
+// family, so they are grouped under it and each group gets a line of its own -
+// which is the difference between scanning and hunting.
+const FAMILY_SAYS = {
+  underscore: 'sits under a voice and stays there',
+  drive:      'movement, going somewhere',
+  tension:    'something is wrong',
+  reveal:     'the turn, the big moment',
+  bright:     'light, cheerful, not serious',
+  fact:       'plain and businesslike',
+  weight:     'slow, heavy, for the bad news',
+};
+
+function buildPresets(list){
+  const box = $('#presets');
+  if (!box || !list) return;
+  box.innerHTML = '';
+  const fams = [];
+  list.forEach(pr => {
+    const f = pr.family || 'other';
+    let g = fams.find(x => x[0] === f);
+    if (!g) { g = [f, []]; fams.push(g); }
+    g[1].push(pr);
+  });
+  fams.forEach(([fam, items]) => {
+    const row = document.createElement('div');
+    row.style.cssText = 'display:flex;align-items:baseline;gap:8px;margin:0 0 5px';
+    const lab = document.createElement('span');
+    lab.className = 't fxl';
+    lab.style.cssText = 'flex:0 0 92px;text-align:right;opacity:.75';
+    lab.textContent = fam;
+    lab.title = FAMILY_SAYS[fam] || '';
+    row.appendChild(lab);
+    const chips = document.createElement('span');
+    chips.className = 'chips';
+    chips.style.flex = '1';
+    items.forEach(pr => {
+      const c = document.createElement('button');
+      c.textContent = pr.name;
+      c.title = pr.why + '  (' + pr.tempo + ' bpm, ' + pr.chords + ')';
+      c.onclick = () => usePreset(pr);
+      chips.appendChild(c);
+    });
+    row.appendChild(chips);
+    box.appendChild(row);
+  });
+}
+
+// Clicking one of these is LISTENING, not choosing. Trying four of them used
+// to paste four TUNE blocks into the script, which turned "let me hear these"
+// into a mess to clean up by hand. A preset stays a draft until you either
+// change something in it or say to use it - and because MUSIC: takes a preset
+// name directly, using one usually means a single line and no block at all.
+function usePreset(pr){
+  const bars = Math.max(1, Math.ceil(Math.max.apply(null,
+      Object.values(pr.rows).map(r => r.length).concat([STEPS])) / STEPS));
+  const rows = {};
+  PARTS.forEach(p => {
+    const src = pr.rows[p] || '';
+    rows[p] = new Array(bars * STEPS).fill(0).map((_, k) =>
+      src.length ? ({'x':1,'X':2}[src[k % src.length]] || 0) : 0);
+  });
+  cur = {key:'', name:pr.name, tempo:pr.tempo, chords:pr.chords,
+         bars:bars, rows:rows, draft:true, from:pr.name};
+  tuneFill();
+  tuneMode();
+  if (playing) playStop();
+  $('#tuneplay').click();                 // one click to hear it
+  // after the click, not before: the play handler clears the status as it starts
+  tuneSay(pr.why + ' — just listening; nothing written to your script');
+}
+
+// What the buttons mean depends on whether you are listening to something or
+// editing a tune that is really in your script.
+function tuneMode(){
+  const draft = !!(cur && cur.draft);
+  $('#tunedel').disabled = draft || !(cur && tunes[cur.key]);
+  $('#tuneuse').textContent = 'Use in video';
+  const pick = $('#tunepick');
+  if (draft){
+    let o = pick.querySelector('option[value="~draft"]');
+    if (!o){ o = document.createElement('option'); o.value = '~draft';
+             pick.insertBefore(o, pick.firstChild); }
+    o.textContent = 'listening: ' + cur.name;
+    pick.value = '~draft';
+  } else {
+    const o = pick.querySelector('option[value="~draft"]');
+    if (o) o.remove();
+  }
+}
+
+let playing = null, playRaf = null;
+function tuneSay(m){ $('#tunestatus').textContent = m; }
+
+// A marker running across the grid while it plays. The audio starts at bar
+// zero and the tempo is known, so where the ear is can be worked out from the
+// clock rather than being sent back from the server.
+function playMark(){
+  if (!playing || !cur){ return; }
+  const spb = 60 / cur.tempo * 4;
+  const n = cur.bars * STEPS;
+  const i = Math.floor(playing.currentTime / (spb / STEPS)) % n;
+  document.querySelectorAll('#grid .at').forEach(e => e.classList.remove('at'));
+  const cells = document.querySelectorAll('#grid .cell');
+  const nums = document.querySelectorAll('#grid .num');
+  for (let r = 0; r < PARTS.length; r++){
+    const c = cells[r * n + i];
+    if (c) c.classList.add('at');
+  }
+  if (nums[i]) nums[i].classList.add('at');
+  playRaf = requestAnimationFrame(playMark);
+}
+
+function playStop(){
+  if (playing){ playing.pause(); playing = null; }
+  if (playRaf){ cancelAnimationFrame(playRaf); playRaf = null; }
+  document.querySelectorAll('#grid .at').forEach(e => e.classList.remove('at'));
+  $('#tuneplay').textContent = 'Play';
+}
+
+$('#tuneplay').onclick = async () => {
+  if (playing){ playStop(); return; }
+  tuneSay('');
+  const body = {name: cur.name, tempo: cur.tempo, chords: cur.chords, rows: {},
+                under: $('#tuneunder').checked};
+  // a silenced part is simply not sent, which is the whole of what mute means
+  PARTS.forEach(p => {
+    if (!muted[p] && cur.rows[p].some(v => v)) body.rows[p] = stepsText(cur.rows[p]);
+  });
+  const r = await fetch('/api/tune-play', {method:'POST',
+      headers:{'Content-Type':'application/json'}, body: JSON.stringify(body)});
+  if ((r.headers.get('content-type') || '').indexOf('json') >= 0){
+    const d = await r.json();
+    tuneSay(d.error || 'could not play that');
+    return;
+  }
+  if (r.headers.get('X-Voice') === 'none' && $('#tuneunder').checked)
+    tuneSay('no voice recorded yet, so this is the music on its own');
+  const url = URL.createObjectURL(await r.blob());
+  playing = new Audio(url);
+  playing.onended = () => { playStop(); URL.revokeObjectURL(url); };
+  $('#tuneplay').textContent = 'Stop';
+  playing.play();
+  playMark();
+};
+
+// What the music chips offer: the tunes written in this script, whatever is in
+// the music folder, and the two built-ins. The folder listing is fetched once -
+// it is a directory, not something that changes while you type - but the tunes
+// are re-read every time, because you may have just written one.
+let musicFolder = null;
+function buildMusic(){
+  const draw = d => {
+    const box = $('#add-music'), hint = $('#mushint');
+    if (!box) return;
+    box.innerHTML = '';
+    const add = (label, snip, title) => {
+      const c = document.createElement('button');
+      c.textContent = label; c.title = title || snip;
+      c.onclick = () => insert(snip);
+      box.appendChild(c);
+    };
+    const mine = Object.keys(tunes);
+    mine.forEach(k => add(tunes[k].name, '[music ' + tunes[k].name + ']',
+      'the tune you wrote, from this shot on'));
+    (d.tracks || []).forEach(n => add(n, '[music ' + n + ']',
+      'play ' + n + ' from this shot on'));
+    add('built-in kit', '[music groove]', 'drums and bass, generated');
+    add('tone bed', '[music synth]', 'the old humming bed');
+    add('no music', '[music off]', 'silence under this part');
+    hint.innerHTML =
+      'These change the music from the shot you have selected onwards, and '
+      + 'cross-fade into each other. <b>MUSIC: name</b> at the top of the '
+      + 'script sets it for the whole video.<br>'
+      + (mine.length
+         ? 'Tunes in this script: <b>' + mine.map(k => tunes[k].name).join('</b>, <b>')
+           + '</b>. Write more in the Music tab.'
+         : 'Write your own in the <b>Music</b> tab - click a drum pattern in '
+           + 'and hear it without rendering anything.')
+      + (d.tracks && d.tracks.length ? ''
+         : ' Your music folder (<b>' + (d.folder || 'music')
+           + '</b>) is empty; drop an .mp3 or .wav in and it turns up here too.');
+  };
+  if (musicFolder) return draw(musicFolder);
+  fetch('/api/music').then(r => r.json())
+    .then(d => { musicFolder = d; draw(d); })
+    .catch(() => {});
+}
+
+// The six charts arrive as words rather than pictures, and they arrive from
+// the vocabulary rather than from a list typed in here - so the line a button
+// writes is the same line the docs show and the same one the parser accepts.
+// Their PICTURES live in the Look tab; this is the door for someone who is
+// already in the Add tab writing lines.
+function chartChips(){
+  const g = PALETTE.find(p => p[0] === 'Diagram');
+  if (!g || !(VOCAB.charts || []).length) return;
+  g[1] = g[1].filter(x => !x[1].startsWith('[chart'));
+  (VOCAB.charts || []).forEach(([n, why, ex]) => g[1].push([n, ex]));
+}
+
+function buildPalette(){
+  buildMusic();
+  chartChips();
+  tileQ.length = 0;              // pictures for a shot you have already left
+  PALETTE.forEach(([name, items]) => {
+    const box = document.getElementById(ADD_TABS[name] || '');
+    if (!box) return;                 // Scene, Mood and Pose are pictures now
+    box.innerHTML = '';
+    // the container is a plain block: the grid of pictures and the row of
+    // word buttons stack, rather than sitting side by side as flex items
+    box.className = '';
+    const grid = document.createElement('div');
+    grid.className = 'swgrid tile';
+    const words = document.createElement('div');
+    words.className = 'chips';
+    items.forEach(([label, snip, kind, tname]) => {
+      if (kind){
+        const el = document.createElement('div'); el.className = 'sw';
+        const img = document.createElement('img'); img.alt = label;
+        img.style.aspectRatio = portrait ? '9/16' : '16/9';
+        const cap = document.createElement('span'); cap.textContent = label;
+        el.appendChild(img); el.appendChild(cap);
+        el.title = snip;
+        el.onclick = () => insert(snip);
+        grid.appendChild(el);
+        tileInto(img, kind, tname);
+      } else {
+        const c = document.createElement('button');
+        c.textContent = label;
+        c.title = snip;
+        c.onclick = () => insert(snip);
+        words.appendChild(c);
+      }
+    });
+    if (grid.children.length) box.appendChild(grid);
+    if (words.children.length){
+      if (grid.children.length) words.style.marginTop = '9px';
+      box.appendChild(words);
+    }
+  });
+}
+
+// Moods and poses attach to the name on the current line; everything else is
+// its own line. Doing it the other way round is the mistake people make by
+// hand, so the editor just does it correctly.
+// directives that describe the line after them rather than standing alone
+// `pop` is here and `chart` is not, on purpose: an object lands ON a shot, so
+// it belongs above the one you are watching, while a chart IS a shot of its
+// own and goes in after it like any other beat.
+const ATTACHES = /^\[(shot|label|sfx|fx|pop|trans|move|mark|music)\b/i;
+
+function insert(snippet){
+  const inline = snippet.startsWith('(');
+  const v = text.value;
+  let pos = text.selectionStart;
+  // A mood belongs to a line of dialogue, and the line you mean is the shot
+  // you are looking at - not wherever the text cursor happens to be sitting.
+  // Aiming at the cursor meant clicking a face put it in the wrong place, or
+  // nowhere, unless you clicked into the right line first.
+  if (inline && shots[sel] && shots[sel].line_no){
+    const upto = text.value.split('\n').slice(0, shots[sel].line_no - 1);
+    pos = upto.join('\n').length + (upto.length ? 1 : 0);
+  }
+  const ls = v.lastIndexOf('\n', pos - 1) + 1;
+  let le = v.indexOf('\n', pos); if (le < 0) le = v.length;
+  const line = v.slice(ls, le);
+  if (inline){
+    const m = line.match(/^([A-Za-z][A-Za-z0-9 _'-]*)\s*(\([^)]*\))?\s*:/);
+    if (!m){ flash('Pick a shot that has a line of dialogue in it first.'); return; }
+    const head = m[1].trimEnd();
+    const rest = line.slice(m[0].length);
+    // Merge with whatever is already there: a mood replaces the mood and a
+    // pose replaces the pose, instead of the new one wiping both.
+    const tok = snippet.slice(1, -1);
+    const wantPose = isPoseTok(tok);
+    let toks = m[2] ? m[2].slice(1, -1).split(/[,\s]+/).filter(Boolean) : [];
+    toks = toks.filter(t => isPoseTok(t) !== wantPose);
+    toks.push(tok);
+    const out = head + ' (' + toks.join(', ') + '):' + rest;
+    setScript(v.slice(0, ls) + out + v.slice(le), ls + out.length);
+    applyEditKeepingShot();
+    return;
+  } else if (ATTACHES.test(snippet) && shots[sel] && shots[sel].line_no){
+    // [shot], [label], [sfx] and [music] describe the line after them, so
+    // they belong immediately ABOVE the shot you are looking at. Dropping them
+    // after the current line - which is what everything else does - handed them
+    // to the next shot instead, and the shot you were watching never changed.
+    const kind = snippet.match(ATTACHES)[1].toLowerCase();
+    const lines = v.split('\n');
+    let at = shots[sel].line_no - 1;
+    let top = at;
+    while (top > 0 && /^\s*\[/.test(lines[top - 1])) top--;   // its own block
+    const same = new RegExp('^\\s*\\[' + kind + '\\b', 'i');
+    for (let i = at - 1; i >= top; i--){                       // one per shot
+      if (same.test(lines[i])){ lines.splice(i, 1); at--; }
+    }
+    lines.splice(at, 0, snippet);
+    const upto = lines.slice(0, at + 1);
+    setScript(lines.join('\n'), upto.join('\n').length);
+    applyEditKeepingShot();
+    return;
+  } else {
+    const atStart = line.trim() === '';
+    const ins = (atStart ? '' : '\n') + snippet + '\n';
+    setScript(v.slice(0, le) + ins + v.slice(le), le + ins.length);
+  }
+  text.focus(); onEdit();
+}
+
+function flash(msg){ statusEl.className='bad'; statusEl.textContent = msg;
+                     setTimeout(check, 1600); }
+
+// The textarea soft-wraps, so a long narration line occupies several visual
+// rows. The font is monospace, so how many rows is exactly computable - and the
+// gutter has to leave that much space or the numbers drift out of alignment.
+function charsPerRow(){
+  const m = document.getElementById('measure');
+  const cw = m.getBoundingClientRect().width || 7.8;
+  const avail = text.clientWidth - 24;
+  return Math.max(8, Math.floor(avail / cw));
+}
+function drawGutter(){
+  const lines = text.value.split('\n');
+  const cpr = charsPerRow();
+  let h = '';
+  lines.forEach((ln, i) => {
+    const rows = Math.max(1, Math.ceil((ln.length || 1) / cpr));
+    h += `<div class="${(i+1)===errLine?'err':''}" style="height:${rows*1.62}em">${i+1}</div>`;
+  });
+  gutter.innerHTML = h;
+  gutter.scrollTop = text.scrollTop;
+}
+
+async function check(){
+  const r = await fetch('/api/check', {method:'POST', headers:{'Content-Type':'application/json'},
+                                       body: JSON.stringify({text: text.value})});
+  const d = await r.json();
+  if (!d.ok){
+    errLine = d.error.line || null;
+    statusEl.className = 'bad';
+    statusEl.textContent = d.error.message.replace(/\n\s*/g, '  ');
+    drawGutter(); paint();
+    return;
+  }
+  errLine = null; drawGutter(); paint();
+  shots = d.shots;
+  tunes = d.tunes || {};
+  // whatever the engine says it can play, in the engine's own order
+  if (d.parts && d.parts.length) PARTS = d.parts;
+  if (document.getElementById('tab-music').style.display !== 'none') musicTab();
+  const mins = Math.floor(d.runtime/60), secs = String(d.runtime%60).padStart(2,'0');
+  const cast = Object.keys(d.cast||{}).length;
+  // A missing voice does not stop you writing, but you should not find out
+  // about it at the end of a render either.
+  statusEl.className = d.warn ? 'warn' : 'ok';
+  statusEl.textContent = d.warn ? d.warn.replace(/\n\s*/g, '  ') :
+    (`${shots.length} shots · about ${mins}:${secs} · subtitles ${d.captions}` +
+     (cast ? ` · cast: ${Object.keys(d.cast).join(', ')}` : ''));
+  renderShotList();
+}
+
+// Step through the shots from the preview itself. Scrubbing a storyboard is
+// the thing you do most while writing, and it should not mean hunting for the
+// right row in a list.
+function step(by){
+  if (!shots.length) return;
+  const to = Math.max(0, Math.min(sel + by, shots.length - 1));
+  if (to === sel) return;
+  sel = to;
+  renderShotList();
+  preview();
+  const el = document.querySelectorAll('.shot')[sel];
+  keepVisible(el, $('#shots'));
+  focusShotLine();
+}
+
+// Put the text cursor on the selected shot's line. Whichever way you chose the
+// shot - arrows, or clicking it in the list - the caret should already be in
+// the line you are looking at, so you can just start typing.
+function focusShotLine(){
+  const s = shots[sel];
+  if (!s || !s.line_no) return;
+  const lines = text.value.split('\n');
+  const i = Math.min(s.line_no - 1, lines.length - 1);
+  const before = lines.slice(0, i).join('\n');
+  const at = before.length + (i ? 1 : 0);
+  text.selectionStart = text.selectionEnd = at + lines[i].length;
+  // scroll the textarea so the line is actually on screen
+  const lh = parseFloat(getComputedStyle(text).lineHeight) || 20;
+  const want = (i + 1) * lh - text.clientHeight / 2;
+  if (want > 0 && Math.abs(text.scrollTop - want) > lh * 3) text.scrollTop = want;
+  gutter.scrollTop = text.scrollTop;
+}
+
+// Keep a row visible inside its own list. scrollIntoView() walks up and
+// scrolls every scrollable ancestor it finds, so calling it on a shot row also
+// scrolled the picker panel - the swatch you had just clicked slid out from
+// under the pointer. This touches one container and nothing else.
+function keepVisible(el, box){
+  if (!el || !box) return;
+  const top = el.offsetTop, bottom = top + el.offsetHeight;
+  if (top < box.scrollTop) box.scrollTop = top;
+  else if (bottom > box.scrollTop + box.clientHeight)
+    box.scrollTop = bottom - box.clientHeight;
+}
+
+function renderShotList(){
+  const p_ = $('#prevshot'), n_ = $('#nextshot');
+  if (p_) p_.disabled = sel <= 0;
+  if (n_) n_.disabled = sel >= shots.length - 1;
+  const box = $('#shots'); box.innerHTML = '';
+  shots.forEach((s, i) => {
+    const el = document.createElement('div');
+    el.className = 'shot' + (i === sel ? ' sel' : '');
+    const who = s.speaker === 'narr' ? 'narrator' : (s.speaker || '');
+    el.innerHTML = `<span class="n">${i+1}</span>` +
+                   `<span class="who">${who}</span>` +
+                   `<span class="tx"></span>` +
+                   (s.kind !== 'shot' ? `<span class="tag">${s.kind}</span>`
+                                      : (s.who.length > 1 ? `<span class="tag">${s.who.length} on screen</span>` : '')) +
+                   // the framing, so a camera change is visible in the list and
+                   // not only by staring at the preview
+                   (s.shot ? `<span class="tag cam ${s.shot}">${s.shot}</span>` : '');
+    el.querySelector('.tx').textContent = s.line || ('— ' + (s.bg || ''));
+    el.onclick = () => {
+      sel = i; renderShotList(); preview(); focusShotLine();
+      if (document.getElementById('tab-look').style.display !== 'none'){
+        lookLoaded = false; loadLook();
+      }
+      if (document.getElementById('tab-add').style.display !== 'none') buildPalette();
+    };
+    box.appendChild(el);
+  });
+}
+
+async function preview(){
+  if (!shots.length) return;
+  $('#shotlabel').textContent = `Preview — shot ${sel+1} of ${shots.length}`;
+  const at = (parseInt(($('#attime')||{}).value ?? 35, 10) || 0) / 100;
+  const r = await fetch('/api/preview', {method:'POST', headers:{'Content-Type':'application/json'},
+      body: JSON.stringify({text: text.value, index: sel, portrait,
+                            style: $('#style').value, t: at})});
+  const d = await r.json();
+  if (d.ok){
+    $('#shot').src = 'data:image/png;base64,' + d.png;
+    $('#shot').className = portrait ? 'portrait' : '';
+  }
+}
+
+// scrubbing redraws, but not on every pixel of the drag - one render per
+// frame of movement would queue up dozens the moment you sweep across it
+let scrubTimer = null;
+const attime = $('#attime');
+if (attime){
+  attime.oninput = () => {
+    $('#attimelbl').textContent = attime.value + '%';
+    clearTimeout(scrubTimer);
+    scrubTimer = setTimeout(preview, 90);
+  };
+}
+
+const META_LINE = /^(\s*)(TITLE|COVER|VOICE|CAPTIONS|CAST|STYLE|FORMAT|CAMERA|MUSIC|TRANSITIONS?|SOUNDS?)(\s*:\s*)(.*)$/i;
+const esc_ = t => t.replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+
+// One colour per kind of thing, so the shape of a script is visible without
+// reading it: settings, who is speaking, how they say it, and stage directions.
+function highlightLine(line){
+  if (/^\s*#/.test(line)) return `<span class="k-note">${esc_(line)}</span>`;
+  let m = line.match(META_LINE);
+  if (m) return `<span class="k-meta">${esc_(m[1] + m[2] + m[3])}</span>`
+              + `<span class="k-arg">${esc_(m[4])}</span>`;
+  m = line.match(/^(\s*)(\[[a-zA-Z ]+\])(.*)$/);
+  if (m) return esc_(m[1]) + `<span class="k-cmd">${esc_(m[2])}</span>`
+              + `<span class="k-arg">${esc_(m[3])}</span>`;
+  m = line.match(/^(\s*[A-Za-z][A-Za-z0-9 _'-]{0,28}?)(\s*\([^)]*\))?(\s*:)(.*)$/);
+  if (m) return `<span class="k-name">${esc_(m[1])}</span>`
+              + (m[2] ? `<span class="k-dir">${esc_(m[2])}</span>` : '')
+              + `<span class="k-name">${esc_(m[3])}</span>` + esc_(m[4]);
+  return esc_(line);                       // a continuation line: plain speech
+}
+
+function paint(){
+  const hl = $('#hl');
+  if (!hl) return;
+  const lines = text.value.split('\n');
+  hl.innerHTML = lines.map((l, i) => {
+    const html = highlightLine(l);
+    return (errLine && i === errLine - 1) ? `<span class="k-err">${html}</span>` : html;
+  }).join('\n') + '\n';
+  hl.scrollTop = text.scrollTop;
+}
+
+// Every button in this editor that writes into the script - a mood, a card, a
+// cover drag, a step in the music grid - used to do it by assigning
+// text.value. That assignment WIPES the browser's undo history, so one click
+// on a mood chip silently threw away your ability to undo everything you had
+// typed. Measured: type two lines, Ctrl+Z works; click one grid cell, Ctrl+Z
+// does nothing at all, ever again.
+//
+// Going through the browser's own editing command instead puts the change in
+// its history like any keystroke, so one click is one undo step and typing
+// either side of it still undoes normally. It is the whole reason this
+// function exists; nothing should assign text.value directly any more.
+function setScript(next, caret){
+  if (next === text.value) return false;
+  const at = (caret === undefined) ? text.selectionStart : caret;
+  // whatever you were typing in - the tune name box, say - must keep focus
+  // and its own cursor, or editing that field becomes impossible
+  const back = document.activeElement;
+  const bs = (back && back !== text && back.selectionStart != null)
+             ? [back.selectionStart, back.selectionEnd] : null;
+  const top = text.scrollTop;
+  text.focus();
+  text.setSelectionRange(0, text.value.length);
+  let ok = false;
+  try { ok = document.execCommand('insertText', false, next); } catch (e) { ok = false; }
+  if (!ok || text.value !== next) text.value = next;      // last resort
+  const p = Math.max(0, Math.min(at, text.value.length));
+  text.setSelectionRange(p, p);
+  text.scrollTop = top;
+  if (back && back !== text){
+    back.focus();
+    if (bs) { try { back.setSelectionRange(bs[0], bs[1]); } catch (e) {} }
+  }
+  return true;
+}
+
+function onEdit(){
+  paint();
+  drawGutter();
+  clearTimeout(checkTimer); clearTimeout(previewTimer);
+  checkTimer = setTimeout(() => check().then(followCursor), 260);
+  previewTimer = setTimeout(preview, 620);
+}
+
+function cursorLine(){
+  return text.value.slice(0, text.selectionStart).split('\n').length;
+}
+// Put the cursor on a line, see that shot. Without this you are hunting for
+// the right entry in the shot list every time you change a word.
+function followCursor(){
+  if (!shots.length) return;
+  const ln = cursorLine();
+  let best = -1;
+  shots.forEach((s, i) => { if (s.line_no && s.line_no <= ln) best = i; });
+  if (best >= 0 && best !== sel){
+    sel = best; renderShotList();
+    clearTimeout(previewTimer); previewTimer = setTimeout(preview, 260);
+    const el = document.querySelectorAll('.shot')[sel];
+    keepVisible(el, $('#shots'));
+  }
+}
+text.addEventListener('click', followCursor);
+text.addEventListener('keyup', e => {
+  if (['ArrowUp','ArrowDown','ArrowLeft','ArrowRight','PageUp','PageDown'].includes(e.key))
+    followCursor();
+});
+window.addEventListener('resize', drawGutter);
+
+text.addEventListener('input', onEdit);
+text.addEventListener('input', syncStyleFromScript);
+text.addEventListener('scroll', () => {
+  gutter.scrollTop = text.scrollTop;
+  const hl = $('#hl'); if (hl) hl.scrollTop = text.scrollTop;
+});
+text.addEventListener('keydown', e => {
+  if (e.key === 'Tab'){ e.preventDefault();
+    try { document.execCommand('insertText', false, '  '); }
+    catch (err) { const p = text.selectionStart;
+      text.value = text.value.slice(0,p) + '  ' + text.value.slice(text.selectionEnd);
+      text.selectionStart = text.selectionEnd = p + 2; } }
+  if ((e.ctrlKey||e.metaKey) && e.key === 's'){ e.preventDefault(); save(); }
+});
+
+function toggleAspect(){
+  portrait = !portrait;
+  const label = portrait ? '16:9' : '9:16';
+  $('#aspect').textContent = label;
+  $('#covaspect').textContent = label;
+  preview();
+  // the cover is a different shape in the other cut, and the Add tab tiles are
+  // pictures of frames - both are wrong until they are redrawn
+  if (document.getElementById('tab-cover').style.display !== 'none'){
+    $('#coverstage').classList.toggle('portrait', portrait);
+    covFit(); covPaint(); covBg();
+  }
+  if (document.getElementById('tab-add').style.display !== 'none') buildPalette();
+}
+$('#aspect').onclick = toggleAspect;
+// the same switch inside full screen: the wide cover and the phone cover are
+// different shapes and want different layouts, and closing the editor just to
+// change which one you are looking at would be a silly thing to have to do
+$('#covaspect').onclick = toggleAspect;
+$('#prevshot').onclick = () => step(-1);
+$('#nextshot').onclick = () => step(1);
+// Alt+arrows work from anywhere, including while typing, because the plain
+// arrows have to keep moving the text cursor
+document.addEventListener('keydown', e => {
+  if (!e.altKey || e.ctrlKey || e.metaKey) return;
+  if (e.key === 'ArrowLeft'){ e.preventDefault(); step(-1); }
+  if (e.key === 'ArrowRight'){ e.preventDefault(); step(1); }
+});
+$('#style').onchange = () => setStyle($('#style').value);
+$('#fmt').onchange = () => setFmt($('#fmt').value);
+
+async function save(){
+  await fetch('/api/save', {method:'POST', headers:{'Content-Type':'application/json'},
+                            body: JSON.stringify({text: text.value})});
+  const old = statusEl.textContent;
+  statusEl.textContent = 'Saved to script.txt';
+  setTimeout(() => { statusEl.textContent = old; }, 1400);
+}
+$('#save').onclick = save;
+
+$('#render').onclick = async () => {
+  const r = await fetch('/api/check', {method:'POST', headers:{'Content-Type':'application/json'},
+                                       body: JSON.stringify({text: text.value})});
+  if (!(await r.json()).ok){ flash('Fix the problem in the script first.'); return; }
+  await save();
+  const started = await (await fetch('/api/render', {method:'POST',
+      headers:{'Content-Type':'application/json'},
+      body: JSON.stringify({text: text.value, style: $('#style').value})})).json();
+  if (!started.ok){ flash(started.error ? started.error.message : 'already rendering'); return; }
+  const log = $('#log'); log.className = 'show';
+  log.innerHTML = '<h2>Rendering… <span id="rclock">0s</span></h2>' +
+                  '<div id="logbody">starting</div>' +
+                  '<button id="cancelrender" style="margin-top:16px">Stop this render</button>';
+  document.getElementById('cancelrender').onclick = cancelRender;
+  startClock();
+  poll();
+};
+
+// A render is minutes long. Without a clock there is no way to tell a slow
+// render from a stuck one, and the first thing you want when it finishes is
+// how long it actually took.
+let clockTimer = null, clockFrom = 0;
+function hms(s){
+  s = Math.round(s);
+  if (s < 60) return s + 's';
+  if (s < 3600) return Math.floor(s/60) + 'm ' + String(s%60).padStart(2,'0') + 's';
+  return Math.floor(s/3600) + 'h ' + String(Math.floor(s%3600/60)).padStart(2,'0') + 'm';
+}
+function startClock(){
+  clockFrom = Date.now();
+  clearInterval(clockTimer);
+  clockTimer = setInterval(() => {
+    const el = document.getElementById('rclock');
+    if (el) el.textContent = hms((Date.now() - clockFrom) / 1000);
+  }, 1000);
+}
+function stopClock(){ clearInterval(clockTimer); clockTimer = null;
+                      return hms((Date.now() - clockFrom) / 1000); }
+
+async function cancelRender(){
+  const b = document.getElementById('cancelrender');
+  if (b){ b.disabled = true; b.textContent = 'Stopping…'; }
+  await fetch('/api/cancel', {method:'POST', headers:{'Content-Type':'application/json'},
+                              body: '{}'});
+  // the poll picks it up from here - the worker only reports it is finished
+  // once the process it started has actually gone
+}
+
+const esc = t => (t || '').replace(/[<&]/g, c => ({'<':'&lt;','&':'&amp;'}[c]));
+
+async function poll(){
+  const d = await (await fetch('/api/status')).json();
+  const body = document.getElementById('logbody');
+  if (body) body.textContent = d.log || 'starting…';
+  if (d.running){ setTimeout(poll, 900); return; }
+  const took = stopClock();
+  const head = d.cancelled ? '<span class="fail">Stopped.</span> <span class="took">after ' + took + '</span>'
+             : d.ok        ? '<span class="done">Done.</span> <span class="took">in ' + took + '</span>'
+                           : '<span class="fail">Something went wrong.</span> <span class="took">after ' + took + '</span>';
+  const sub = d.cancelled ? (d.removed
+                ? 'Nothing else is running, and the half-finished files were deleted.'
+                : 'Nothing else is running. What was written is still in <b>' + d.out + '</b>')
+            : d.ok        ? 'Files are in <b>' + d.out + '</b>'
+                          : 'The output below says why.';
+  const log = $('#log');
+  log.innerHTML = `<h2>${head}</h2><div>${sub}</div>` +
+                  `<pre style="margin-top:14px">${esc(d.log)}</pre>` +
+                  `<button style="margin-top:16px" onclick="document.getElementById('log').className=''">Close</button>`;
+}
+
+
+// ---------------------------------------------------------------- the cover
+// The thumbnail is what decides whether anyone presses play, so it is worth
+// being able to move every piece of it and see the result immediately. The
+// background is rendered by the server; the three lines of text are real HTML
+// on top of it, which is what makes dragging feel like dragging rather than
+// waiting for a round trip per pixel. Both use the same typeface, so where
+// they land here is where they land in the file.
+const COV_COLOURS = ['#ffd23f','#fbfbf7','#e8493f','#16141a','#7ac0ea',
+                     '#79c98a','#f08a3c','#f08ab4'];
+let cover = null, covSel = -1, covTimer = null, covBgTimer = null;
+
+function covDefault(){
+  return {shot:null, face:null, pose:null, scene:null, bg:null,
+          glow:null, glowsize:1.4, cut:false, bgfx:null,
+          punch:1.0, vignette:0, shadow:false, bgx:0.5, bgy:0.5, bgzoom:1,
+          texts:[{x:5,y:7,size:9.6,colour:'#ffd23f',band:null,tilt:0},
+                 {x:5,y:31,size:4.8,colour:'#fbfbf7',band:null,tilt:0},
+                 {x:5,y:44,size:7.3,colour:'#e8493f',band:null,tilt:0}]};
+}
+
+function covParse(line){
+  const lay = covDefault();
+  (line || '').split('|').forEach(tok => {
+    const k = tok.split(':')[0].trim().toLowerCase();
+    const v = tok.slice(tok.indexOf(':') + 1).trim();
+    if (!tok.includes(':')) return;
+    if (k === 'shot') lay.shot = parseInt(v, 10) || null;
+    else if (['face','pose','scene','bg'].includes(k)) lay[k] = v || null;
+    else if (k === 'glow') lay.glow = (!v || v === 'off' || v === 'none') ? null : v;
+    else if (k === 'bgfx') lay.bgfx = v || null;
+    else if (k === 'cut' || k === 'shadow')
+      lay[k] = !['','off','no','false','0'].includes(v.toLowerCase());
+    else if (['punch','vignette','glowsize'].includes(k)) lay[k] = parseFloat(v);
+    else if (['bgx','bgy'].includes(k)) lay[k] = Math.max(0, Math.min(1, parseFloat(v)));
+    else if (k === 'bgzoom') lay.bgzoom = Math.max(1, Math.min(4, parseFloat(v)));
+    else if (['t1','t2','t3'].includes(k)){
+      const b = v.split(','), t = lay.texts[+k[1] - 1];
+      if (b[0] !== undefined && b[0] !== '') t.x = parseFloat(b[0]);
+      if (b[1] !== undefined && b[1] !== '') t.y = parseFloat(b[1]);
+      if (b[2] !== undefined && b[2] !== '') t.size = parseFloat(b[2]);
+      if (b[3]) t.colour = b[3];
+      if (b[4] !== undefined) t.band = ['','none','off'].includes(b[4].trim().toLowerCase())
+                                        ? null : b[4].trim();
+      if (b[5] !== undefined) t.tilt = parseFloat(b[5]) || 0;
+    }
+  });
+  return lay;
+}
+
+const g = n => Math.round(n * 100) / 100;
+function covLine(lay){
+  const bits = [];
+  if (lay.shot) bits.push('shot:' + lay.shot);
+  ['face','pose','scene','bg'].forEach(k => { if (lay[k]) bits.push(k + ':' + lay[k]); });
+  if (lay.glow) bits.push('glow:' + lay.glow);
+  if (lay.bgfx) bits.push('bgfx:' + lay.bgfx);
+  if (lay.cut) bits.push('cut:on');
+  if (lay.shadow) bits.push('shadow:on');
+  if (Math.abs((lay.punch || 1) - 1) > 0.01) bits.push('punch:' + g(lay.punch));
+  if ((lay.vignette || 0) > 0.01) bits.push('vignette:' + g(lay.vignette));
+  // Only written when they are not the default, so a cover nobody has moved
+  // keeps a clean line.
+  if (Math.abs((lay.bgx == null ? 0.5 : lay.bgx) - 0.5) > 0.005)
+    bits.push('bgx:' + g(lay.bgx));
+  if (Math.abs((lay.bgy == null ? 0.5 : lay.bgy) - 0.5) > 0.005)
+    bits.push('bgy:' + g(lay.bgy));
+  if ((lay.bgzoom || 1) > 1.005) bits.push('bgzoom:' + g(lay.bgzoom));
+  lay.texts.forEach((t, i) => {
+    let v = 't' + (i+1) + ':' + g(t.x) + ',' + g(t.y) + ',' + g(t.size) + ',' + t.colour;
+    if (t.band || t.tilt) v += ',' + (t.band || 'none');
+    if (t.tilt) v += ',' + g(t.tilt);
+    bits.push(v);
+  });
+  return bits.join(' | ');
+}
+
+const COVER_LINE = /^[ \t]*COVER[ \t]+LAYOUT[ \t]*:.*$/im;
+
+function covSave(){
+  // The script is the only place this lives, so every nudge is written there.
+  // Both lines are replaced in one pass and the editor is told once - doing it
+  // twice re-parses the whole script for nothing on every pixel of a drag.
+  const words = [$('#cov1').value, $('#cov2').value, $('#cov3').value]
+                  .map(x => x.trim()).join(' | ');
+  let t = text.value;
+  const cre = metaRe('COVER');
+  t = cre.test(t) ? t.replace(cre, 'COVER: ' + words) : ('COVER: ' + words + '\n' + t);
+  const line = 'COVER LAYOUT: ' + covLine(cover);
+  t = COVER_LINE.test(t) ? t.replace(COVER_LINE, line) : (line + '\n' + t);
+  setScript(t);
+  applyEditKeepingShot();
+}
+
+function covPaint(){
+  const stage = $('#coverstage');
+  // text is sized against the WIDTH, the same ruler the renderer uses, so one
+  // layout works in both the wide and the tall cut
+  const w = stage.clientWidth || 1;
+  cover.texts.forEach((t, i) => {
+    const el = stage.querySelector('.ct[data-i="' + i + '"]');
+    const txt = [$('#cov1').value, $('#cov2').value, $('#cov3').value][i] || '';
+    el.textContent = txt;
+    el.style.display = txt.trim() ? '' : 'none';
+    el.style.left = t.x + '%';
+    el.style.top = t.y + '%';
+    el.style.fontSize = (w * t.size / 100) + 'px';
+    el.style.color = t.colour;
+    el.style.background = t.band || 'transparent';
+    el.style.padding = t.band ? '.13em .22em' : '0';
+    el.style.transform = t.tilt ? 'rotate(' + (-t.tilt) + 'deg)' : '';
+    el.style.textShadow = cover.shadow
+      ? '.1em .1em 0 rgba(0,0,0,.78)' : 'none';
+    el.classList.toggle('sel', i === covSel);
+  });
+}
+
+function covBg(){
+  clearTimeout(covBgTimer);
+  covBgTimer = setTimeout(async () => {
+    try {
+      const r = await fetch('/api/cover', {method:'POST',
+        headers:{'Content-Type':'application/json'},
+        body: JSON.stringify({text: text.value, style: $('#style').value,
+                              portrait, layout: covLine(cover)})});
+      const d = await r.json();
+      if (d.ok){ $('#coverbg').src = 'data:image/png;base64,' + d.png; }
+    } catch (e) {}
+  }, 120);
+}
+
+function covPickText(i){
+  covSel = i;
+  $('#covedit').style.display = i < 0 ? 'none' : '';
+  $('#covsel').textContent = i < 0 ? 'Click a line on the picture to change its size and colour.'
+                                   : 'Line ' + (i+1) + ' — drag it on the picture, or use these.';
+  if (i >= 0){
+    $('#covsize').value = cover.texts[i].size;
+    $('#covtilt').value = cover.texts[i].tilt || 0;
+  }
+  $('#covcols').querySelectorAll('button').forEach(b =>
+    b.classList.toggle('sel', i >= 0 && b.dataset.c === cover.texts[i].colour));
+  $('#covband').querySelectorAll('button').forEach(b =>
+    b.classList.toggle('sel', i >= 0 && (b.dataset.c || null) === (cover.texts[i].band || null)));
+  covPaint();
+}
+
+// Dragging the PICTURE, as opposed to the words on top of it. Only does
+// anything when the background is one of your own images - a rendered frame is
+// framed by [shot] and moving it would mean cropping the video's own camera.
+function covBgDragging(){
+  const stage = $('#coverstage');
+  if (!stage) return;
+  stage.onpointerdown = ev => {
+    if (ev.target !== stage && ev.target.id !== 'coverbg') return;   // words win
+    const r = stage.getBoundingClientRect();
+    const sx = ev.clientX, sy = ev.clientY;
+    const x0 = cover.bgx == null ? 0.5 : cover.bgx;
+    const y0 = cover.bgy == null ? 0.5 : cover.bgy;
+    stage.setPointerCapture(ev.pointerId);
+    stage.style.cursor = 'grabbing';
+    const img = $('#coverbg');
+    const move = e => {
+      const dx = e.clientX - sx, dy = e.clientY - sy;
+      // drag right, see more of the left of the picture
+      cover.bgx = Math.max(0, Math.min(1, x0 - dx / r.width));
+      cover.bgy = Math.max(0, Math.min(1, y0 - dy / r.height));
+      // The real crop is done by the renderer, which is a round trip away. So
+      // the picture is nudged in CSS while the finger is down and redrawn
+      // properly the moment it lifts - otherwise a drag is a slideshow.
+      img.style.transform = 'translate(' + dx + 'px,' + dy + 'px)';
+    };
+    const up = () => {
+      stage.style.cursor = '';
+      img.style.transform = '';
+      stage.removeEventListener('pointermove', move);
+      stage.removeEventListener('pointerup', up);
+      covSave(); covBg();
+    };
+    stage.addEventListener('pointermove', move);
+    stage.addEventListener('pointerup', up);
+    ev.preventDefault();
+  };
+}
+
+function covDragging(el, i){
+  el.onpointerdown = ev => {
+    covPickText(i);
+    const stage = $('#coverstage'), r = stage.getBoundingClientRect();
+    const t = cover.texts[i];
+    const ox = ev.clientX - r.left - r.width * t.x / 100;
+    const oy = ev.clientY - r.top - r.height * t.y / 100;
+    el.setPointerCapture(ev.pointerId);
+    el.classList.add('drag');
+    const move = e => {
+      t.x = Math.max(-2, Math.min(98, (e.clientX - r.left - ox) / r.width * 100));
+      t.y = Math.max(-2, Math.min(98, (e.clientY - r.top - oy) / r.height * 100));
+      covPaint();
+    };
+    const up = () => {
+      el.classList.remove('drag');
+      el.removeEventListener('pointermove', move);
+      el.removeEventListener('pointerup', up);
+      covSave();
+    };
+    el.addEventListener('pointermove', move);
+    el.addEventListener('pointerup', up);
+    ev.preventDefault();
+  };
+}
+
+async function loadCover(){
+  const m = text.value.match(COVER_LINE);
+  cover = covParse(m ? m[0].slice(m[0].indexOf(':') + 1) : '');
+  const cov = readMetaFull('COVER').split('|').map(x => x.trim());
+  ['#cov1','#cov2','#cov3'].forEach((id, i) => { $(id).value = cov[i] || ''; });
+
+  if (!$('#covcols').children.length){
+    COV_COLOURS.forEach(c => {
+      const b = document.createElement('button');
+      b.className = 'swatchdot'; b.dataset.c = c; b.style.background = c;
+      b.onclick = () => { if (covSel < 0) return;
+        cover.texts[covSel].colour = c; covPickText(covSel); covSave(); };
+      $('#covcols').appendChild(b);
+    });
+    $('#covzoom').oninput = () => {
+      cover.bgzoom = parseFloat($('#covzoom').value);
+      covSave(); covBg();
+    };
+    $('#covreset').onclick = () => {
+      cover.bgx = 0.5; cover.bgy = 0.5; cover.bgzoom = 1;
+      $('#covzoom').value = 1; covSave(); covBg();
+    };
+    covBgDragging();
+    $('#covsize').oninput = () => {
+      if (covSel < 0) return;
+      cover.texts[covSel].size = parseFloat($('#covsize').value);
+      covPaint();
+      clearTimeout(covTimer); covTimer = setTimeout(covSave, 250);
+    };
+    ['#cov1','#cov2','#cov3'].forEach(id => $(id).oninput = () => {
+      covPaint(); clearTimeout(covTimer); covTimer = setTimeout(covSave, 400);
+    });
+    $('#coverstage').querySelectorAll('.ct').forEach((el, i) => covDragging(el, i));
+
+    // ---- effects. Everything here changes the picture, so each one saves and
+    // asks the server for a new background; the text overlay redraws instantly.
+    const dots = (box, list, pick) => {
+      list.forEach(c => {
+        const b = document.createElement('button');
+        b.className = 'swatchdot' + (c ? '' : ' none');
+        b.dataset.c = c || '';
+        if (c) b.style.background = c;
+        b.title = c || 'none';
+        b.onclick = () => pick(c || null);
+        $(box).appendChild(b);
+      });
+    };
+    dots('#covglow', [null].concat(COV_COLOURS), c => {
+      cover.glow = c; covSave(); covBg();
+      $('#covglow').querySelectorAll('button').forEach(b =>
+        b.classList.toggle('sel', (b.dataset.c || null) === c));
+    });
+    dots('#covband', [null].concat(COV_COLOURS), c => {
+      if (covSel < 0) return;
+      cover.texts[covSel].band = c; covPickText(covSel); covSave();
+    });
+    const toggle = (id, key) => {
+      $(id).onclick = () => {
+        cover[key] = !cover[key];
+        $(id).classList.toggle('on', cover[key]);
+        covPaint(); covSave(); covBg();
+      };
+    };
+    toggle('#covcut', 'cut');
+    toggle('#covshadow', 'shadow');
+    $('#covbgfx').onchange = () => {
+      const v = $('#covbgfx').value;
+      $('#covflat').style.display = v === 'flat' ? '' : 'none';
+      cover.bgfx = v === 'flat' ? $('#covflat').value : (v || null);
+      covSave(); covBg();
+    };
+    $('#covflat').oninput = () => {
+      cover.bgfx = $('#covflat').value; covSave();
+      clearTimeout(covTimer); covTimer = setTimeout(covBg, 200);
+    };
+    $('#covpunch').oninput = () => {
+      cover.punch = parseFloat($('#covpunch').value);
+      $('#covpunchv').textContent = cover.punch.toFixed(2);
+      clearTimeout(covTimer); covTimer = setTimeout(() => { covSave(); covBg(); }, 220);
+    };
+    $('#covvig').oninput = () => {
+      cover.vignette = parseFloat($('#covvig').value);
+      $('#covvigv').textContent = cover.vignette.toFixed(2);
+      clearTimeout(covTimer); covTimer = setTimeout(() => { covSave(); covBg(); }, 220);
+    };
+    $('#covtilt').oninput = () => {
+      if (covSel < 0) return;
+      cover.texts[covSel].tilt = parseFloat($('#covtilt').value);
+      covPaint();
+      clearTimeout(covTimer); covTimer = setTimeout(covSave, 250);
+    };
+    $('#coverbg').onclick = () => covPickText(-1);
+    // The text is sized from the height of the picture, and when the tab first
+    // opens there is no picture yet - so every line came out tiny until
+    // something else happened to repaint it. Redraw when the image lands, and
+    // whenever the panel changes width.
+    $('#coverbg').onload = covPaint;
+    if (window.ResizeObserver)
+      new ResizeObserver(() => covPaint()).observe($('#coverstage'));
+    $('#covshot').onchange = () => {
+      cover.shot = parseInt($('#covshot').value, 10) || null; covSave(); covBg();
+    };
+    $('#covface').onchange = () => {
+      cover.face = $('#covface').value || null; covSave(); covBg();
+    };
+    $('#covimg').onchange = () => {
+      cover.bg = $('#covimg').value || null;
+      $('#covdel').disabled = !cover.bg;
+      covSave(); covBg();
+    };
+    $('#covdel').onclick = async () => {
+      const name = $('#covimg').value;
+      if (!name) return;
+      if (!confirm('Delete ' + name + ' from your covers folder?')) return;
+      const r = await fetch('/api/cover-delete', {method:'POST',
+        headers:{'Content-Type':'application/json'}, body: JSON.stringify({name})});
+      const d = await r.json();
+      if (!d.ok){ flash(d.error ? d.error.message : 'could not delete it'); return; }
+      cover.bg = null;
+      await covImages(null);
+      $('#covdel').disabled = true;
+      covSave(); covBg();
+    };
+    $('#covfull').onclick = () => covExpand(true);
+    $('#covfullclose').onclick = () => covExpand(false);
+    $('#covupload').onclick = () => $('#covfile').click();
+    $('#covfile').onchange = async () => {
+      const f = $('#covfile').files[0]; if (!f) return;
+      const data = await new Promise(res => {
+        const fr = new FileReader(); fr.onload = () => res(fr.result); fr.readAsDataURL(f);
+      });
+      const r = await fetch('/api/cover-upload', {method:'POST',
+        headers:{'Content-Type':'application/json'},
+        body: JSON.stringify({name: f.name, data})});
+      const d = await r.json();
+      if (!d.ok){ flash(d.error ? d.error.message : 'could not add that picture'); return; }
+      await covImages(d.name);
+      cover.bg = d.name; covSave(); covBg();
+    };
+  }
+
+  // which shot is the picture
+  const sh = $('#covshot');
+  sh.innerHTML = '<option value="">best shot (chosen for you)</option>' +
+    shots.map((s, i) => s.kind === 'shot'
+      ? `<option value="${i+1}">${i+1}. ${esc(s.line || '').slice(0,42)}</option>` : '').join('');
+  sh.value = cover.shot ? String(cover.shot) : '';
+  const fc = $('#covface');
+  if (!fc.children.length){
+    fc.innerHTML = '<option value="">face from that shot</option>' +
+      (VOCAB.moods || []).map(m => `<option value="${m}">${m}</option>`).join('');
+  }
+  fc.value = cover.face || '';
+  // put the controls where the script says they are
+  $('#covcut').classList.toggle('on', !!cover.cut);
+  $('#covshadow').classList.toggle('on', !!cover.shadow);
+  const flat = cover.bgfx && cover.bgfx.startsWith('#');
+  $('#covbgfx').value = flat ? 'flat' : (cover.bgfx || '');
+  $('#covflat').style.display = flat ? '' : 'none';
+  if (flat) $('#covflat').value = cover.bgfx;
+  $('#covpunch').value = cover.punch || 1;
+  $('#covpunchv').textContent = (cover.punch || 1).toFixed(2);
+  $('#covvig').value = cover.vignette || 0;
+  $('#covvigv').textContent = (cover.vignette || 0).toFixed(2);
+  $('#covglow').querySelectorAll('button').forEach(b =>
+    b.classList.toggle('sel', (b.dataset.c || null) === (cover.glow || null)));
+  $('#coverstage').classList.toggle('portrait', portrait);
+  covFit();
+  await covImages(cover.bg);
+  $('#covdel').disabled = !cover.bg;
+  // Panning only means something when the background is your own picture. A
+  // rendered frame is already framed by its [shot], and moving that would be
+  // arguing with the video's own camera.
+  $('#covbgrow').style.display = '';
+  $('#covbghint').style.display = '';
+  $('#covbghint').innerHTML = cover.bg
+    ? 'Drag the picture to move it. If it will not move, it already fits the '
+      + 'frame exactly and there is nothing spare to slide &mdash; zoom in a '
+      + 'little first.'
+    : 'Zoom in, then drag to move the shot around inside the thumbnail. A '
+      + 'frame of your video is drawn at exactly this size, so there is nothing '
+      + 'to slide until you zoom.';
+  $('#covzoom').value = cover.bgzoom || 1;
+  $('#coverstage').style.cursor = 'grab';
+  covPaint();
+  covBg();
+}
+
+// Full screen. Everything the tab already has is picked up and put into the
+// overlay, then put back: one set of nodes, one set of handlers, one truth.
+// Two windows would have meant two pages talking to one server and a whole
+// class of bug where the script says one thing here and another there.
+let covHome = null;
+
+function covFit(){
+  const stage = $('#coverstage');
+  const box = $('#fullstage');
+  if (!stage || stage.parentElement !== box){
+    stage.style.width = stage.style.height = '';   // back in the side panel
+    return;
+  }
+  const cs = getComputedStyle(box);
+  const bw = box.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+  const bh = box.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom);
+  const ar = portrait ? 9 / 16 : 16 / 9;
+  let w = bw, h = w / ar;
+  if (h > bh){ h = bh; w = h * ar; }
+  stage.style.width = Math.floor(w) + 'px';
+  stage.style.height = Math.floor(h) + 'px';
+}
+
+window.addEventListener('resize', () => {
+  if ($('#coverfull').classList.contains('show')){ covFit(); covPaint(); }
+});
+
+function covExpand(on){
+  const full = $('#coverfull');
+  const pane = $('#tab-cover .vpane');
+  const stage = $('#coverstage');
+  const cards = [...pane.querySelectorAll('.card')];
+  if (on){
+    if (!covHome) covHome = {pane, order: [...pane.children]};
+    $('#fullstage').appendChild(stage);
+    cards.forEach(c => $('#fullside').appendChild(c));
+    full.classList.add('show');
+  } else {
+    // back in the order they started in, so the panel is not reshuffled
+    covHome.order.forEach(el => covHome.pane.appendChild(el));
+    full.classList.remove('show');
+  }
+  // the stage just changed size by a lot; the words are sized from its width
+  requestAnimationFrame(() => { covFit(); covPaint(); covBg(); });
+}
+
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape' && $('#exwrap').classList.contains('show')){
+    $('#exwrap').classList.remove('show');
+    e.preventDefault();
+    return;
+  }
+  if (e.key === 'Escape' && $('#coverfull').classList.contains('show')){
+    covExpand(false);
+    e.preventDefault();
+  }
+});
+
+async function covImages(pick){
+  try {
+    const d = await (await fetch('/api/cover-images')).json();
+    $('#covimg').innerHTML = '<option value="">a shot from the video</option>' +
+      (d.images || []).map(f => `<option value="${f}">${f}</option>`).join('');
+    $('#covimg').value = pick || '';
+  } catch (e) {}
+}
+
+// ---------------------------------------------------------------- voices
+let mediaRec = null, chunks = [], recTimer = null, recStart = 0, lastBlob = null, phrases = [];
+
+document.querySelectorAll('.tab').forEach(t => t.onclick = () => {
+  document.querySelectorAll('.tab').forEach(x => x.classList.toggle('sel', x === t));
+  const which = t.dataset.tab;
+  // Read the panels off the buttons rather than keeping a hand-written list.
+  // A hand-written list is a thing you forget to add to, and a tab that is
+  // never shown looks exactly like a tab that is broken.
+  document.querySelectorAll('.tab').forEach(x => {
+    const p = document.getElementById('tab-' + x.dataset.tab);
+    if (p) p.style.display = (x.dataset.tab === which) ? '' : 'none';
+  });
+  if (which === 'voices') loadVoices();
+  if (which === 'look') loadLook();
+  if (which === 'creator') loadCreator();
+  // the camera and subtitle tiles are pictures of the shot you are ON, so they
+  // are rebuilt whenever you might be looking at a different one
+  if (which === 'add') buildPalette();
+  if (which === 'review') runReview();
+  if (which === 'brief') loadBrief();
+  if (which === 'music') musicTab();
+  else playStop();                // nothing keeps playing once you leave the tab
+  if (which === 'cover') loadCover();
+  else if ($('#coverfull').classList.contains('show')) covExpand(false);
+});
+
+// ------------------------------------------------------------------ Brief
+// Nineteen answers, saved to brief.json. They become the prompt below and the
+// targets the Check tab measures against. Nothing here reaches the internet.
+let BRIEF = null, BRIEF_FIELDS = [], briefPrompt = '';
+
+async function loadBrief(){
+  if (BRIEF) return;
+  const d = await (await fetch('/api/brief')).json();
+  BRIEF = d.brief; BRIEF_FIELDS = d.fields;
+  // The shape example: whichever of your own scripts should ride along in the
+  // prompt. Listed from your scripts folder, so it is always one that works.
+  const sel = $('#briefex');
+  sel.innerHTML = '';
+  const none = document.createElement('option');
+  none.value = ''; none.textContent = 'none';
+  sel.appendChild(none);
+  (d.examples || []).forEach(n => {
+    const o = document.createElement('option');
+    o.value = n; o.textContent = n; sel.appendChild(o);
+  });
+  sel.value = BRIEF.example || '';
+  sel.onchange = () => { BRIEF.example = sel.value; saveBrief(); };
+  const box = $('#brieffields'); box.innerHTML = '';
+  BRIEF_FIELDS.forEach(([key, label, kind, opts, dflt, why]) => {
+    const row = document.createElement('div');
+    row.style.cssText = 'display:flex;gap:10px;align-items:baseline;padding:6px 0;'
+                      + 'border-top:1px solid rgba(255,255,255,.06)';
+    const lab = document.createElement('label');
+    lab.textContent = label;
+    lab.style.cssText = 'flex:0 0 150px;font-weight:600';
+    let inp;
+    if (kind === 'pick'){
+      inp = document.createElement('select');
+      (opts || []).forEach(o => {
+        const op = document.createElement('option');
+        op.value = o; op.textContent = o; inp.appendChild(op);
+      });
+    } else if (kind === 'scale'){
+      inp = document.createElement('select');
+      for (let i = 1; i <= 5; i++){
+        const op = document.createElement('option');
+        op.value = i; op.textContent = i; inp.appendChild(op);
+      }
+    } else {
+      inp = document.createElement('input'); inp.type = 'text';
+    }
+    inp.value = BRIEF[key] !== undefined ? BRIEF[key] : dflt;
+    inp.style.cssText = 'flex:1;min-width:120px';
+    inp.onchange = () => { BRIEF[key] = inp.value; saveBrief(); };
+    const hint = document.createElement('span');
+    hint.className = 'hint'; hint.textContent = why;
+    hint.style.cssText = 'flex:1.1;margin:0';
+    row.appendChild(lab); row.appendChild(inp); row.appendChild(hint);
+    box.appendChild(row);
+  });
+  saveBrief();
+}
+
+let briefTimer = null;
+function saveBrief(){
+  clearTimeout(briefTimer);
+  briefTimer = setTimeout(async () => {
+    const d = await (await fetch('/api/brief', {method:'POST',
+      headers:{'Content-Type':'application/json'},
+      body: JSON.stringify({brief: BRIEF})})).json();
+    if (!d.ok) return;
+    briefPrompt = d.prompt;
+    $('#briefband').textContent =
+      'Asks for about ' + d.budget[0] + ' spoken words in ' + d.budget[1]
+      + ' lines. Something on screen every ' + d.band[0]
+      + 's, broken past ' + d.band[1] + 's. Lines of '
+      + d.words[0] + '-' + d.words[1] + ' words.'
+      + (d.example_chars ? '  Example attached: ' + d.example_chars
+                           + ' characters.' : '');
+    $('#briefprompt').textContent = d.prompt;
+    lookLoaded = false;          // the vocabulary may have moved on
+  }, 250);
+}
+
+$('#briefcopy').onclick = async () => {
+  try { await navigator.clipboard.writeText(briefPrompt); }
+  catch (e) {
+    const el = $('#briefprompt'); el.style.display = '';
+    const r = document.createRange(); r.selectNodeContents(el);
+    const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r);
+    document.execCommand('copy');
+  }
+  $('#briefsaid').textContent = 'copied - paste it into your AI';
+  setTimeout(() => { $('#briefsaid').textContent = ''; }, 4000);
+};
+$('#briefshow').onclick = () => {
+  const el = $('#briefprompt');
+  el.style.display = el.style.display === 'none' ? '' : 'none';
+};
+
+// ------------------------------------------------------------------ Check
+// Nothing here calls out anywhere. It posts the script to the local server,
+// which runs vm/check.py over the parsed beats and hands back a list.
+let FIXTEXT = '';
+
+$('#dofix').onclick = async () => {
+  if (!FIXTEXT) return;
+  try { await navigator.clipboard.writeText(FIXTEXT); }
+  catch (e) {
+    const ta = document.createElement('textarea');
+    ta.value = FIXTEXT; document.body.appendChild(ta); ta.select();
+    document.execCommand('copy'); ta.remove();
+  }
+  const was = $('#dofix').textContent;
+  $('#dofix').textContent = 'copied - paste it into your AI';
+  setTimeout(() => { $('#dofix').textContent = was; }, 4000);
+};
+
+async function runReview(){
+  const out = $('#revout');
+  out.innerHTML = '<div class="hint">checking...</div>';
+  let d;
+  try {
+    const r = await fetch('/api/review', {method:'POST',
+      headers:{'Content-Type':'application/json'},
+      body: JSON.stringify({text: text.value})});
+    d = await r.json();
+  } catch (e) { out.innerHTML = '<div class="card">could not reach the checker</div>'; return; }
+  if (!d.ok){
+    out.innerHTML = '';
+    FIXTEXT = '';
+    $('#dofix').disabled = true;
+    const c = document.createElement('div'); c.className = 'card';
+    c.textContent = d.error || 'the script does not parse yet';
+    out.appendChild(c); return;
+  }
+  // The findings, already written as an instruction by the server. Nothing is
+  // sent anywhere - it goes on the clipboard and you decide what to do with it.
+  FIXTEXT = d.fix || '';
+  $('#dofix').disabled = !(FIXTEXT && (d.counts.stop + d.counts.look));
+  $('#revrate').textContent = d.calibrated
+    ? 'timing learned from your own renders'
+    : 'timing from the default rate - it will learn yours after one render';
+  const mins = Math.floor(d.seconds / 60), secs = Math.round(d.seconds % 60);
+  out.innerHTML = '';
+  const head = document.createElement('div'); head.className = 'card';
+  head.innerHTML = '<div class="ctitle">About ' + mins + ':' +
+    String(secs).padStart(2,'0') + ' long</div>';
+  const tally = document.createElement('div'); tally.className = 'hint';
+  tally.style.margin = '0';
+  tally.textContent = d.counts.stop + ' to fix, ' + d.counts.look +
+                      ' to look at, ' + d.counts.note + ' for information';
+  head.appendChild(tally); out.appendChild(head);
+
+  const groups = [['stop','To fix','#e8493f'],
+                  ['look','Worth looking at','#f0b429'],
+                  ['note','For information','#7d8590']];
+  groups.forEach(([lv, title, col]) => {
+    const rows = d.findings.filter(f => f.level === lv);
+    if (!rows.length) return;
+    const card = document.createElement('div'); card.className = 'card';
+    const h = document.createElement('div'); h.className = 'ctitle';
+    h.textContent = title; h.style.color = col; card.appendChild(h);
+    rows.forEach(f => {
+      const row = document.createElement('div');
+      row.style.cssText = 'display:flex;gap:9px;padding:5px 0;align-items:baseline;'
+                        + 'border-top:1px solid rgba(255,255,255,.06)';
+      const w = document.createElement('span');
+      w.textContent = f.where || '';
+      w.style.cssText = 'flex:0 0 62px;color:' + col + ';font-variant-numeric:tabular-nums';
+      // a finding that names a line jumps you to it
+      const m = /^line (\d+)$/.exec(f.where || '');
+      if (m){
+        w.style.cursor = 'pointer'; w.style.textDecoration = 'underline';
+        w.onclick = () => {
+          const upto = text.value.split('\n').slice(0, +m[1] - 1).join('\n');
+          text.focus();
+          text.setSelectionRange(upto.length + 1, upto.length + 1);
+          text.blur(); text.focus();
+        };
+      }
+      const t = document.createElement('span');
+      t.textContent = f.what; t.style.whiteSpace = 'pre-wrap';
+      row.appendChild(w); row.appendChild(t); card.appendChild(row);
+    });
+    out.appendChild(card);
+  });
+}
+$('#dorev').onclick = runReview;
+
+// One player, reused. A new Audio per click leaves a pile of them decoding in
+// the background if you go along a row quickly, and they all arrive at once.
+let sndPlayer = null;
+function playSound(kind, name){
+  try {
+    if (sndPlayer) { sndPlayer.pause(); sndPlayer.currentTime = 0; }
+    sndPlayer = new Audio(`/api/sound?kind=${kind}&name=${encodeURIComponent(name)}`);
+    sndPlayer.play().catch(() => {});     // a browser that will not autoplay
+  } catch (e) {}
+}
+
+// ------------------------------------------------------------- the CREATOR tab
+// Built entirely from the parser's own vocabulary payload, the same way the
+// Look tab is. A hand-written list of fifty buttons drifts away from the words
+// the parser actually accepts the first time anything is added, and the copy
+// that drifts is always the one nobody regenerates.
+//
+// Everything here is a picture rather than a word, for the reason the Look tab
+// exists at all: asking somebody to know that the thing they want is called
+// `vogue` is the actual usability problem.
+let creatorLoaded = false;
+async function loadCreator(){
+  if (creatorLoaded) return;
+  creatorLoaded = true;
+  const v = VOCAB.moods.length ? VOCAB : await (await fetch('/api/vocab')).json();
+  const style = $('#style').value;
+
+  // swatches: small, fast, drawn straight by the renderer
+  const fillSw = (elId, kind, rows, snip) => {
+    const box = document.getElementById(elId);
+    if (!box) return;
+    box.innerHTML = '';
+    rows.forEach(row => {
+      const n = Array.isArray(row) ? row[0] : row;
+      const why = Array.isArray(row) ? row[1] : '';
+      const el = document.createElement('div'); el.className = 'sw';
+      const img = document.createElement('img');
+      img.loading = 'lazy';
+      img.src = `/api/swatch?kind=${kind}&name=${encodeURIComponent(n)}&style=${style}`
+              + (['pose', 'held', 'gaze'].includes(kind)
+                 ? `&look=${encodeURIComponent(LOOKW.join(','))}&who=${encodeURIComponent(LOOKWHO)}` : '');
+      img.alt = n;
+      const cap = document.createElement('span'); cap.textContent = n;
+      el.appendChild(img); el.appendChild(cap);
+      el.title = (why ? why + '\n\n' : '') + snip(n);
+      el.onclick = () => { insert2(snip(n)); if (kind === 'pop') playSound('pop', n); };
+      box.appendChild(el);
+    });
+  };
+
+  // and the social cards, which are a whole frame rather than one object, so
+  // they come from the tile renderer instead
+  const fillTile = (elId, rows) => {
+    const box = document.getElementById(elId);
+    if (!box) return;
+    box.innerHTML = '';
+    rows.forEach(([n, why, example]) => {
+      const el = document.createElement('div'); el.className = 'sw';
+      const img = document.createElement('img'); img.alt = n;
+      img.style.aspectRatio = portrait ? '9/16' : '16/9';
+      const cap = document.createElement('span'); cap.textContent = n;
+      el.appendChild(img); el.appendChild(cap);
+      el.title = why + '\n\n' + example;
+      el.onclick = () => insert(example);
+      box.appendChild(el);
+      tileInto(img, 'creator', 'social:' + n);
+    });
+  };
+
+  CASTW = v.cast || {};
+  LOOKW = castWords();
+  LOOKWHO = castTarget(true) || 'swatch';
+  fillSw('cr-pose', 'pose', v.creator_poses || [], n => `(pose:${n})`);
+  fillSw('cr-fit', 'pose', v.fit_poses || [], n => `(pose:${n})`);
+  fillSw('cr-gear', 'pose', v.gear_poses || [], n => `(pose:${n})`);
+  ['shoes', 'wrist', 'neck'].forEach(dial => {
+    const box = document.getElementById('cr-' + dial);
+    if (!box) return;
+    box.innerHTML = '';
+    (v[dial] || []).forEach(([n, why]) => {
+      const el = document.createElement('div'); el.className = 'sw';
+      const img = document.createElement('img'); img.alt = n;
+      img.style.aspectRatio = portrait ? '9/16' : '16/9';
+      const cap = document.createElement('span'); cap.textContent = n;
+      el.appendChild(img); el.appendChild(cap);
+      el.title = why + '\n\nGoes on the CAST line:  ' + dial + ':' + n;
+      el.onclick = () => insert2(dial + ':' + n);
+      box.appendChild(el);
+      tileInto(img, 'creator', dial + ':' + n);
+    });
+  });
+  fillSw('cr-hold', 'held', v.holds || [], n => `[hold] ${n}`);
+  fillSw('cr-gaze', 'gaze', v.gazes || [], n => `[look] ${n}`);
+  fillSw('cr-object', 'pop', v.creator_objects || [], n => `[pop ${n}]`);
+  fillSw('cr-scene', 'scene', v.creator_scenes || [], n => `[scene ${n}]`);
+  fillTile('cr-social', v.socials || []);
+}
+
+// ---------------------------------------------------------------- the picker
+let lookLoaded = false;
+async function loadLook(){
+  if (lookLoaded) return;
+  lookLoaded = true;
+  const pane = document.getElementById('tab-look');
+  const wasAt = pane ? pane.scrollTop : 0;
+  const v = VOCAB.moods.length ? VOCAB : await (await fetch('/api/vocab')).json();
+  const style = $('#style').value;
+  // `tip` is for the two grids where the name is not the whole story: a chart
+  // and an object are chosen for what they are FOR, so hovering says that.
+  const fill = (elId, kind, names, insert, tip) => {
+    const box = document.getElementById(elId); box.innerHTML = '';
+    names.forEach(n => {
+      const el = document.createElement('div'); el.className = 'sw';
+      const img = document.createElement('img');
+      img.loading = 'lazy';
+      img.src = `/api/swatch?kind=${kind}&name=${encodeURIComponent(n)}&style=${style}`
+              + (['mood','pose'].includes(kind)
+                 ? `&look=${encodeURIComponent(LOOKW.join(','))}&who=${encodeURIComponent(LOOKWHO)}` : '');
+      img.alt = n;
+      const cap = document.createElement('span'); cap.textContent = n;
+      el.appendChild(img); el.appendChild(cap);
+      el.title = tip ? tip(n) : insert(n);
+      el.onclick = () => {
+        insert2(insert(n));
+        // Effects and objects have a sound as well as a picture, so clicking
+        // one shows you both. Nothing is downloaded - the noise is worked out
+        // on the spot by vm/style_sketch/sounds.py.
+        if (kind === 'fx' || kind === 'pop') playSound(kind, n);
+      };
+      box.appendChild(el);
+    });
+  };
+  fillStyles((v.styles || []).map(x => x[0]), Object.fromEntries(v.styles || []));
+  const pick = v.cast_pick || {body:[], hair:[], extras:[], haircol:[], skin:[], shirt:[], garb:[], build:[]};
+  CASTW = v.cast || {};
+  LOOKW = castWords();
+  LOOKWHO = castTarget(true) || 'swatch';
+  fillCast('sw-body', 'body', pick.body);
+  fillCast('sw-hairstyle', 'hairstyle', pick.hair);
+  fillCast('sw-skin', 'skin', pick.skin);
+  // the sketch style draws bodies as black line - a shirt colour there would
+  // be a control that does nothing, so it is not offered
+  const sketchy = ['sketch'].includes($('#style').value);   // black-line bodies
+  document.getElementById('shirt-title').style.display = sketchy ? 'none' : '';
+  document.getElementById('sw-shirt').style.display = sketchy ? 'none' : '';
+  if (!sketchy) fillCast('sw-shirt', 'shirt', pick.shirt);
+  fillCast('sw-extra', 'extra', pick.extras);
+  fillCast('sw-haircol', 'haircol', pick.haircol);
+  fillCast('sw-build', 'build', pick.build || []);
+  fillCast('sw-garb', 'garb', pick.garb || []);
+  fill('sw-mood','mood', v.moods,  n => `(${n})`);
+  fill('sw-pose','pose', v.poses,  n => `(pose:${n})`);
+  fill('sw-scene','scene', v.scenes, n => `[scene ${n}]`);
+  fill('sw-variant','scene', v.variants || [], n => `[scene ${n}]`);
+  // effects go on their own line and belong to the beat that follows
+  fill('sw-fx','fx', (v.effects || []).map(e => e[0]).filter(n => n !== 'none'),
+       n => `[fx] ${n}`);
+  const CR_WHY = {};
+  (v.crowds || []).forEach(c => { CR_WHY[c[0]] = c[1]; });
+  fill('sw-crowd','crowd', (v.crowds || []).map(c => c[0]),
+       n => (n === '0' ? '[crowd] off' : `[crowd] ${n}`),
+       n => `${CR_WHY[n] || n}\n\n${n === '0' ? '[crowd] off' : '[crowd] ' + n}`);
+  const MV_WHY = {};
+  (v.moves || []).forEach(m => { MV_WHY[m[0]] = m[1]; });
+  fill('sw-move','move', (v.moves || []).map(m => m[0]),
+       n => `[move] ${n}`, n => `${MV_WHY[n] || n}\n\n[move] ${n}`);
+  const MK_WHY = {};
+  (v.marks || []).forEach(m => { MK_WHY[m[0]] = m[1]; });
+  fill('sw-mark','mark', (v.marks || []).map(m => m[0]),
+       n => `[mark] ${n}`, n => `${MK_WHY[n] || n}\n\n[mark] ${n}`);
+  const TR_WHY = {};
+  (v.transitions || []).forEach(t => { TR_WHY[t[0]] = t[1]; });
+  fill('sw-trans','trans', (v.transitions || []).map(t => t[0]),
+       n => `[trans] ${n}`,
+       n => `${TR_WHY[n] || n}\n\n[trans] ${n}`);
+  // A chart is useless empty, so the button hands you a working line with real
+  // numbers already in it. You overwrite them; you never have to work out the
+  // shape of the thing from an error message.
+  const CHART_EX = {}, CHART_WHY = {};
+  (v.charts || []).forEach(c => { CHART_WHY[c[0]] = c[1]; CHART_EX[c[0]] = c[2]; });
+  fill('sw-chart','chart', (v.charts || []).map(c => c[0]),
+       n => CHART_EX[n] || `[chart ${n}] Title | One 1 | Two 2`,
+       n => `${CHART_WHY[n] || n}\n\n${CHART_EX[n] || ''}`);
+  const POP_WHY = {};
+  (v.objects || []).forEach(o => { POP_WHY[o[0]] = o[1]; });
+  fill('sw-pop','pop', (v.objects || []).map(o => o[0]),
+       n => `[pop ${n}]`,
+       n => `${POP_WHY[n] || n}\n\n[pop ${n}]  -  or [pop ${n} left] / [pop ${n} above]`);
+  // put the panel back where it was, so a click does not scroll you away from
+  // the row you were using
+  // Hold the scroll position for a moment rather than setting it once. The
+  // panel is rebuilt, the script is re-checked, the preview is re-fetched and
+  // the swatch images arrive - each of those can nudge the scroll, and they do
+  // not all happen in the same frame. Pinning it for half a second is the only
+  // version of this that actually stays put.
+  if (pane){
+    const until = Date.now() + 500;
+    const hold = () => {
+      if (Math.abs(pane.scrollTop - wasAt) > 1) pane.scrollTop = wasAt;
+      if (Date.now() < until) requestAnimationFrame(hold);
+    };
+    requestAnimationFrame(hold);
+  }
+}
+let CASTW = {}, LOOKW = [], LOOKWHO = 'swatch';
+
+// the CAST words already written for the person the picker is aimed at
+function castWords(){
+  const who = castTarget(true);
+  if (!who) return [];
+  const esc = who.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const re = new RegExp('^\\s*CAST\\s*:\\s*' + esc + '\\s*(\\||\\s*$)', 'i');
+  const line = text.value.split('\n').find(l => re.test(l));
+  if (!line) return [];
+  return line.replace(/^\s*CAST\s*:\s*/i, '').split('|').map(x => x.trim())
+             .filter(Boolean).slice(1);
+}
+
+function fillCast(elId, kind, names){
+  const box = document.getElementById(elId); if (!box) return;
+  box.innerHTML = '';
+  (names || []).forEach(n => {
+    const el = document.createElement('div'); el.className = 'sw';
+    const img = document.createElement('img'); img.loading = 'lazy';
+    img.src = `/api/swatch?kind=${kind}&name=${encodeURIComponent(n)}`
+            + `&style=${$('#style').value}&look=${encodeURIComponent(LOOKW.join(','))}`
+            + `&who=${encodeURIComponent(LOOKWHO)}`;
+    img.alt = n;
+    const cap = document.createElement('span'); cap.textContent = n;
+    if (LOOKW.some(w => w.toLowerCase() === n.toLowerCase())) el.classList.add('sel');
+    el.appendChild(img); el.appendChild(cap);
+    el.onclick = () => setCastToken(n);
+    box.appendChild(el);
+  });
+}
+
+// Who a CAST line should be about: whoever is ON SCREEN in this shot, which is
+// not the same question as who is speaking. NARRATOR is a voice with no body -
+// during narration the person you can see is somebody else entirely, and
+// writing CAST for the narrator produces a line that can never do anything.
+function castTarget(quiet){
+  const s = shots[sel];
+  const who = (s && s.who) || [];
+  if (!who.length){
+    if (!quiet) flash('Nobody is on screen in this shot - pick a shot with a person in it.');
+    return null;
+  }
+  if (who.length === 1) return who[0];
+  if (s.speaker && who.includes(s.speaker)) return s.speaker;
+  if (quiet) return who[0];
+  flash(who.length + ' people in this shot. Put the cursor on the line of the '
+        + 'one you want (' + who.join(', ') + ').');
+  return null;
+}
+
+// which dial a word belongs to, so clicking 'skirt' replaces 'stick' instead
+// of stacking up a list of contradictions
+function castGroupOf(word){
+  const w = (word || '').toLowerCase();
+  // 'shirt' was missing here. A word with no group is treated as unknown, so
+  // nothing got replaced and every shirt you clicked was ADDED to the line -
+  // which is why seven of them lit up at once.
+  for (const g of ['body', 'hair', 'haircol', 'height', 'skin', 'shirt', 'head',
+                   'garb', 'build']){
+    if ((CASTW[g] || []).includes(w)) return g;
+  }
+  if ((CASTW.extras || []).includes(w)) return 'extra:' + w;   // its own group
+  return null;
+}
+
+function setCastToken(tok){
+  const who = castTarget();
+  if (!who) return;
+  const lines = text.value.split('\n');
+  const esc = who.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const mine = new RegExp('^\\s*CAST\\s*:\\s*' + esc + '\\s*(\\||\\s*$)', 'i');
+  let at = lines.findIndex(l => mine.test(l));
+  const group = castGroupOf(tok);
+  if (at < 0){
+    let put = 0;
+    lines.forEach((l, i) => { if (/^\s*(CAST|STYLE|FORMAT|TITLE|COVER|VOICE|CAPTIONS)\s*:/i.test(l)) put = i + 1; });
+    lines.splice(put, 0, 'CAST: ' + who + ' | ' + tok);
+  } else {
+    const parts = lines[at].replace(/^\s*CAST\s*:\s*/i, '').split('|').map(x => x.trim()).filter(Boolean);
+    const name = parts.shift();
+    const low = tok.toLowerCase();
+    const has = parts.some(x => x.toLowerCase() === low);
+    const isExtra = (CASTW.extras || []).includes(low);
+    // drop anything from the same dial, then put the new choice in
+    let kept = parts.filter(x => group === null
+                                 ? x.toLowerCase() !== low
+                                 : castGroupOf(x) !== group);
+    // glasses/beard/hat toggle off when clicked again; a colour or a body is
+    // a choice between options, so clicking it again just keeps it chosen
+    if (!(isExtra && has)) kept.push(tok);
+    lines[at] = 'CAST: ' + [name].concat(kept).join(' | ');
+  }
+  setScript(lines.join('\n'));
+  applyEditKeepingShot();
+  lookLoaded = false; loadLook();          // the pictures now wear the change
+  creatorLoaded = false;
+  if (document.getElementById('tab-creator').style.display !== 'none') loadCreator();
+}
+
+function fillStyles(names, why){
+  const box = document.getElementById('sw-style'); if (!box) return;
+  box.innerHTML = '';
+  const cur = $('#style').value;
+  names.forEach(n => {
+    const el = document.createElement('div');
+    el.className = 'sw' + (n === cur ? ' sel' : '');
+    const img = document.createElement('img');
+    img.loading = 'lazy';
+    img.src = `/api/swatch?kind=style&name=${encodeURIComponent(n)}`;
+    img.alt = n;
+    const cap = document.createElement('span'); cap.textContent = n;
+    el.appendChild(img); el.appendChild(cap);
+    el.title = why[n] || n;
+    el.onclick = () => setStyle(n);
+    box.appendChild(el);
+  });
+}
+
+// The script is the single source of truth for how the video looks and what
+// gets rendered, so these pickers do not hold the answer - they write it into
+// the text, and read it back out of the text.
+const metaRe = k => new RegExp('^[ \\t]*' + k + '[ \\t]*:.*$', 'mi');
+
+// A click in the picker edits the script, which re-checks it, which normally
+// re-syncs the selected shot to wherever the text cursor is. The text cursor
+// has nothing to do with the picker - it is usually still at the top of the
+// file - so the selection jumped back to shot one on every click. These edits
+// keep the shot you are working on instead.
+function applyEditKeepingShot(){
+  const keep = sel;
+  text.dispatchEvent(new Event('input'));
+  clearTimeout(checkTimer); clearTimeout(previewTimer);
+  return check().then(() => {
+    sel = Math.max(0, Math.min(keep, shots.length - 1));
+    renderShotList();
+    preview();
+  });
+}
+
+function setMetaLine(key, value){
+  const re = metaRe(key), t = text.value;
+  setScript(value === null
+    ? (re.test(t) ? t.replace(re, '').replace(/^\n/, '') : t)
+    : re.test(t) ? t.replace(re, key + ': ' + value)
+                 : key + ': ' + value + '\n' + t);
+  applyEditKeepingShot();
+}
+
+// the whole value, not just the first word - COVER: is three fields long
+function readMetaFull(key){
+  const m = text.value.match(new RegExp('^[ \\t]*' + key + '[ \\t]*:[ \\t]*(.*)$', 'mi'));
+  return m ? m[1].trim() : '';
+}
+
+function readMetaLine(key){
+  const m = text.value.match(new RegExp('^[ \\t]*' + key + '[ \\t]*:[ \\t]*(\\S+)', 'mi'));
+  return m ? m[1].toLowerCase() : null;
+}
+
+function setStyle(name){
+  $('#style').value = name;
+  setMetaLine('STYLE', name);
+  lookLoaded = false;
+  if (document.getElementById('tab-look').style.display !== 'none') loadLook();
+}
+
+function setFmt(v){
+  $('#fmt').value = v;
+  setMetaLine('FORMAT', v);
+}
+
+function syncStyleFromScript(){
+  const st = readMetaLine('STYLE');
+  if (st && $('#style').value !== st) { $('#style').value = st; lookLoaded = false; }
+  // the script may say 'phone' or '16:9'; the parser's own alias table says
+  // which of the three that is, so the two can never drift apart
+  const raw = readMetaLine('FORMAT');
+  const fm = raw && ((VOCAB.format_aliases || {})[raw] || raw);
+  if (fm && $('#fmt').value !== fm
+      && [...$('#fmt').options].some(o => o.value === fm)) $('#fmt').value = fm;
+}
+
+// moods and poses attach to the line you are on; scenes get their own line
+function insert2(snippet){ insert(snippet); }
+
+function pickPhrase(){
+  if (!phrases.length) return;
+  $('#phrase').textContent = phrases[Math.floor(Math.random() * phrases.length)];
+}
+$('#newphrase').onclick = pickPhrase;
+
+async function loadVoices(){
+  let d;
+  try {
+    const r = await fetch('/api/voices');
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    d = await r.json();
+  } catch (err) {
+    // Almost always means editor.py was updated while the server was running:
+    // the page is new, the Python behind it is not.
+    const e = $('#engine');
+    e.className = 'engine no';
+    e.textContent = 'Could not reach the voice service (' + err.message + '). ' +
+      'Close the black console window and run edit.bat again.';
+    return;
+  }
+  phrases = d.phrases || [];
+  if (!$('#phrase').textContent) pickPhrase();
+  const e = $('#engine');
+  e.className = 'engine ' + (d.engine.ready ? 'ok' : 'no');
+  e.textContent = d.engine.message;
+  $('#installbox').style.display = d.engine.ready ? 'none' : '';
+  const box = $('#vlist');
+  if (!d.voices.length){ box.innerHTML = '<div class="hint" style="margin:0">Nothing recorded yet.</div>'; return; }
+  box.innerHTML = '';
+  d.voices.forEach(v => {
+    const r = document.createElement('div'); r.className = 'vrow';
+    r.innerHTML = `<span class="nm"></span><span class="se">${v.seconds}s</span>` +
+                  `<button data-a="play">Play</button>` +
+                  `<button data-a="try">Try it</button>` +
+                  `<button data-a="del">Delete</button>`;
+    r.querySelector('.nm').textContent = v.name;
+    r.querySelector('[data-a=play]').onclick = () => new Audio('/api/voice-audio/' + v.name).play();
+    r.querySelector('[data-a=try]').onclick = e2 => tryVoice(v.name, e2.target);
+    r.querySelector('[data-a=del]').onclick = async () => {
+      if (!confirm('Delete the voice "' + v.name + '"?')) return;
+      await post('/api/voice-delete', {name: v.name}); loadVoices();
+    };
+    box.appendChild(r);
+  });
+}
+
+async function post(url, obj){
+  const r = await fetch(url, {method:'POST', headers:{'Content-Type':'application/json'},
+                              body: JSON.stringify(obj)});
+  return r.json();
+}
+
+async function tryVoice(name, btn){
+  const old = btn.textContent;
+  btn.textContent = 'Loading…'; btn.disabled = true;
+  const d = await post('/api/voice-try', {name});
+  if (!d.ok){ btn.textContent = old; btn.disabled = false; alert(d.error.message); return; }
+  const started = Date.now();
+  (async function poll(){
+    const st = await (await fetch('/api/voice-try-status')).json();
+    if (st.running){
+      const s = Math.round((Date.now() - started) / 1000);
+      btn.textContent = 'Speaking… ' + s + 's';
+      btn.title = (st.log || '').split('\n').filter(Boolean).slice(-1)[0] || '';
+      setTimeout(poll, 1000);
+      return;
+    }
+    btn.textContent = old; btn.disabled = false; btn.title = '';
+    if (!st.ok){ alert((st.log || 'Something went wrong.').trim()); return; }
+    new Audio('data:audio/wav;base64,' + st.wav).play();
+  })();
+}
+
+$('#installbtn').onclick = async () => {
+  const btn = $('#installbtn'), log = $('#installlog');
+  btn.disabled = true; btn.textContent = 'Installing…';
+  log.style.display = ''; log.textContent = 'starting…';
+  await post('/api/voice-install', {});
+  (async function pollInstall(){
+    const st = await (await fetch('/api/voice-install-status')).json();
+    log.textContent = st.log || 'working…';
+    log.scrollTop = log.scrollHeight;
+    if (st.running){ setTimeout(pollInstall, 1500); return; }
+    btn.disabled = false;
+    btn.textContent = st.ok ? 'Installed' : 'Install failed - try again';
+    loadVoices();
+  })();
+};
+
+$('#rec').onclick = async () => {
+  if (mediaRec && mediaRec.state === 'recording'){
+    mediaRec.stop();
+    return;
+  }
+  let stream;
+  try {
+    stream = await navigator.mediaDevices.getUserMedia({audio:{
+      echoCancellation:false, noiseSuppression:true, autoGainControl:false}});
+  } catch (err) {
+    alert('Could not use the microphone: ' + err.message +
+          '\n\nCheck that the browser has permission.');
+    return;
+  }
+  chunks = []; lastBlob = null;
+  $('#playback').style.display = 'none'; $('#saverow').style.display = 'none';
+  mediaRec = new MediaRecorder(stream);
+  mediaRec.ondataavailable = e => chunks.push(e.data);
+  mediaRec.onstop = () => {
+    stream.getTracks().forEach(t => t.stop());
+    clearInterval(recTimer);
+    lastBlob = new Blob(chunks, {type: mediaRec.mimeType});
+    const url = URL.createObjectURL(lastBlob);
+    const pb = $('#playback'); pb.src = url; pb.style.display = '';
+    $('#saverow').style.display = '';
+    $('#rec').textContent = '● Record'; $('#rec').classList.remove('recording');
+    const secs = (Date.now() - recStart) / 1000;
+    $('#rectime').textContent = `Recorded ${secs.toFixed(1)}s — listen back, then save.`;
+  };
+  mediaRec.start();
+  recStart = Date.now();
+  $('#rec').textContent = '■ Stop'; $('#rec').classList.add('recording');
+  recTimer = setInterval(() => {
+    const s = (Date.now() - recStart) / 1000;
+    $('#rectime').textContent = '● recording ' + s.toFixed(1) + 's' +
+      (s < 8 ? '  (keep going, aim for 10-30s)' : s > 40 ? '  (that is plenty)' : '  (good)');
+  }, 100);
+};
+
+$('#discard').onclick = () => {
+  lastBlob = null;
+  $('#playback').style.display = 'none'; $('#saverow').style.display = 'none';
+  $('#rectime').textContent = '';
+};
+
+$('#savevoice').onclick = async () => {
+  const name = $('#vname').value.trim();
+  if (!name){ alert('Give the voice a name first.'); return; }
+  if (!lastBlob){ alert('Record something first.'); return; }
+  const b64 = await new Promise(res => {
+    const fr = new FileReader(); fr.onload = () => res(fr.result); fr.readAsDataURL(lastBlob);
+  });
+  const btn = $('#savevoice'); btn.textContent = 'Saving…'; btn.disabled = true;
+  const d = await post('/api/voice-save', {name, audio: b64});
+  btn.textContent = 'Save this voice'; btn.disabled = false;
+  if (!d.ok){ alert(d.error.message); return; }
+  $('#discard').click(); $('#vname').value = '';
+  loadVoices();
+};
+
+(async function init(){
+  // vocabulary FIRST: the palette now builds some of its buttons out of it,
+  // and a palette built before it arrives is missing them until you switch
+  // tabs and back.
+  try { VOCAB = await (await fetch('/api/vocab')).json(); } catch (e) {}
+  buildPalette();
+  const d = await (await fetch('/api/script')).json();
+  text.value = d.text || 'NARRATOR: Type your first line here.\n';
+  syncStyleFromScript();
+  paint(); drawGutter(); await check(); preview();
+})();
+
+const EXPLAIN_EXAMPLES = {"compare": ["Compare two things", "Show a difference with the same starting conditions.", "[visual compare] {title}\n[item] first | {a} | bar | 100 | teal\n[item] second | {b} | bar | 100 | orange\nNARRATOR: Both start with the same amount.\n[animate] first | value | 70 | 0 | 100\n[animate] second | value | 20 | 0 | 100\nNARRATOR: One lasts longer. The other runs out faster.\nNARRATOR: Now you can see the difference.\n[visual off]\n"], "cause": ["Show cause and effect", "An object changes, then its consequence appears.", "[visual cause] {title}\n[item] first | {a} | cell | 100 | teal\n[item] second | {b} | cell | 100 | red\n[place] first | 28 | 45 | 12\n[place] second | 72 | 45 | 16\n[connect] first | second | contact\nNARRATOR: Watch what happens when they meet.\n[animate] first | x | 65 | 0 | 70\n[animate] second | size | 23 | 70 | 100\nNARRATOR: The first reaches the second, and it grows.\n[visual off]\n"], "process": ["Explain a process", "Follow a visible sequence from input to result.", "[visual process] {title}\n[item] start | {a} | box | 100 | teal\n[item] middle | Change | circle | 100 | orange\n[item] end | {b} | box | 100 | purple\n[animate] middle | reveal | 0 | 0 | 1\n[animate] end | reveal | 0 | 0 | 1\nNARRATOR: This is where it starts.\n[animate] middle | reveal | 1 | 0 | 70\nNARRATOR: Then it goes through a change.\n[animate] end | reveal | 1 | 0 | 70\nNARRATOR: And this is the result.\n[visual off]\n"], "route": ["Follow a route", "Move a marker while keeping the places visible.", "[visual route] {title}\n[item] start | {a} | tree | 100 | green\n[item] end | {b} | boat | 100 | orange\n[item] marker | Journey | circle | 100 | red\n[place] start | 20 | 40 | 10\n[place] end | 80 | 40 | 10\n[place] marker | 20 | 64 | 3\n[connect] start | end | downstream\nNARRATOR: The journey starts here.\n[animate] marker | x | 80 | 0 | 100\nNARRATOR: Follow the water until you reach the boat.\n[visual off]\n"], "cycle": ["Show a cycle", "Make two sides alternate visibly.", "[visual compare] {title}\n[item] first | {a} | bar | 80 | teal\n[item] second | {b} | bar | 20 | purple\nNARRATOR: Right now, this side is doing more.\n[animate] first | value | 20 | 0 | 100\n[animate] second | value | 80 | 0 | 100\nNARRATOR: Then they switch. One decreases while the other increases.\n[visual off]\n"], "eye": ["Demonstrate an eye test", "Close one eye, then the other, instead of only describing it.", "[visual compare] {title}\n[item] first | {a} | eye | 100 | teal\n[item] second | {b} | eye | 100 | purple\nNARRATOR: Start with both eyes open.\n[animate] first | value | 0 | 0 | 30\nNARRATOR: Close the left eye.\n[animate] first | value | 100 | 0 | 30\n[animate] second | value | 0 | 0 | 30\nNARRATOR: Now open it and close the right.\n[visual off]\n"], "cutaway": ["Look inside", "Reveal an internal component and show what changes.", "[visual cutaway] {title}\n[item] shell | {a} | box | 100 | blue\n[item] inside | {b} | brain | 100 | purple\n[place] shell | 50 | 44 | 25\n[place] inside | 50 | 44 | 12\nNARRATOR: From outside, you cannot see the change.\n[animate] shell | opacity | 0 | 0 | 60\nNARRATOR: Look inside.\n[animate] inside | size | 19 | 0 | 100\nNARRATOR: This is the part that changes.\n[visual off]\n"], "fall": ["Keep a person with an object", "A seat and its passenger move together across shots.", "CAST: traveller | skirt | long | black | tan\n[visual board] {title}\n[item] aircraft | Aircraft | plane | 100 | blue\n[item] seat | Seat and belt | seat | 100 | orange\n[item] passenger | | actor:traveller | 100 | teal\n[place] aircraft | 50 | 35 | 24\n[place] seat | 50 | 35 | 12\n[place] passenger | 50 | 35 | 10\n[attach] passenger | seat | 0 | -2\n[perform] passenger | sit | shock\nNARRATOR: The passenger stays with the seat.\n[animate] aircraft | x | 15 | 0 | 60\n[animate] aircraft | opacity | 0 | 0 | 70\n[animate] seat | y | 65 | 20 | 100\nNARRATOR: The aircraft disappears from view as the seat falls.\nNARRATOR: The passenger is still in the seat.\n[visual off]\n"]};
+
+Object.assign(EXPLAIN_EXAMPLES, {"coffee": ["Pour and spill", "A jug tilts, liquid transfers, and a spill stays visible.", "[visual board] JUST A LITTLE COFFEE\n[item] jug | | jug | 100 | orange\n[item] cup | | cup | 0 | teal\n[item] spill | | puddle | 0 | orange\n[place] jug | 25 | 35 | 12\n[place] cup | 65 | 49 | 10\n[place] spill | 65 | 68 | 20\n[action] pour | jug | cup\nNARRATOR: Just a little coffee. That is definitely enough.\n[action] spill | cup | spill\nNARRATOR: And now the table has coffee too.\nNARRATOR: The cup is empty. The mess is still here.\n[visual off]\n"], "parcel": ["Pass an object", "Reach, grip, hand over, then put the parcel down.", "CAST: alex | stick | short | brown | tan\nCAST: jo | skirt | long | black | tan\n[visual board] CAN YOU HOLD THIS?\n[item] alex | | actor:alex | 100 | teal\n[item] jo | | actor:jo | 100 | orange\n[item] parcel | | box | 100 | orange\n[item] table | | box | 100 | blue\n[place] alex | 17 | 42 | 16\n[place] jo | 68 | 42 | 16\n[place] parcel | 38 | 47 | 7\n[place] table | 83 | 64 | 10\n[action] pick | alex | parcel\nNARRATOR: It looked lighter before I picked it up.\n[action] give | alex | jo\nNARRATOR: Can you hold this? Brilliant. Thank you.\n[action] put | jo | table\nNARRATOR: The table can take the next shift.\nNARRATOR: There. Everybody is happy.\n[visual off]\n"], "door": ["Open a door", "Approach, reach the handle and swing the door.", "CAST: visitor | stick | short | brown | tan\n[visual board] THE DOOR\n[item] visitor | | actor:visitor | 100 | teal\n[item] door | | door | 100 | orange\n[place] visitor | 20 | 43 | 17\n[place] door | 70 | 43 | 23\n[action] open | visitor | door\nNARRATOR: The door opens. A promising start.\n[action] close | visitor | door\nNARRATOR: Actually, I forgot why I came here.\n[visual off]\n"], "mechanism": ["Show cause and consequence", "A signal arrives, the machine responds, then breaks.", "[visual process] WHAT HAPPENS NEXT?\n[item] source | Input | circle | 100 | teal\n[item] machine | Machine | machine | 100 | blue\n[place] source | 20 | 40 | 10\n[place] machine | 70 | 40 | 21\n[action] flow | source | machine\nNARRATOR: The signal reaches the machine.\n[action] break | source | machine\nNARRATOR: Something breaks. That was not in the demonstration plan.\nNARRATOR: Switching slides does not repair it.\n[visual off]\n"], "seat": ["Sit with contact", "Move into the chair with the hip on its seat.", "CAST: guest | stick | short | brown | tan\n[visual board] TAKE A SEAT\n[item] guest | | actor:guest | 100 | teal\n[item] chair | | seat | 100 | orange\n[place] guest | 20 | 40 | 17\n[place] chair | 65 | 45 | 20\n[action] sit | guest | chair\nNARRATOR: Take a seat. Yes, on the actual seat.\nNARRATOR: Finally. A useful relationship with furniture.\n[visual off]\n"]});
+Object.values(EXPLAIN_EXAMPLES).forEach(([title, description, snippet]) => {
+  const button = document.createElement('button');
+  button.type = 'button'; button.textContent = title; button.title = description;
+  button.onclick = () => {
+    const clean = id => document.getElementById(id).value.replace(/[\r\n|\[\]]/g, ' ').trim();
+    const replacements = {title: clean('explain-title') || 'WATCH WHAT CHANGES', a: clean('explain-a') || 'Before', b: clean('explain-b') || 'After'};
+    insert(snippet.replace(/\{(title|a|b)\}/g, (_, key) => replacements[key]));
+    check();
+  };
+  document.getElementById('explain-examples').appendChild(button);
+});
+
+</script>
+</body>
+</html>

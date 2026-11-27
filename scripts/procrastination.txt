@@ -1,0 +1,85 @@
+CAPTIONS: off
+TITLE: Why Do We Procrastinate?
+COVER: WHY YOU | CAN'T JUST | START
+
+[scene desk night]
+NARRATOR: It is eleven at night. Sam has known about this deadline for three weeks.
+SAM (tired): I work better under pressure.
+NARRATOR: Sam does not work better under pressure. Sam works only under pressure.
+
+[title] WHY DO WE | PROCRASTINATE?
+
+[scene desk night]
+NARRATOR: Here is the strange part. Sam is not lazy. Sam is not stupid.
+NARRATOR: Sam knows exactly what to do, wants to do it, and still does not do it.
+SAM (dazed): I don't understand my own brain.
+
+[scene living]
+NARRATOR: For years, the standard advice was to manage your time better.
+NARRATOR: Buy a planner. Make a list. Block out your calendar.
+SAM (shock): I have four planners.
+NARRATOR: And yet, here we are.
+
+[label] THE REAL PROBLEM
+[scene desk night]
+NARRATOR: Because procrastination was never really a time management problem.
+NARRATOR: Researchers who study it describe it as a mood management problem.
+
+[diagram brain]
+NARRATOR: A task comes up. Some part of it feels bad. Boring, hard, or a chance to fail.
+NARRATOR: Your brain treats that bad feeling as a threat, and reaches for the fastest way to make it stop.
+NARRATOR: Avoiding the task works instantly. You feel better right away.
+
+[scene desk night]
+SAM (happy): See, I feel great now.
+NARRATOR: You have twelve hours left.
+SAM (shock): I feel significantly worse now.
+
+[diagram clockface]
+NARRATOR: There is a second piece. Your brain heavily discounts the future.
+NARRATOR: A cost tomorrow feels small. Relief right now feels enormous.
+NARRATOR: So future you, who has to do the work at three in the morning, is not a real person yet.
+
+[scene desk night]
+[label] THE SPIRAL
+NARRATOR: Then comes the part that makes it worse.
+NARRATOR: You feel guilty for avoiding it. Guilt feels bad. And bad feelings are exactly what started this.
+SAM (sad): So feeling terrible about procrastinating makes me procrastinate more?
+NARRATOR: That is the loop, yes.
+
+[list] WHAT KEEPS THE LOOP GOING | The task feels unpleasant | Avoiding it feels good instantly | The cost lands on future you | Guilt makes the task feel worse | So you avoid it again
+
+[diagram meter] WILLPOWER
+NARRATOR: Willpower is not the fix here. You cannot force your way out of a feeling.
+NARRATOR: What works is making the task feel less bad in the first place.
+
+[scene living]
+[label] WHAT ACTUALLY HELPS
+NARRATOR: First. Make the first step embarrassingly small.
+NARRATOR: Not write the essay. Open the document and write one bad sentence.
+SAM (dazed): One sentence does nothing.
+NARRATOR: Starting removes most of the dread. The dread was doing the real damage.
+
+[scene living]
+NARRATOR: Second. Decide in advance exactly when and where.
+NARRATOR: Not I will do it tomorrow. At nine, at my desk, I open the document.
+NARRATOR: A vague plan leaves room to negotiate. A specific one does not.
+
+[scene living]
+NARRATOR: Third, and this one sounds soft, but it holds up well in the research.
+NARRATOR: Forgive yourself for the last time you put something off.
+SAM (shock): That feels like letting myself off the hook.
+NARRATOR: People who forgive themselves procrastinate less next time. Guilt is the fuel. Take the fuel away.
+
+[list] THE SHORT VERSION | Shrink the first step | Name the time and the place | Remove one piece of friction | Drop the guilt, keep the plan
+
+[scene desk night]
+NARRATOR: So Sam opens the document. Writes one bad sentence.
+SAM (tired): That was genuinely awful.
+NARRATOR: And then writes a second one.
+SAM (happy): Oh. That one was easier.
+NARRATOR: It usually is. The hard part was never the work.
+
+[end] START BADLY. | Then keep going.
+
+[note] Educational entertainment, not medical or psychological advice.

@@ -1,0 +1,265 @@
+TITLE: What's New
+COVER: WHAT'S NEW | THE ENGINE | MOVES NOW
+FORMAT: 9x16
+STYLE: sketch
+CAPTIONS: none
+MUSIC: strut
+SOUNDS: on
+CAST: sam | stick | short | brown | tan
+CAST: sam | shoes:runner | wrist:watch
+# A showcase, with nothing spoken: every beat is a silent shot, so the whole
+# thing runs on music and the animation has to carry it on its own.
+
+[title big] WHAT'S NEW | the engine moves now
+[bars] 3
+
+[scene station]
+[stage] sam
+[label] IT BREATHES
+[shot] fit
+[move] push
+SAM (stand, neutral):
+
+[label] AND SHIFTS ITS WEIGHT
+[shot] mid
+[move] drift
+SAM (stand, focused):
+
+[label] THE ARMS TRAIL BEHIND
+[shot] close
+[move] pull
+SAM (armscrossed, smug):
+
+[label] AND A POSE ARRIVES, IT DOES NOT APPEAR
+[shot] fit
+[move] left
+SAM (freeze, awkward):
+
+[trans] wipe
+[scene gym]
+[stage] sam
+[label] TWELVE CYCLES
+[shot] wide
+[move] right
+SAM (run, focused):
+
+[shot] mid
+[move] up
+SAM (rush, panic):
+
+[shot] close
+[move] sweep
+SAM (sneak, sus):
+
+[trans] cut
+[scene studio]
+[stage] sam
+[shot] fit
+[move] push
+SAM (dance, happy):
+
+[trans] cut
+[scene weightroom]
+[stage] sam
+[shot] far
+[move] hit
+SAM (squat, strain):
+
+[shot] mid
+[move] drift
+SAM (deadlift, strain):
+
+[shot] fit
+[move] push
+SAM (press, focused):
+
+[shot] mid
+[move] drift
+SAM (curl, smug):
+
+[shot] close
+[move] pull
+SAM (pushup, strain):
+
+[shot] fit
+[move] left
+SAM (plank, exhausted):
+
+[shot] wide
+[move] right
+SAM (stretch, tired):
+
+[shot] mid
+[move] up
+SAM (panic, wired):
+
+[trans] snap
+[scene living]
+[stage] sam
+[label] AND SEVEN PERFORMANCES
+[shot] close
+[move] sweep
+SAM (doubletake, neutral):
+
+[shot] fit
+[move] push
+SAM (eyeroll, bored):
+
+[shot] far
+[move] hit
+SAM (jawdrop, shock):
+
+[shot] mid
+[move] drift
+SAM (fakelaugh, laugh):
+
+[shot] fit
+[move] push
+SAM (facepalm, tired):
+
+[shot] mid
+[move] drift
+SAM (cringe, awkward):
+
+[shot] close
+[move] pull
+SAM (collapse, dead):
+
+[trans] dissolve
+[scene venus]
+[stage] sam
+[music] tense
+[label] THREE NEW WORLDS
+[shot] fit
+[move] left
+SAM (search, focused):
+
+[scene mercury]
+[stage] sam
+[shot] wide
+[move] right
+SAM (point, shock):
+
+[scene mercury night]
+[stage] sam
+[shot] mid
+[move] up
+SAM (curl, strain):
+
+[scene marsbare]
+[stage] sam
+[shot] close
+[move] sweep
+SAM (stand, happy):
+
+[scene marsbare]
+[stage] sam
+[shot] fit
+[move] push
+SAM (shrug, sus):
+
+[trans] handcover
+[scene closet]
+[stage] sam
+[music] strut
+[wear] sam varsity
+[label] AND FORTY OUTFITS
+[shot] far
+[move] hit
+SAM (fitfront, smug):
+
+[trans] snap
+[wear] sam trench
+[shot] mid
+[move] drift
+SAM (turntoside, confident):
+
+[trans] snap
+[wear] sam puffer
+[shot] fit
+[move] push
+SAM (handsinpockets, focused):
+
+[trans] snap
+[wear] sam pinstripe
+[shot] mid
+[move] drift
+SAM (armscrossed, smug):
+
+[trans] snap
+[wear] sam sailorsuit
+[shot] close
+[move] pull
+SAM (shoeflex, happy):
+
+[trans] snap
+[wear] sam utilityvest
+[shot] fit
+[move] left
+SAM (watchshow, proud):
+
+[trans] snap
+[wear] sam biker
+[shot] wide
+[move] right
+SAM (fitfront, sus):
+
+[trans] snap
+[wear] sam cricketknit
+[shot] mid
+[move] up
+SAM (lookdownatfit, bored):
+
+[trans] snap
+[wear] sam emeraldsuit
+[shot] close
+[move] sweep
+SAM (vogue, smug):
+
+[trans] snap
+[wear] sam capecoat
+[shot] fit
+[move] push
+SAM (backpose, neutral):
+
+[trans] snap
+[wear] sam goldbuttons
+[shot] mid
+[move] left
+SAM (adjustcuffs, smug):
+
+[trans] cut
+[scene gamingroom]
+[stage] sam
+[wear] sam off
+[hold] sam controller
+[label] AND EVERYTHING ELSE STILL WORKS
+[shot] mid
+[move] push
+SAM (gaming, blissed):
+
+[shot] close
+[move] hit
+SAM (victory, wired):
+
+[trans] wipe
+[scene driveway]
+[stage] sam
+[hold] sam none
+[shot] fit
+[move] sweep
+SAM (leanoncar, confident):
+
+[scene creatorstudio]
+[stage] sam
+[hold] sam phone
+[look] sam phone
+[shot] mid
+[move] drift
+SAM (scroll, glazed):
+
+[shot] close
+[move] pull
+SAM (selfie, happy):
+
+[end big] ALL OF IT LOCAL | and it still costs nothing

@@ -1,0 +1,14 @@
+TITLE: Actions seat
+STYLE: inkline
+FORMAT: both
+CAPTIONS: pop
+CAST: guest | stick | short | brown | tan
+[visual board] TAKE A SEAT
+[item] guest | | actor:guest | 100 | teal
+[item] chair | | seat | 100 | orange
+[place] guest | 20 | 40 | 17
+[place] chair | 65 | 45 | 20
+[action] sit | guest | chair
+NARRATOR: Take a seat. Yes, on the actual seat.
+NARRATOR: Finally. A useful relationship with furniture.
+[visual off]

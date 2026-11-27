@@ -1,0 +1,15 @@
+TITLE: Actions door
+STYLE: inkline
+FORMAT: both
+CAPTIONS: pop
+CAST: visitor | stick | short | brown | tan
+[visual board] THE DOOR
+[item] visitor | | actor:visitor | 100 | teal
+[item] door | | door | 100 | orange
+[place] visitor | 20 | 43 | 17
+[place] door | 70 | 43 | 23
+[action] open | visitor | door
+NARRATOR: The door opens. A promising start.
+[action] close | visitor | door
+NARRATOR: Actually, I forgot why I came here.
+[visual off]

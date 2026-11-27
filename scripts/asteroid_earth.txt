@@ -1,0 +1,333 @@
+TITLE: What If an Asteroid Hit the Earth?
+COVER: ASTEROID | HITS EARTH | You have 58 minutes.
+FORMAT: 16x9
+STYLE: inkline
+COLOUR: vivid
+CAPTIONS: pop
+MUSIC: still
+SOUNDS: on
+CAST: sam | stick | short | brown | tan | campshirt | slim
+CAST: pal | stick | short | black | bronze | tracksuit
+CAST: lena | skirt | long | blond | pale | wrapjacket
+CAST: kid | child | short | brown | tan | campshirt
+[role] sam you, kid kid, pal friend, lena partner
+VOICE: narrator | am_michael
+PACE: 1.1
+# You are Sam, on a beach with the kid. A 300-metre rock lands 1,000 km
+# out to sea. Every place is a picture painted in AI Cartoon Lab
+# (plates\asteroid_earth.txt: places only, no events in the paintings).
+# Everything that HAPPENS is drawn by Video Maker over the painting: the
+# rock coming down and the sea going up ([world] strike), the flash, the
+# sea pulling back, the wave, the ash - and Sam and the cast act every
+# line ([do]). A drawn sequence wherever the line explains a mechanism.
+# Numbers: the 2016 NASA/NOAA asteroid-tsunami workshop, NASA's NEO
+# counts, DART, the Eltanin and Chicxulub studies.
+# ============================================ 00. Cold open
+[scene beach]
+[plate beach_morning]
+[stage] sam, kid
+[shot] wide
+[world] fireball
+[do] sam pointup
+[do] kid pointup
+NARRATOR (shock, lookup): The sky just got a second sun.
+[scene beach]
+[plate beach_morning]
+[stage] sam, kid
+[shot] close
+[world] flash
+[do] sam brace
+[do] kid cover
+NARRATOR (shock, idle): It is brighter than the one you know, it is moving, and there is no sound with it at all.
+[scene openocean]
+[plate openocean]
+[stage]
+[hide]
+[world] strike
+[world] rumble
+NARRATOR (neutral, idle): That is a rock about three hundred metres across, and it has just hit the ocean, roughly a thousand kilometres from the beach you are standing on.
+[scene beach]
+[plate beach_morning]
+[stage] sam, kid
+[shot] mid
+[world] sun
+[do] sam listen
+[do] kid shrug
+NARRATOR (neutral, idle): And then nothing happens. The waves keep lapping at your feet, and a gull lands a few metres away and starts pulling at some weed.
+[scene black]
+[stage]
+[music off]
+NARRATOR (neutral, idle): You have fifty eight minutes. And the wave, when it comes, is not even the thing most likely to kill you.
+[title] ASTEROID | HITS EARTH
+[music dread]
+[scene beach]
+[plate beach_morning]
+[stage] sam, kid
+[shot] mid
+[world] sun
+[do] kid pointup
+[do] sam shrug
+NARRATOR (neutral, idle): The kid asks what that was. You say you don't know, which is true, and it is the last calm thing you will say today.
+# ============================================ 01. Second zero
+[label] T MINUS 0
+[music tense]
+[scene openocean]
+[plate chelyabinsk]
+[stage]
+[diagram sizes] HOW BIG IS 300 METRES | 20 | 300
+NARRATOR (neutral, idle): Get the size right first. The rock that blew up over Chelyabinsk in 2013 was about twenty metres wide, and the glass it broke sent around fifteen hundred people to hospital. Ours is three hundred metres, fifteen of those stacked up, about the height of a skyscraper, arriving at twenty kilometres a second.
+[scene forest]
+[plate forest_flat]
+[stage] sam
+[shot] far
+[world] fly 2
+[world] debris
+[do] sam tumble
+NARRATOR (shock, idle): On land a rock this size does not leave a neat crater you could walk around. In 1908 a much smaller one came apart over Siberia and knocked down something like eighty million trees across two thousand square kilometres, all lying the same way. Put ours over a city and there is no city afterwards.
+[scene openocean]
+[plate openocean]
+[stage]
+[diagram impact] THE HOLE IN THE OCEAN
+NARRATOR (shock, idle): At that speed the sea cannot get out of the way, so for a fraction of a second water behaves like rock. The asteroid does not sink into it. It is destroyed on contact, and the energy blows a hole in the ocean several kilometres across, with walls of steam, right down to the seabed.
+[scene openocean]
+[plate openocean]
+[stage]
+[diagram column] THE OCEAN FILLS THE HOLE
+NARRATOR (shock, idle): Then billions of tonnes of seawater come rushing in from every side to fill that hole, they meet in the middle, and the only direction left is up. A column of water climbs kilometres into the sky, hangs there, and falls back, and the whole ocean rings like a struck bell.
+[scene openocean]
+[plate openocean]
+[stage]
+[hide]
+[world] column 2
+[world] rumble
+NARRATOR (neutral, idle): Close to the impact the waves are hundreds of metres high, and anything out there, a ship, a small island, is simply gone.
+# ============================================ 02. Minute one
+[label] MINUTE 1
+[music warning]
+[scene beach]
+[plate beach_morning]
+[stage] sam, kid, pal
+[shot] wide
+[world] sun
+[do] sam checkphone
+[do] pal checkphone
+[do] kid shrug
+NARRATOR (confused, idle): Back on your beach, a thousand kilometres away, the phones start buzzing. Nobody knows what the light was yet; somebody says a satellite.
+[scene beach]
+[plate beach_morning]
+[stage] sam, kid, pal
+[shot] wide
+[world] rumble
+[do] sam listen
+[do] pal cover
+[do] kid cower
+NARRATOR (shock, idle): Then the sound arrives, a long low roar that goes on and on, and it gets to you fifty minutes after the flash, because sound is that slow and the sea is that wide.
+[scene beach]
+[plate beach_morning]
+[stage] sam, kid
+[shot] close
+[do] sam gaze
+NARRATOR (neutral, idle): Which brings you to the only question that matters right now: how big is the wave going to be by the time it gets here?
+[scene beach]
+[plate beach_morning]
+[stage] sam, kid
+[shot] mid
+[world] off
+[do] sam shrug
+[do] kid sitsand
+NARRATOR (neutral, chinrub): Almost everything you think you know about that comes from a film, and the film has it wrong in both directions.
+# ============================================ 03. The myth
+[label] THE MYTH
+[music thinking]
+[scene lab]
+[plate openocean]
+[stage] sam
+[diagram decay] IMPACT WAVE vs EARTHQUAKE TSUNAMI
+NARRATOR (neutral, idle): The movies say a wall of water crosses the whole ocean and climbs the mountains behind the beach. The physics is stranger. An earthquake lifts hundreds of kilometres of seafloor in one go, so its wave is very long, and long waves cross oceans without losing much height. An impact happens at a single point, so its waves are short, and short waves burn out quickly, because every kilometre they travel the same energy is spread around a bigger circle.
+[scene lab]
+[plate openocean]
+[stage] sam
+[diagram decay] WHAT REACHES YOU
+NARRATOR (neutral, idle): So after a thousand kilometres, that two hundred metre wave is nothing like two hundred metres. In deep water it may be down to a few metres. Which sounds like good news.
+[music dread]
+[scene lab]
+[plate beach_morning]
+[stage] sam
+[diagram shoal] THE SHALLOWS
+NARRATOR (shock, idle): It is not. When a wave runs into shallow water it slows down, and the energy has nowhere to go but upwards. Something you could have stepped over out at sea stands up into a wall by the time it reaches the sand, and if your coast happens to be a bay that narrows, the wall gets taller still.
+[scene beach]
+[plate beach_morning]
+[stage] sam, kid, pal
+[shot] wide
+[world] sun
+[do] pal gaze
+[do] sam gaze
+[do] kid sitsand
+NARRATOR (neutral, point): So the next twenty minutes are a choice. Stay and watch, which is what most people will do, or leave now, while the sea still looks normal and everyone around you thinks you are overreacting.
+# ============================================ 04. Minute thirty
+[label] MINUTE 30
+[music pursuit]
+[scene beach]
+[plate beach_morning]
+[stage] sam, kid, pal
+[shot] wide
+[world] drain
+[do] sam gaze
+[do] kid pickup
+[do] pal gaze
+NARRATOR (shock, lookup): Thirty minutes in, the sea does something wrong. It leaves. The water pulls back hundreds of metres, and suddenly the seabed is bare, and there are fish flapping about on the sand.
+[scene beach]
+[plate beach_morning]
+[stage] sam, pal
+[shot] wide
+[world] drain
+[do] pal gaze
+[do] sam carrykid
+NARRATOR (shock, idle): Some people walk out to look. In 2004, in the Indian Ocean, that is exactly what killed thousands of them. You do not walk out. You pick up the kid, and you run for the hill.
+[scene hilltop]
+[plate hilltop]
+[stage] sam, kid, pal, lena
+[shot] wide
+[world] tsunami
+[do] sam gaze
+[do] kid holdon
+[do] pal gaze
+[do] lena cover
+NARRATOR (shock, lookup): Minute fifty eight. From up here you can see it come in, a rising shelf of grey water that keeps on rising, moving about as fast as a car on a normal road.
+[scene waterfront]
+[plate waterfront]
+[stage]
+[hide]
+[world] tsunami 2
+[world] debris
+NARRATOR (sad, idle): It goes over the beach, over the road, through the ground floor of every building along the front, and it keeps going, a kilometre inland, then two, with boats and cars and most of the pier travelling along inside it.
+[scene hilltop]
+[plate hilltop]
+[stage] sam, kid, pal, lena
+[shot] mid
+[world] tsunami
+[do] sam huddle
+[do] kid huddle
+[do] pal grieve
+[do] lena cover
+NARRATOR (sad, idle): And then it does it again, and again. An impact tsunami is more like a ringing than a single wave, and the second and third waves are sometimes bigger than the first.
+[list] WHAT ARRIVES, IN ORDER | The flash | The sound, 50 minutes later | The sea pulls back | The wave, then more waves
+[scene hilltop]
+[plate hilltop]
+[stage] sam, kid, pal, lena
+[shot] mid
+[world] still
+[do] sam grieve
+[do] kid holdon
+[do] pal grieve
+[do] lena cover
+NARRATOR (sad, idle): You are alive. Your town is not. And the worst part has not even started, because the worst part is not made of water.
+# ============================================ 05. Where we live
+[label] HOUR 3
+[music hollow]
+[scene lab]
+[plate coastcity]
+[stage] sam
+[diagram coastmap] WHERE WE KEEP OURSELVES
+NARRATOR (neutral, idle): Here is the arithmetic that turns one regional wave into everybody's problem. Around forty percent of all humans live within a hundred kilometres of a coast, because for most of history the sea was the road, so that is where we built the cities.
+[scene port]
+[plate port_wrecked]
+[stage] sam
+[shot] wide
+[world] debris
+[world] smoke
+[do] sam gaze
+NARRATOR (neutral, lookup): And the thing a tsunami wrecks most thoroughly is a port. The cranes, the fuel tanks, the container yards, the refineries next door. Everything that used to move by sea stops moving.
+[scene port]
+[plate port_wrecked]
+[stage] sam
+[diagram ports] THE WEB BREAKS
+NARRATOR (neutral, idle): Your phone, your medicine, the diesel in the truck that brings your food: most of it went through a port at some point. Knock out a cluster of ports on one side of an ocean and the shelves start emptying in towns that never saw a drop of water.
+[scene shop]
+[plate shop_empty]
+[stage] sam, lena
+[shot] mid
+[do] sam shop
+[do] lena shrug
+NARRATOR (sad, idle): A week later, five hundred kilometres inland, you are standing in front of an empty shelf. And you still have not met the real problem.
+# ============================================ 06. The turn
+[label] DAY 2
+[music dark]
+[scene beach]
+[plate beach_after]
+[stage] sam
+[shot] wide
+[world] ash
+[do] sam pointup
+NARRATOR (neutral, idle): Remember the hole in the ocean, and all that steam? That water did not vanish. It went up.
+[scene beach]
+[plate beach_after]
+[stage] sam
+[diagram vapour] WHAT WENT UP
+NARRATOR (shock, idle): An ocean impact throws an enormous amount of water vapour into the upper atmosphere, along with pulverised rock, and if the rock got down to the seabed, some of the crust as well. Water vapour traps heat and dust blocks the sun, and the two fight each other, and nobody is sure which one wins; that part of the science is still open.
+[scene beach]
+[plate chile_shore]
+[stage] sam
+[diagram timeline] IT HAS HAPPENED, 66 MILLION YEARS AGO, 2.5 MILLION YEARS AGO, 1908, 2013
+NARRATOR (neutral, idle): We know this happens, because it has. About two and a half million years ago a rock somewhere between one and four kilometres wide came down in the Pacific southwest of Chile, and the models put the waves on the Chilean coast at over two hundred metres. Sixty six million years ago a ten kilometre rock hit a shallow sea off what is now Mexico.
+[scene volcano]
+[plate dead_world]
+[stage] sam
+[diagram tambora] THE SKY GOES DARK
+NARRATOR (sad, idle): And it was not the wave that finished the dinosaurs. It was the sky. The rock at that site was full of sulphur, and it went up as a haze that turned the sunlight away for years, and around three quarters of all species on Earth died.
+# ============================================ 07. The honest odds
+[label] COULD THIS HAPPEN?
+[music thinking]
+[scene lab]
+[plate observatory]
+[stage] sam
+[shot] mid
+[do] sam shrug
+NARRATOR (confused, chinrub): So how likely is any of this, really?
+[scene lab]
+[plate asteroid_belt]
+[stage] sam
+[diagram neos] THE ONES WE HAVE FOUND
+NARRATOR (neutral, idle): NASA reckons there are about twenty five thousand near-Earth asteroids of a hundred and forty metres or more, and only around a third have been found so far. The kilometre-wide ones are mostly catalogued, and none of the known ones is heading our way. It is the middle sizes, the coast killers, that could still turn up unannounced.
+[scene lab]
+[plate earth_space]
+[stage] sam
+[diagram verdict] THE 2016 VERDICT
+NARRATOR (neutral, idle): In 2016 NASA and NOAA put the best modellers in one room to settle the tsunami question, and their answer was roughly this. Below about two hundred metres the ocean really does act as a cushion. Around three hundred metres the wave is real, but it kills far fewer people than the same rock landing on a city. Above five hundred metres it stops mattering where it lands.
+[scene lab]
+[plate dart_space]
+[stage] sam
+[diagram dart] DART, 2022
+NARRATOR (happy, idle): Now the hopeful part. In 2022 a spacecraft about the size of a fridge hit an asteroid called Dimorphos at six kilometres a second and shortened its orbit by about thirty two minutes. We are the first species on this planet that can see one of these coming and move it.
+[scene lab]
+[plate observatory]
+[stage] sam
+[diagram neos] THE CATCH
+NARRATOR (neutral, idle): The catch is time. A nudge like that only works if you do it years ahead. Which means the most powerful weapon we have against an asteroid is not a rocket. It is a telescope.
+# ============================================ 08. Sting
+[music off]
+[scene beach]
+[plate beach_after]
+[stage] sam, kid
+[shot] mid
+[world] ash
+[do] sam huddle
+[do] kid huddle
+NARRATOR (neutral, idle): So what actually happens if an asteroid hits the Earth? For a small one, nothing you would notice. For a three hundred metre rock in the sea, a wave aimed at exactly the places we chose to live in, and then a year of empty shelves for people who never saw the water.
+[scene lab]
+[plate observatory]
+[stage] sam, kid
+[shot] mid
+[do] sam pointup
+[do] kid pointup
+NARRATOR (neutral, lookup): And the bit nobody likes saying out loud: the odds of this happening this year are tiny. The odds of it happening eventually are a hundred percent. The only real question is whether anyone is looking up when it does.
+[scene beach]
+[plate beach_morning]
+[stage] sam, kid
+[shot] wide
+[world] sun
+[do] sam gaze
+[do] kid sitsand
+NARRATOR (neutral, idle): So next time you are on a beach and the sea is flat, look at the horizon for one second. Then tell me in the comments: would you run, or would you walk out to look?
+[end] WOULD YOU RUN? | Subscribe for more.
+[note] Educational entertainment. Figures from the 2016 NASA/NOAA asteroid-generated-tsunami workshop, NASA NEO surveys, the DART mission and published Eltanin impact studies; the scenario is hypothetical.

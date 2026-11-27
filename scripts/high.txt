@@ -1,0 +1,947 @@
+TITLE: When Did Humans First Get High?
+PLATES: high
+COVER: WHEN DID HUMANS | FIRST GET HIGH? | (older than you think)
+FORMAT: 16x9
+STYLE: inkline
+CAMERA: off
+COLOUR: vivid
+CAPTIONS: off
+MUSIC: playful
+SOUNDS: on
+VOICE: narrator | eleven:Eric
+PACE: 0.95
+CAST: grug | stick | short | black | pale | loincloth
+CAST: una | skirt | long | black | pale | gatherer
+CAST: bo | stick | curly | brown | pale | hides | beard
+CAST: kid | child | short | black | tan | loincloth
+CAST: doc | stick | short | brown | pale | labcoat | glasses
+CAST: indy | stick | short | brown | tan | explorer
+CAST: dan | stick | short | black | pale | hoodieblue
+CAST: sham | stick | long | black | tan | shaman
+CAST: ea | stick | short | black | olive | sumerian | beard
+CAST: ra | stick | short | black | bronze | egyptian
+CAST: nikos | stick | curly | black | olive | toga | beard
+CAST: kalli | skirt | bun | black | olive | toga
+# "When Did Humans First Get High?" - documentary storyteller cut: second-person cold open,
+# conversational, contractions allowed, short punchy lines mixed with longer ones, a wild
+# theory, a reality check, a mid-video subscribe. ONE OR TWO SENTENCES PER BEAT.
+# Not medical advice and not an invitation: several of these plants are deadly.
+# Facts (checked): Raqefet Cave (Israel), Natufians, ~13,000-year-old residue of brewed
+# wheat/barley beer in stone mortars, linked to funerary feasting (Liu et al. 2018); Jiahu
+# (China), ~9,000-year-old mixed drink of rice, honey and fruit (McGovern et al. 2004);
+# Bossou, Guinea: wild chimpanzees drink fermented raffia palm sap with leaf sponges
+# (Hockings et al. 2015); the marula-drunk elephant story was argued to be a myth (Morris et
+# al. 2006); Tasmanian wallabies eating opium poppies and making crop circles (2009 report);
+# reindeer and fly agaric mushrooms (Siberian folklore and observation); dolphins nibbling
+# pufferfish filmed for the BBC (2013, anecdotal); Ronald K. Siegel, Intoxication (1989):
+# the "fourth drive"; Robert Dudley's "drunken monkey" idea; Shanidar "flower burial"
+# pollen now thought to come from burrowing rodents or bees; Cueva de los Murcielagos
+# (Spain): directly dated opium poppy capsules ~6,200 years old in grass bags with burials;
+# Shumla Caves (Texas): peyote buttons ~5,700 years old; Jirzankal cemetery (Pamirs, China),
+# ~2,500 years old: wooden braziers with burned high-THC cannabis, harps in the graves
+# (Ren et al. 2019); Es Carritx (Menorca), ~3,000 years: hair in sealed wood/antler tubes
+# with atropine, scopolamine and ephedrine (Guerra-Doce et al. 2023); Mesoamerican
+# mushroom stones up to ~3,000 years old; Cueva del Chileno (Bolivia) ~1,000-year-old
+# ritual bundle of three fox snouts with DMT, harmine, bufotenine and cocaine traces
+# (Miller et al. 2019); ayahuasca combines a vine and a leaf; Egyptian blue lotus art;
+# the Sumerian "joy plant" name is a doubtful translation; Eleusinian Mysteries, kykeon,
+# secrecy on pain of death; ergot found in a cup and between a dead man's teeth at Mas
+# Castellar de Ponts, Spain (debated); Terence McKenna, Food of the Gods (1992): the
+# "stoned ape" idea - rejected by most scientists; psilocybin grows new neural connections
+# in mice (Shao et al. 2021).
+# ============================================ cold open
+[scene cave]
+[plate pl_raqefet]
+[stage] una
+[world] off
+[do] una wildgrain mortarpound@crouched
+[shot] wide
+[move] still
+NARRATOR (neutral): Imagine it's thirteen thousand years ago, and you're crouched in a cave on a hillside in what is now Israel.
+[scene cave]
+[plate pl_raqefet]
+[stage] grug, una
+[world] off
+[do] grug mourn
+[do] una mortarpound
+[shot] wide
+[move] still
+NARRATOR (neutral): Someone important has died, and the whole band is getting ready for a farewell feast.
+[scene cave]
+[plate pl_raqefet]
+[stage] una
+[world] off
+[do] una mortarpound
+[shot] mid
+[move] still
+NARRATOR (neutral): You're pounding wild wheat into a hole carved straight into the cave floor.
+[world] off
+[do] una mortarbubble
+[shot] wide
+[move] still
+NARRATOR (neutral): You add water. You wait a few days. It starts to bubble, and it starts to smell a little funny.
+[world] off
+[do] una firstsip
+[shot] mid
+[move] still
+NARRATOR (neutral): You take a sip. And something strange happens inside your head.
+[scene cave]
+[plate pl_raqefet]
+[stage] doc
+[world] off
+[cue] beer | label 13,000-YEAR-OLD BEER
+[do] doc residuescrape
+[shot] wide
+[move] still
+NARRATOR (neutral): Thousands of years later, scientists scraped those stone holes and found the chemical leftovers of beer.
+[scene lab]
+[plate pl_lab]
+[stage] doc
+[world] off
+[do] doc beertimeline
+[shot] wide
+[move] still
+NARRATOR (neutral): The oldest beer ever found. Brewed before farms, before towns, before anyone had written a single word.
+[world] off
+[do] doc pointup
+[shot] mid
+[move] still
+NARRATOR (neutral): And here's the thing. That beer isn't the beginning of this story. Not even close.
+[scene cave]
+[plate pl_cave_slab]
+[stage] grug
+[world] off
+[do] grug thinkspiral timelinepush@farming
+[shot] wide
+[move] still
+NARRATOR (neutral): Because the urge to change how your own mind feels might be older than farming, older than language, and maybe even older than humans.
+[world] off
+[do] grug whisper
+[shot] mid
+[move] still
+NARRATOR (neutral): And there's one theory about it so wild that most scientists won't touch it.
+[world] off
+[do] grug pointup
+[shot] mid
+[move] still
+NARRATOR (neutral): We'll get there. Stay with me.
+[title] WHEN DID HUMANS | FIRST GET HIGH?
+# ============================================ animals
+[scene field]
+[plate ad_meadow_green]
+[stage] doc
+[world] off
+[label] ANIMALS DO IT TOO
+[do] doc shrug
+[shot] mid
+[move] still
+NARRATOR (neutral): Before we even talk about people, let's talk about animals. Because a lot of them do this too.
+[scene field]
+[plate s_tundra_day]
+[stage] doc
+[world] off
+[cue] fly | label FLY AGARIC
+[do] doc reindeermush
+[shot] wide
+[move] still
+NARRATOR (neutral): In Siberia, reindeer go looking for a bright red mushroom with white spots called fly agaric.
+[world] off
+[do] doc reindeerwobble
+[shot] wide
+[move] still
+NARRATOR (neutral): They eat it, and then they stagger around, twitch their heads and run in strange little circles.
+[scene field]
+[plate ad_farm_field]
+[stage] doc
+[world] off
+[cue] Tasmania | label TASMANIA
+[do] doc wallabypoppy
+[shot] wide
+[move] still
+NARRATOR (neutral): In Tasmania, wallabies have broken into fields of opium poppies grown for medicine.
+[world] off
+[do] doc wallabycircle
+[shot] wide
+[move] still
+NARRATOR (neutral): They munched the poppies, then hopped around in circles, flattening the crop.
+[world] off
+[do] doc cropreport
+[shot] wide
+[move] still
+NARRATOR (neutral): The farmers called them crop circles. A government report actually had to mention the wallabies.
+[scene forest]
+[plate pl_sulawesi]
+[stage] doc
+[world] off
+[do] doc jaguarvine
+[shot] wide
+[move] still
+NARRATOR (neutral): In the Amazon, jaguars have been filmed chewing on a vine that people use in a famous hallucinogenic brew.
+[world] off
+[do] doc jaguarroll
+[shot] wide
+[move] still
+NARRATOR (neutral): After chewing it, they roll around on the ground like house cats with catnip.
+[scene field]
+[plate s_nile_marsh]
+[stage] doc
+[world] off
+[do] doc dolphinsea
+[shot] wide
+[move] still
+NARRATOR (neutral): And then there are the dolphins.
+[world] off
+[do] doc dolphinpass
+[shot] wide
+[move] still
+NARRATOR (neutral): A film crew caught young dolphins gently chewing a pufferfish, then passing it to a friend.
+[world] off
+[do] doc dolphinpass dolphinfloat@float
+[shot] wide
+[move] still
+NARRATOR (neutral): The pufferfish releases a tiny dose of poison. And the dolphins float at the surface, staring at their own reflections.
+[world] off
+[do] doc shrug
+[shot] mid
+[move] still
+NARRATOR (neutral): Nobody knows for sure if they were getting high. But it really looked like they were.
+[scene field]
+[plate ad_meadow_green]
+[stage] doc
+[world] off
+[do] doc elephantmyth
+[shot] wide
+[move] still
+NARRATOR (neutral): Now, you may have heard that elephants get drunk on fallen marula fruit. That one is probably a myth.
+[world] off
+[do] doc elephantfruitpile
+[shot] wide
+[move] still
+NARRATOR (neutral): Scientists worked out an elephant would need to eat a mountain of rotten fruit, very fast, to feel anything.
+[scene forest]
+[plate ad_forest_floor]
+[stage] doc
+[world] off
+[do] doc chimpcousin
+[shot] wide
+[move] still
+NARRATOR (neutral): But our closest cousins? They really do drink.
+[world] off
+[cue] Guinea | label PALM WINE
+[do] doc palmtap toast@ferments
+[shot] wide
+[move] still
+NARRATOR (neutral): In Guinea, villagers collect sweet palm sap in plastic containers up in the trees, and it ferments into palm wine.
+[world] off
+[do] doc chimpsponge
+[shot] wide
+[move] still
+NARRATOR (neutral): Wild chimpanzees climb up, chew leaves into a sponge, dip it in, and suck out the wine.
+[world] off
+[do] doc chimpsleepy
+[shot] wide
+[move] still
+NARRATOR (neutral): Some of them drink enough to look clearly tipsy. Then they go to sleep.
+[scene lab]
+[plate pl_lab]
+[stage] doc
+[world] off
+[do] doc readbook
+[shot] wide
+[move] still
+NARRATOR (neutral): A scientist named Ronald Siegel spent years studying animals like these.
+[world] off
+[cue] drive | label THE FOURTH DRIVE
+[do] doc drivechart
+[shot] wide
+[move] still
+NARRATOR (neutral): He came to a bold conclusion. That wanting to change your mind might be a basic drive, like hunger, thirst and love.
+[world] off
+[do] doc readbook fruitape@ape
+[shot] wide
+[move] still
+NARRATOR (neutral): Another scientist thinks our love of alcohol started when our ape ancestors ate ripe, fermenting fruit off the forest floor.
+[world] off
+[do] doc fruitsmell
+[shot] wide
+[move] still
+NARRATOR (neutral): Ripe fruit smelled of alcohol. And ripe fruit meant sugar, energy, and survival.
+[scene field]
+[plate ad_meadow_green]
+[stage] grug
+[world] off
+[do] grug pickmushroom
+[shot] wide
+[move] still
+NARRATOR (neutral): So when the first humans found plants that did strange things to their heads, they weren't inventing something new.
+[world] off
+[do] grug sniffplant
+[shot] mid
+[move] still
+NARRATOR (neutral): They were following a very, very old instinct.
+# ============================================ the evidence problem
+[scene cave]
+[plate pl_dig]
+[stage] indy
+[world] off
+[label] THE PROBLEM
+[pop question above]
+[do] indy shrug
+[shot] mid
+[move] still
+NARRATOR (neutral): So when did humans start? Honestly, we'll probably never know the exact moment.
+[world] off
+[do] indy dig_nothing
+[shot] wide
+[move] still
+NARRATOR (neutral): Because getting high leaves almost nothing behind.
+[world] off
+[do] indy rotaway
+[shot] wide
+[move] still
+NARRATOR (neutral): Leaves rot. Smoke drifts away. Mushrooms turn to mush. Even bones crumble to dust.
+[world] off
+[do] indy luckyfinds
+[shot] wide
+[move] still
+NARRATOR (neutral): To find proof, archaeologists need a lucky accident. Sticky residue in a sealed pot. Seeds in a dry cave. Hair that never rotted.
+[world] off
+[do] indy pointup
+[shot] mid
+[move] still
+NARRATOR (neutral): And some famous finds turned out to be wrong.
+[scene cave]
+[plate pl_dig]
+[stage] indy
+[world] off
+[do] indy flowergrave
+[shot] wide
+[move] still
+NARRATOR (neutral): In Iraq, a Neanderthal grave was once called the flower burial, full of pollen from medicinal plants.
+[world] off
+[do] indy gerbilpollen
+[shot] wide
+[move] still
+NARRATOR (neutral): Today, many experts think little burrowing rodents carried the pollen in much later.
+[world] off
+[do] indy iceberg
+[shot] wide
+[move] still
+NARRATOR (neutral): So every real find is just the tip of the iceberg. The habit was almost certainly older than the evidence.
+# ============================================ the oldest evidence
+[scene lab]
+[plate pl_lab]
+[stage] doc
+[world] off
+[label] THE OLDEST PROOF
+[do] doc cluewall
+[shot] wide
+[move] still
+NARRATOR (neutral): With that in mind, here's what we actually have.
+[scene cave]
+[plate pl_cave_hands]
+[stage] indy
+[world] off
+[do] indy grassbag
+[shot] wide
+[move] still
+NARRATOR (neutral): In a cave in southern Spain, people buried their dead with little woven grass bags.
+[world] off
+[cue] opium | label OPIUM POPPIES
+[do] indy poppypod
+[shot] wide
+[move] still
+NARRATOR (neutral): Inside some bags were the seed heads of opium poppies, about six thousand two hundred years old.
+[scene field]
+[plate s_savanna_dusk]
+[stage] indy
+[world] off
+[cue] Texas | label PEYOTE
+[do] indy dig_nothing peyotebutton@peyote
+[shot] wide
+[move] still
+NARRATOR (neutral): In a rock shelter in Texas, archaeologists found little peyote buttons from a cactus, dated to about five thousand seven hundred years ago.
+[scene field]
+[plate s_savanna_dusk]
+[stage] sham
+[world] off
+[do] sham peyoteceremony spiritcall@sacred
+[shot] wide
+[move] still
+NARRATOR (neutral): And peyote is still used in ceremonies today, by people who see it as sacred medicine, not a party drug.
+[scene field]
+[plate s_tundra_night]
+[stage] indy
+[world] off
+[do] indy mountaingrave
+[shot] wide
+[move] still
+NARRATOR (neutral): High in the mountains of western China, there is a cemetery about two and a half thousand years old.
+[world] off
+[do] indy brazierfind
+[shot] wide
+[move] still
+NARRATOR (neutral): In the tombs, archaeologists found wooden bowls with burned stones inside.
+[scene lab]
+[plate pl_lab]
+[stage] doc
+[world] off
+[cue] cannabis | label CANNABIS
+[do] doc cannabischem
+[shot] wide
+[move] still
+NARRATOR (neutral): The stones were coated in burned cannabis. And not the weak kind. A strong variety.
+[scene cave]
+[plate pl_cave_fire]
+[stage] sham
+[world] off
+[do] sham smokefuneral
+[shot] wide
+[move] still
+NARRATOR (neutral): So picture the funeral. Smoke rising in a closed tent. Mourners breathing it in.
+[world] off
+[do] sham harpplay
+[shot] wide
+[move] still
+NARRATOR (neutral): And the graves also held harps. Music, smoke and grief, all at once.
+[scene cave]
+[plate pl_cave_fire]
+[stage] indy
+[world] off
+[cue] Menorca | label MENORCA
+[do] indy torchcave
+[shot] wide
+[move] still
+NARRATOR (neutral): Now go west, to the island of Menorca in Spain, about three thousand years ago.
+[world] off
+[do] indy tubefind
+[shot] wide
+[move] still
+NARRATOR (neutral): Deep in a cave, people hid small sealed tubes carved from wood and antler.
+[world] off
+[do] indy hairlock
+[shot] mid
+[move] still
+NARRATOR (neutral): Inside, there were locks of human hair.
+[scene lab]
+[plate pl_lab]
+[stage] doc
+[world] off
+[do] doc hairtest
+[shot] wide
+[move] still
+NARRATOR (neutral): When scientists tested that hair, they found chemicals from plants like henbane and mandrake.
+[scene cave]
+[plate pl_cave_fire]
+[stage] sham
+[world] off
+[do] sham flyvision
+[shot] wide
+[move] still
+NARRATOR (neutral): Those plants can cause wild visions, delirium, and the feeling of flying out of your own body.
+[world] off
+[do] sham skullwarn
+[shot] wide
+[move] still
+NARRATOR (neutral): They can also kill you. These were not toys. Only a specialist would have dared to use them.
+[scene library]
+[plate pl_museum]
+[stage] doc
+[world] off
+[do] doc mushstone
+[shot] wide
+[move] still
+NARRATOR (neutral): In the Americas, people carved stones shaped like mushrooms, some of them about three thousand years old.
+[scene forest]
+[plate pl_sulawesi]
+[stage] indy
+[world] off
+[cue] Bolivia | label BOLIVIA
+[do] indy foxbag
+[shot] wide
+[move] still
+NARRATOR (neutral): And in Bolivia, a cave held a leather bag about a thousand years old, sewn from three fox snouts.
+[world] off
+[cue] ayahuasca | label AYAHUASCA
+[do] indy bagopen
+[shot] wide
+[move] still
+NARRATOR (neutral): Inside were traces of several mind-altering plants, including the ones used to make ayahuasca.
+[scene forest]
+[plate pl_sulawesi]
+[stage] sham
+[world] off
+[do] sham vineleaf
+[shot] wide
+[move] still
+NARRATOR (neutral): Ayahuasca is a jungle brew that only works if you combine one vine with one leaf, prepared just right.
+[world] off
+[do] sham vinealone
+[shot] mid
+[move] still
+NARRATOR (neutral): Either one alone does almost nothing.
+[world] off
+[do] sham plantmaze
+[shot] wide
+[move] still
+NARRATOR (neutral): Out of tens of thousands of plants in the rainforest, someone found that exact pair.
+[world] off
+[do] sham plantwhisper
+[shot] wide
+[move] still
+NARRATOR (neutral): Ask how, and many Amazon healers will tell you the plants themselves explained it.
+# ============================================ religion
+[scene cave]
+[plate pl_cave_slab]
+[stage] grug
+[world] off
+[label] THE SACRED PLANTS
+[do] grug pointup
+[shot] mid
+[move] still
+NARRATOR (neutral): Here's something that surprises almost everyone.
+[world] off
+[do] grug threecards
+[shot] wide
+[move] still
+NARRATOR (neutral): Nearly all of this oldest evidence isn't about partying. It's about funerals, ceremonies and gods.
+[scene cave]
+[plate pl_dig]
+[stage] indy
+[world] off
+[do] indy gravetrio
+[shot] wide
+[move] still
+NARRATOR (neutral): The poppies were in graves. The cannabis was in tombs. The hair was hidden with the dead.
+[scene cave]
+[plate pl_lascaux]
+[stage] sham
+[world] off
+[do] sham spiritcall
+[shot] wide
+[move] still
+NARRATOR (neutral): Over and over, in places that never met, people used these plants to talk to spirits, ancestors and gods.
+[world] off
+[do] sham visionwall
+[shot] wide
+[move] still
+NARRATOR (neutral): Some researchers think these strange experiences may have helped shape the very first religions.
+[scene cave]
+[plate pl_cave_fire]
+[stage] sham
+[world] off
+[do] sham tribetell
+[shot] wide
+[move] still
+NARRATOR (neutral): Imagine a healer coming back from a vision and telling the tribe, with total certainty: there is another world.
+[scene lab]
+[plate pl_lab]
+[stage] doc
+[world] off
+[do] doc shrug
+[shot] mid
+[move] still
+NARRATOR (neutral): That's a big idea. And most historians would say it's only one possible piece of the puzzle.
+# ============================================ reality check + subscribe
+[scene cave]
+[plate pl_cave_slab]
+[stage] grug
+[world] off
+[label] REALITY CHECK
+[do] grug pointup
+[shot] mid
+[move] still
+NARRATOR (neutral): So, a quick reality check.
+[scene living]
+[plate s_bedroom_night]
+[stage] dan
+[world] off
+[do] dan phonefake
+[shot] wide
+[move] still
+NARRATOR (neutral): A lot of what you see online about ancient drugs is exaggerated, or just made up.
+[scene cave]
+[plate pl_cave_fire]
+[stage] sham
+[world] off
+[do] sham skullwarn
+[shot] wide
+[move] still
+NARRATOR (neutral): And many of these plants are deadly poisons. Ancient specialists spent lifetimes learning them. And people still died.
+[scene cave]
+[plate pl_cave_slab]
+[stage] grug
+[world] off
+[do] grug pointup wincheer@subscribe
+[shot] mid
+[move] still
+NARRATOR (neutral): By the way, if you're enjoying this, hit like and subscribe. It helps the channel more than you think.
+# ============================================ alcohol
+[scene cave]
+[plate pl_cave_slab]
+[stage] grug
+[world] off
+[label] ALCOHOL
+[do] grug cheersbowl
+[shot] wide
+[move] still
+NARRATOR (neutral): Now let's talk about the drug humans love most. Alcohol.
+[scene field]
+[plate pl_jiahu]
+[stage] una
+[world] off
+[cue] Jiahu | label JIAHU, 9,000 YEARS
+[do] una wildgrain jiahubrew@mixed
+[shot] wide
+[move] still
+NARRATOR (neutral): In China, at a village called Jiahu, people mixed rice, honey and fruit and let it ferment about nine thousand years ago.
+[scene lab]
+[plate pl_lab]
+[stage] doc
+[world] off
+[do] doc jarresidue
+[shot] wide
+[move] still
+NARRATOR (neutral): Archaeologists found the residue inside their clay jars.
+[scene cave]
+[plate pl_raqefet]
+[stage] una
+[world] off
+[do] una mortarbubble
+[shot] wide
+[move] still
+NARRATOR (neutral): And remember the thirteen-thousand-year-old beer in that cave in Israel?
+[scene field]
+[plate pl_wheat]
+[stage] una
+[world] off
+[do] una wildgrain
+[shot] wide
+[move] still
+NARRATOR (neutral): Those brewers weren't even farmers yet. They collected wild grain and still found a way to brew.
+[scene field]
+[plate pl_wheat]
+[stage] grug
+[world] off
+[cue] bread | label BEER BEFORE BREAD?
+[do] grug beervsbread
+[shot] wide
+[move] still
+NARRATOR (neutral): That led to one of the funniest debates in archaeology. The beer before bread idea.
+[world] off
+[do] grug farmforbeer
+[shot] wide
+[move] still
+NARRATOR (neutral): Maybe people didn't start farming grain to bake bread. Maybe they started farming it to make beer.
+[scene field]
+[plate pl_wheat]
+[stage] grug
+[world] off
+[do] grug shrug
+[shot] mid
+[move] still
+NARRATOR (neutral): Most experts think that's going too far. You can't live on beer.
+[scene cave]
+[plate pl_raqefet]
+[stage] grug
+[world] off
+[do] grug feastgroup
+[shot] wide
+[move] still
+NARRATOR (neutral): But beer and feasts did help bring people together, and that may have helped early farming spread.
+# ============================================ ancient civilizations
+[scene library]
+[plate pl_mesopotamia]
+[stage] ea
+[world] off
+[label] WRITTEN DOWN
+[do] ea readtablet
+[shot] wide
+[move] still
+NARRATOR (neutral): Once people started writing, the mind-altering plants showed up everywhere.
+[world] off
+[cue] Ninkasi | label NINKASI
+[do] ea beerpay
+[shot] wide
+[move] still
+NARRATOR (neutral): In Mesopotamia, beer was so important that workers were paid in it, and there was a goddess of beer, Ninkasi.
+[world] off
+[do] ea poppyquestion
+[shot] wide
+[move] still
+NARRATOR (neutral): You may have read that the Sumerians called the poppy the joy plant. That translation is very shaky.
+[scene library]
+[plate pl_egypt_hall]
+[stage] ra
+[world] off
+[cue] lily | label BLUE LILY
+[do] ra bluelotus
+[shot] wide
+[move] still
+NARRATOR (neutral): In Egypt, artists painted one flower again and again. The blue water lily.
+[world] off
+[do] ra bluelotus lotuswine@soaked
+[shot] wide
+[move] still
+NARRATOR (neutral): It's on tomb walls, on jewellery, in the hands of kings and gods. Some think it was soaked in wine for a gentle, dreamy effect.
+[scene field]
+[plate pl_rooftop]
+[stage] nikos
+[world] off
+[label] THE GREEK SECRET
+[do] nikos shhh
+[shot] wide
+[move] still
+NARRATOR (neutral): And then there's ancient Greece. And the most famous secret in the ancient world.
+[world] off
+[cue] Eleusis | label ELEUSIS
+[do] nikos procession
+[shot] wide
+[move] still
+NARRATOR (neutral): For almost two thousand years, thousands of people walked every autumn to a town called Eleusis.
+[scene cave]
+[plate pl_cave_fire]
+[stage] kalli
+[world] off
+[cue] kykeon | label KYKEON
+[do] kalli kykeondrink
+[shot] wide
+[move] still
+NARRATOR (neutral): After days of fasting, they entered a dark hall and drank a special drink called the kykeon.
+[world] off
+[do] kalli secretcut
+[shot] wide
+[move] still
+NARRATOR (neutral): What they saw inside was so secret that telling anyone could get you executed.
+[world] off
+[do] kalli lightburst
+[shot] wide
+[move] still
+NARRATOR (neutral): And the people who took part described the same thing. They lost their fear of death.
+[scene library]
+[plate pl_museum]
+[stage] nikos
+[world] off
+[do] nikos bustpair
+[shot] wide
+[move] still
+NARRATOR (neutral): The famous thinkers Plato and Cicero are thought to have been initiated.
+[scene cave]
+[plate pl_cave_fire]
+[stage] kalli
+[world] off
+[do] kalli kykeonrecipe
+[shot] wide
+[move] still
+NARRATOR (neutral): So what was in the drink? Barley, water and mint, according to an old hymn.
+[scene lab]
+[plate pl_lab]
+[stage] doc
+[world] off
+[cue] ergot | label ERGOT
+[do] doc ergotgrain
+[shot] wide
+[move] still
+NARRATOR (neutral): But barley can get infected with a dark fungus called ergot. And LSD was first made from chemicals found in ergot.
+[scene library]
+[plate pl_museum]
+[stage] indy
+[world] off
+[do] indy ergotcup
+[shot] wide
+[move] still
+NARRATOR (neutral): At a Greek-style shrine in Spain, archaeologists found ergot inside a cup, and stuck between a dead man's teeth.
+[world] off
+[do] indy shrug
+[shot] mid
+[move] still
+NARRATOR (neutral): Did that prove the kykeon was psychedelic? No. Historians still argue about it. But it's a very interesting clue.
+# ============================================ the wild theory
+[scene cave]
+[plate pl_cave_slab]
+[stage] grug
+[world] off
+[label] THE WILD THEORY
+[do] grug whisper
+[shot] mid
+[move] still
+NARRATOR (neutral): And now, the theory I promised you. The one that makes scientists roll their eyes.
+[scene lab]
+[plate pl_lab]
+[stage] doc
+[world] off
+[cue] stoned | label THE STONED APE
+[do] doc readbook
+[shot] wide
+[move] still
+NARRATOR (neutral): It's called the stoned ape theory. It was made famous by a writer named Terence McKenna in 1992.
+[scene field]
+[plate s_savanna_dusk]
+[stage] bo
+[world] off
+[do] bo followherd
+[shot] wide
+[move] still
+NARRATOR (neutral): Picture Africa, around two million years ago. Our early ancestors are following herds of grazing animals.
+[world] off
+[do] bo dungmush
+[shot] wide
+[move] still
+NARRATOR (neutral): Where there are herds, there's dung. And in that dung, certain mushrooms grow.
+[world] off
+[do] bo mushroomhold
+[shot] mid
+[move] still
+NARRATOR (neutral): Magic mushrooms.
+[world] off
+[do] bo mushroomeat
+[shot] wide
+[move] still
+NARRATOR (neutral): McKenna said our ancestors ate them, again and again, for thousands of generations.
+[world] off
+[do] bo mushroomvision
+[shot] wide
+[move] still
+NARRATOR (neutral): Small doses, he claimed, made them sharper hunters. Bigger doses brought visions, bonding, and maybe even the first words.
+[scene lab]
+[plate pl_lab]
+[stage] doc
+[world] off
+[do] doc brainswell
+[shot] wide
+[move] still
+NARRATOR (neutral): And that, he said, is why the human brain suddenly grew so big.
+[scene field]
+[plate s_savanna_dusk]
+[stage] bo
+[world] off
+[do] bo shrug dungsurprise@hungry
+[shot] wide
+[move] still
+NARRATOR (neutral): So in his story, we became human because a hungry ape ate a mushroom out of a pile of dung.
+[scene lab]
+[plate pl_lab]
+[stage] doc
+[world] off
+[do] doc wavesno
+[shot] mid
+[move] still
+NARRATOR (neutral): Now, most scientists say this doesn't work.
+[world] off
+[do] doc dnano
+[shot] wide
+[move] still
+NARRATOR (neutral): You can't pass a drug trip to your children through your genes. And there's no fossil evidence for any of it.
+[world] off
+[do] doc pointup
+[shot] mid
+[move] still
+NARRATOR (neutral): But a few parts are oddly hard to throw away.
+[world] off
+[do] doc neurongrow
+[shot] wide
+[move] still
+NARRATOR (neutral): Experiments in mice found that the main chemical in these mushrooms helps brain cells grow new connections.
+[world] off
+[do] doc mushroomexpert
+[shot] wide
+[move] still
+NARRATOR (neutral): And a few respected mushroom experts say the idea, at least in a softer form, deserves a closer look.
+[scene field]
+[plate s_savanna_dusk]
+[stage] bo
+[world] off
+[do] bo shrug mushroomhold@refuses
+[shot] wide
+[move] still
+NARRATOR (neutral): Is the stoned ape theory true? Probably not. But that's exactly why it refuses to die.
+# ============================================ the answer
+[scene cave]
+[plate pl_cave_slab]
+[stage] grug
+[world] off
+[label] THE ANSWER
+[pop question above]
+[do] grug thinkspiral
+[shot] mid
+[move] still
+NARRATOR (neutral): So, when did humans first get high?
+[scene cave]
+[plate pl_dig]
+[stage] indy
+[world] off
+[do] indy dig_nothing
+[shot] wide
+[move] still
+NARRATOR (neutral): The honest answer is, before we have any way to prove it.
+[scene lab]
+[plate pl_lab]
+[stage] indy
+[world] off
+[do] indy timelinepush
+[shot] wide
+[move] still
+NARRATOR (neutral): Every few years, a new find pushes the date further back.
+[world] off
+[do] indy worldmap
+[shot] wide
+[move] still
+NARRATOR (neutral): What we do know is that almost every culture on Earth found the plants, mushrooms or drinks that grew around them.
+[scene cave]
+[plate pl_lascaux]
+[stage] sham
+[world] off
+[do] sham spiritcall
+[shot] wide
+[move] still
+NARRATOR (neutral): And most of them didn't treat it as a party. They treated it as something sacred, and something dangerous.
+[scene cave]
+[plate pl_cave_fire]
+[stage] sham
+[world] off
+[do] sham mourn4
+[shot] wide
+[move] still
+NARRATOR (neutral): They used it to mourn the dead, to heal, to celebrate, and to try to understand the universe.
+[scene lab]
+[plate pl_lab]
+[stage] doc
+[world] off
+[do] doc clinictrial
+[shot] wide
+[move] still
+NARRATOR (neutral): Today, scientists are carefully testing some of these old substances as medicine, in hospitals, with doctors watching every step.
+[world] off
+[do] doc circleback
+[shot] wide
+[move] still
+NARRATOR (neutral): Which means in a strange way, modern science is circling back to what some ancient healers already believed.
+[scene cave]
+[plate pl_raqefet]
+[stage] una
+[world] off
+[do] una mortarbubble firstsip@lifted
+[shot] wide
+[move] still
+NARRATOR (neutral): And somewhere in that cave in Israel, thirteen thousand years ago, someone lifted a stone bowl of the first beer, took a careful sip,
+[world] off
+[do] una ohthat
+[shot] mid
+[move] still
+NARRATOR (neutral): and thought the same thing billions of people have thought ever since.
+[world] off
+[do] una ohthat2
+[shot] mid
+[move] still
+NARRATOR (neutral): Oh. That's something.
+[scene cave]
+[plate pl_cave_slab]
+[stage] grug
+[world] off
+[do] grug readcomments wincheer@subscribe
+[shot] mid
+[move] still
+NARRATOR (neutral): Tell me in the comments: what surprised you most? And if you liked this, subscribe for more strange history.
+[music off]
+[plate pl_cave_slab]
+[end] WHEN DID HUMANS FIRST GET HIGH? | What surprised you most? Tell me in the comments.

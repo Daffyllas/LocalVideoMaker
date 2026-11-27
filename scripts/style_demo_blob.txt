@@ -1,0 +1,25 @@
+TITLE: Blob
+FORMAT: 16x9
+STYLE: inkline
+CAPTIONS: pop
+MUSIC: playful
+NARRATOR BODY: sam
+CAST: sam | round | bald
+CAST: jo | round | long | black
+
+[scene living]
+[stage] sam
+[shot] mid
+NARRATOR (focused, idle): This is the cartoon style. The body has clothes on it now.
+
+[scene living]
+[stage] sam, jo
+[shot] mid
+NARRATOR (happy, point): A neck, hands that point where the arm points, and shoes.
+
+[scene street]
+[stage] sam
+[shot] wide
+NARRATOR (shock, jawdrop): The old stick figure is still there if you want it.
+
+[end] SAME ENGINE | one dict of numbers

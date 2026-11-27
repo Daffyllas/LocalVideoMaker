@@ -1,0 +1,67 @@
+TITLE: Eleven Minutes
+COVER: HE HAD ELEVEN MINUTES | AND ONE PLAN | AND THEN FOUR MORE PLANS
+FORMAT: 16x9
+STYLE: sketch
+CAPTIONS: pop
+MUSIC: strut
+SOUNDS: on
+NARRATOR BODY: sam
+CAST: sam | stick | short | brown | tan
+CAST: sam | shoes:runner | wrist:watch
+
+[scene bedroom]
+[stage] sam
+[shots] close | wide on eleven
+NARRATOR (shut, sitbed): He woke up with eleven minutes to get across town.
+
+[scene street]
+[stage] sam
+[prop] bin | bin | 20 | 92 | 12
+[prop] cone | cone | 62 | 92 | 9
+[shots] wide | mid on plan
+NARRATOR (focused, run): Plan one was running, which lasted about a street.
+
+[shots] close | mid on bin
+[anim] bin | rot | -40 | on over | 0.3
+[anim] bin | x | 30 | on over | 0.4
+NARRATOR (panic, rush): He went over a bin.
+
+[scene garage]
+[stage] sam
+[prop] bike | bike | 70 | 92 | 13
+[anim] bike | rot | -22 | on flat | 0.4
+[shots] mid | close on flat
+NARRATOR (focused, point): Plan two was the bike. The bike had a flat.
+
+[scene parking]
+[stage] sam
+[prop] car | car | 72 | 92 | 15
+[shots] wide | close on start
+NARRATOR (strain, startcar): Plan three was the car, which did not start.
+
+[anim] car | rot | 4 | on again | 0.2
+NARRATOR (rage, rage): He tried again.
+
+[scene street]
+[stage] sam
+[prop] bus | car | 118 | 92 | 17
+[anim] bus | x | -22 | on past | 1.8
+[shots] wide | close on past
+NARRATOR (shock, lookup): Plan four went past without stopping.
+
+[scene street]
+[stage] sam
+[prop] cat | cat | 62 | 92 | 11
+[shots] mid | close on cat
+NARRATOR (confused, point): Plan five was a cat, and was never really a plan.
+
+[scene meeting]
+[stage] sam
+[prop] table | longtable | 50 | 92 | 16
+[shots] wide on made | mid | close
+NARRATOR (exhausted, collapse): He made it with forty seconds to spare.
+
+[shots] close | wide on cancelled
+NARRATOR (dead, lie): The meeting was cancelled at nine.
+
+[end] ELEVEN MINUTES | forty seconds to spare

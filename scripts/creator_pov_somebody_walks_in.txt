@@ -1,0 +1,30 @@
+TITLE: POV Somebody Walks In
+COVER: POV | SOMEBODY WALKS IN
+FORMAT: 9x16
+STYLE: pastel
+CAPTIONS: pop
+CAST: mia | skirt | long | brown | tan
+CAST: dan | stick | short | black
+MUSIC: playful
+
+[title] POV | you are two takes in
+
+[scene creatorstudio]
+[stage] mia
+[look] mia camera
+[shot] mid
+MIA (film, happy):
+
+[label] TAKE 3
+MIA (vogue, smug):
+
+[stage] mia, dan
+[look] mia camera
+MIA (freeze, awkward):
+
+DAN (stand, confused): ...are you talking to me?
+
+[look] mia away
+MIA (hideface, embarrassed):
+
+[end] TAKE 4 | see you in the next one

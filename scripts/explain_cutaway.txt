@@ -1,0 +1,17 @@
+TITLE: Visual cutaway
+STYLE: inkline
+FORMAT: both
+CAPTIONS: pop
+[visual cutaway] WATCH WHAT CHANGES
+[item] shell | First | box | 100 | blue
+[item] inside | Second | brain | 100 | purple
+[place] shell | 50 | 44 | 25
+[place] inside | 50 | 44 | 12
+NARRATOR: From outside, you cannot see the change.
+[animate] shell | opacity | 0 | 0 | 60
+NARRATOR: Look inside.
+[animate] inside | size | 19 | 0 | 100
+NARRATOR: This is the part that changes.
+[visual off]
+
+NARRATOR: End of example.

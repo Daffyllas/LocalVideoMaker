@@ -1,0 +1,39 @@
+TITLE: Checking The Views
+COVER: I POSTED IT | THEN I WAITED
+FORMAT: 9x16
+STYLE: pastel
+CAPTIONS: pop
+CAST: mia | skirt | long | brown | tan
+NARRATOR BODY: mia
+MUSIC: thinking
+
+[scene creatorstudio]
+[stage] mia
+[hold] mia phone
+[look] mia phone
+[shot] mid
+MIA (film, happy):
+
+[label] POSTED
+MIA (celebrate, happy):
+
+# a minute later
+[counter] VIEWS | 3
+[shot] close
+MIA (phone, neutral):
+
+[pause] 0.8
+
+[counter] VIEWS | 11
+MIA (scroll, bored):
+
+[counter] VIEWS | 1.2K
+MIA (shockphone, shock):
+
+[counter] VIEWS | 2.8M
+MIA (celebrate, wired):
+
+[comment] user_2481 | who let her cook | 4.2K
+MIA (facepalm, embarrassed):
+
+[end] EVERY TIME | see you in the next one

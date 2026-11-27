@@ -1,0 +1,37 @@
+TITLE: Learning The Trend
+COVER: I LEARNED IT | IN ONE DAY
+FORMAT: 9x16
+STYLE: pastel
+CAPTIONS: none
+CAST: mia | skirt | long | brown | tan
+MUSIC: montage
+
+[title] DAY 1
+
+[scene creatorstudio]
+[stage] mia
+[look] mia camera
+MIA (dance, strain):
+
+MIA (dance, panic):
+
+MIA (collapse, exhausted):
+
+[title] DAY 2
+
+[stage] mia
+MIA (dance, strain):
+
+MIA (dance, happy):
+
+[title] DAY 3
+
+[stage] mia
+MIA (dance, wired):
+
+MIA (vogue, smug):
+
+[counter] VIEWS | 41
+MIA (bored, bored):
+
+[end] THREE DAYS | forty one views

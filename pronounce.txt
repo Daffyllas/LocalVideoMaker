@@ -1,0 +1,2 @@
+# one per line:  word = how it is said
+# Denisovans = Denisso vans

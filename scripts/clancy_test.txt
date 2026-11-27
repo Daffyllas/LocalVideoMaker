@@ -1,0 +1,96 @@
+TITLE: Horror Style Test - Lindsay Clancy opening
+PLATES: clancy
+COVER: 11 SAID ILL. | 1 SAID NO. | the Lindsay Clancy case
+FORMAT: 16x9
+STYLE: inkline
+COLOUR: vivid
+CAPTIONS: off
+MUSIC: off
+SOUNDS: on
+VOICE: narrator | eleven:Harrison Gale
+PACE: 0.98
+# The Lindsay Clancy case - horror channel, INK look (black-and-white manga ink,
+# one red accent). One picture per sentence, painted by AI Cartoon Lab into
+# plates\clancy\ (see plates\clancy.txt). No real photos, no 911 audio, no court
+# footage. ONLY the AI ink pictures are on screen: no Video Maker drawings, labels,
+# title cards or end card ([hide] on every beat). Video Maker only adds the voice,
+# music and the slow camera moves. Helpline goes in the YouTube description.
+#   1-MINUTE TEST: the opening of scripts\clancy.txt, word for word, so the
+#   pictures and the first voice take are re-used by the full video.
+#   Run: video_maker\TEST_HORROR_1MIN.bat
+# RULES FOR THIS ONE (living person, case still open, child victims):
+#  - Lindsay Clancy has NOT been convicted. Her defence does not dispute that she
+#    killed the children; the question is whether she was criminally responsible.
+#    Every contested claim is attributed: "prosecutors said", "her doctor testified".
+#  - The children are never drawn. Only objects: boots, a crib, candles.
+#  - No gore on screen. The holdout juror is not named. The online theories about
+#    Patrick Clancy are left out (false, and defamatory).
+# SOURCES (checked 28 Sep 2026): Wikipedia "Killing of the Clancy children";
+# NPR 4 Sep 2026; WBUR 4 Sep 2026; CBS News "Key moments from Lindsay Clancy
+# trial"; CBS Boston trial day 18 (Mack, Resnick); CBS Boston / NBC News Jan 2023
+# (Patrick Clancy statement); Fox News Oct 2024 (New Yorker quote); NBC Boston
+# 21 Sep 2026 (motion to dismiss); Boston.com 9 Sep 2026; A&E trial evidence recap.
+# ============================================ 00. cold open
+[scene room]
+[plate cl_phone_ringing]
+[hide]
+[move] push
+[sfx] phone_ring
+NARRATOR (neutral, idle): At nine minutes past six, a man calls his wife from inside their own house.
+[plate cl_quiet_hall]
+[hide]
+[move] drift
+[sfx] clock_tick
+NARRATOR (neutral, idle): She doesn't answer.
+[plate cl_quiet_hall]
+[hide]
+[move] push
+[sfx] house_night
+NARRATOR (neutral, idle): And the house, a house with three small children in it, is completely silent.
+[plate cl_house_dusk]
+[hide]
+[move] pull
+[sfx] hit
+NARRATOR (neutral, idle): Within minutes, that silence would become one of the most talked-about cases in America.
+[plate cl_courtroom_wide]
+[hide]
+[move] push
+[sfx] courtroom
+NARRATOR (neutral, idle): Three and a half years later, a jury heard six weeks of evidence about what happened in that house.
+[plate cl_jury_eleven_one]
+[hide]
+[move] hit
+[sfx] hit
+NARRATOR (shock, idle): Eleven of them believed the mother was too sick to be held responsible. One did not.
+[plate cl_scales]
+[hide]
+[move] push
+[sfx] rumble
+NARRATOR (neutral, idle): So was it an illness, or was it a plan? Here is everything the court heard, from both sides.
+# ============================================ 01. who she was
+[plate cl_nurse_hospital]
+[hide]
+[move] push
+[sfx] hospital_monitor
+NARRATOR (neutral, idle): Lindsay Clancy was a labor and delivery nurse at Massachusetts General Hospital in Boston.
+[plate cl_nurse_hospital]
+[hide]
+[move] drift
+NARRATOR (neutral, idle): Her job was helping mothers bring babies safely into the world.
+[plate cl_wedding]
+[hide]
+[move] push
+NARRATOR (neutral, idle): She married Patrick Clancy in 2016, and they settled in Duxbury, a quiet coastal town south of Boston.
+[plate cl_three_boots]
+[hide]
+[move] push
+NARRATOR (neutral, idle): They had three children. Cora, Dawson, and a baby boy, Callan.
+[plate cl_three_boots]
+[hide]
+[move] drift
+NARRATOR (sad, idle): Patrick would later say Cora had an infectious laugh, Dawson was pure kindness, and Callan always knew how to heal him.
+[plate cl_newborn_crib]
+[hide]
+[move] push
+[sfx] heartbeat@2
+NARRATOR (neutral, idle): Callan was born in May 2022. And that is where this story really begins.

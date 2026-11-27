@@ -1,0 +1,101 @@
+VIDEO MAKER + AI CARTOON LAB - SETUP NOTES FOR CLAUDE
+=====================================================
+
+Hi Claude. My friend sent me his video-making apps as a zip. Please help me
+get them running on my Windows PC. Read all of this first, then check my PC
+(Python, ffmpeg, graphics card) and do the steps one by one, telling me what
+to click. Do not spend any ElevenLabs credits without asking me.
+
+
+WHAT THESE APPS ARE
+-------------------
+Two folders that must sit NEXT TO EACH OTHER in the same parent folder
+(for example  Desktop\Code\video_maker  and  Desktop\Code\ai_cartoon_lab):
+
+1. video_maker\      Turns a plain-text script into a finished cartoon video:
+                     stick-figure characters drawn and animated by code
+                     (style "inkline"), on top of painted backgrounds, with a
+                     narrator voice, music, sound effects and captions.
+                     Everything is started from .bat files.
+                     Docs inside: README.md, SCRIPT_FORMAT.md (how scripts are
+                     written), VOCABULARY.md (every action/place/prop word),
+                     ARCHITECTURE.md, COSTS.md.
+
+2. ai_cartoon_lab\   Paints the background pictures ("plates") with a local AI
+                     model, offline. Started with START.bat (opens a page at
+                     http://127.0.0.1:7870). The video_maker .bat files called
+                     PAINT_*_PICTURES.bat use it via  ..\ai_cartoon_lab.
+
+
+WHAT MY PC NEEDS
+----------------
+- Windows 10/11.
+- Python 3.10 or newer from python.org, with "Add Python to PATH" ticked.
+  video_maker\run.bat installs its own Python packages the first time
+  (numpy, Pillow, skia-python, resvg-py - see requirements.txt).
+  ai_cartoon_lab has its own requirements.txt (install it with
+  python -m pip install -r requirements.txt inside that folder if START.bat
+  complains).
+- ffmpeg. video_maker\run.bat downloads it by itself into tools\ffmpeg the
+  first time. For ai_cartoon_lab:  winget install Gyan.FFmpeg
+- For painting pictures: a graphics card with about 8 GB of memory.
+  It was set up on an AMD RX 6600 XT (Vulkan). On the Setup tab of
+  ai_cartoon_lab: download the Engine and "Cartoon images" model
+  (~7 GB, one time), then press Detect and pick MY graphics card
+  (an NVIDIA card also works through Vulkan).
+- Internet only for the first-time downloads and for ElevenLabs voices.
+
+
+VOICES (the part most likely to need fixing)
+--------------------------------------------
+The narrator can be:
+  a) ElevenLabs (paid, best quality). In a script:  VOICE: narrator | eleven:Eric
+     It needs MY OWN ElevenLabs API key in a file  video_maker\eleven_key.txt
+     (one line). My friend's key was removed from the zip on purpose.
+     Built-in ElevenLabs voices (Eric, Brian, Bill, George, Daniel, Adam)
+     work by name. Voices like "Harrison Gale" or "Christopher" must first
+     be added to MY "My Voices" on elevenlabs.io.
+     Every rendered line is cached in voices\eleven\cache, so re-rendering is
+     free; scripts cap spending with ELEVEN_MAX_CHARS (see COSTS.md).
+     Check with:  ELEVEN_VOICES.bat  (lists my voices, costs nothing).
+  b) Free local voices (Kokoro / voice cloning): run
+     tools\install_voice_cloning.bat once, then edit.bat -> Voices tab.
+
+IMPORTANT: run.bat step [3/4] stops with "No voices yet" if neither the
+folder  voices\custom  nor  tools\voice_env  exists - even when using
+ElevenLabs. If I only use ElevenLabs, just create an empty folder
+video_maker\voices\custom  and it will go on.
+
+
+HOW A VIDEO IS MADE
+-------------------
+1. A script lives in  video_maker\scripts\<name>.txt  and its picture list in
+   video_maker\plates\<name>.txt.
+2. PAINT_<NAME>_PICTURES.bat  paints the backgrounds (slow, free, uses the
+   graphics card). Already-painted pictures are skipped.
+3. MAKE_<NAME>_VIDEO.bat  (or  run.bat scripts\<name>.txt out\<name>)
+   records the voice and renders the video into  out\<name>\video_16x9.mp4.
+   It first writes beats_*.png contact sheets - one frame per line - to
+   check that every sentence has the right picture.
+   If Windows runs out of memory, set  VM_JOBS=3  (the MAKE bats already do).
+
+Good first test: render a short script that needs no painted pictures and
+no paid voice, then try one of the included MAKE_*.bat files.
+
+
+THINGS NOT INCLUDED IN THE ZIP
+------------------------------
+- My friend's ElevenLabs key, his own recorded voice, his finished videos
+  (out\) and his backup folders.
+- The AI models for ai_cartoon_lab (downloaded on its Setup tab).
+- Painted pictures may or may not be included in plates\ - if a MAKE bat
+  says pictures are missing, run the matching PAINT bat first.
+
+
+RULES MY FRIEND WORKS BY (please follow them for me too)
+--------------------------------------------------------
+- Make .bat files I can double-click; do not drive my PC for me.
+- Ask before changing the engine or spending voice credits.
+- Every sentence the narrator says must be shown by the picture.
+- Sound effects and music in sounds\ and music\ came from free sound
+  websites: fine for my own videos, but do not resell or publish the app.

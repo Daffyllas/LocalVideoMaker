@@ -1,0 +1,109 @@
+TITLE: Video Maker - the reader, roles and sets, the beat sheet
+COVER: THE SENTENCE | STAGES ITSELF | no [do] in this script
+FORMAT: 16x9
+STYLE: inkline
+COLOUR: vivid
+CAPTIONS: pop
+MUSIC: headnod
+SOUNDS: on
+CAST: sam | stick | short | brown | tan | campshirt | sage | slim
+CAST: pal | stick | short | black | bronze | tracksuit | teal
+CAST: lena | skirt | long | blond | pale | tracksuit | teal
+CAST: kid | child | short | brown | tan | campshirt
+VOICE: narrator | am_michael
+VOICE: pal | am_adam
+VOICE: lena | af_sarah
+VOICE: sam | am_liam
+PACE: 1.1
+# SHOWCASE of step 13. There is NOT ONE [do] line in this script. Every
+# action you see was read off the sentence by vm\reader.py, the people
+# were found by role (vm\sets.py), and the idle ones do their role's
+# business. Run it: SHOWCASE.bat  (or run.bat scripts\showcase_reader.txt out\showcase)
+# ============================================ 1. the claim
+[scene hospital]
+[plate prep_bay]
+[hide]
+NARRATOR (neutral, idle): Every video on this channel has one rule. The characters do exactly what the narrator says.
+NARRATOR (neutral, idle): Until now that meant writing a stage direction for every single line. Not any more.
+[title] THE READER | the sentence stages itself
+[label] NO STAGE DIRECTIONS IN THIS SCRIPT
+NARRATOR (neutral, idle): Everything you are about to see was staged by the engine, from the words alone.
+# ============================================ 2. the hospital set
+[label] SET: HOSPITAL
+[scene hospital]
+[plate prep_bay]
+[role] sam you, pal anaesthetist, lena nurse
+[stage] sam, lena, pal
+[shot] wide
+NARRATOR (neutral, idle): The nurse tapes a line into the back of your hand, while the anaesthetist runs through the checklist.
+NARRATOR (neutral, idle): You say no to every question, because you want this over with.
+[scene hospital]
+[plate corridor]
+[role] pal porter
+[stage] sam, pal
+[shot] wide
+NARRATOR (neutral, idle): A porter wheels you down the corridor, and you stare at the ceiling.
+[scene hospital]
+[plate theatre_head]
+[role] pal anaesthetist
+[stage] sam, pal, lena
+[shot] wide
+PAL (neutral): Big breaths for me. Just oxygen.
+NARRATOR (neutral, idle): Then the white drug goes in, and you count backwards from ten.
+[world] off
+[role] lena surgeon
+[shot] wide
+NARRATOR (neutral, idle): The tube goes down your throat. The surgeon cuts, while the anaesthetist watches the trace.
+NARRATOR (neutral, idle): Then the pump stops. The reversal drug goes in, and your fingers come back first.
+[scene hospital]
+[plate recovery]
+[role] lena nurse
+[stage] sam, lena
+[world] off
+[shot] wide
+NARRATOR (neutral, idle): You wake up in recovery. You are cold, and you shake under the blanket.
+LENA (neutral): Sam? It's all done.
+NARRATOR (neutral, idle): And you tell the nurse you love her.
+# ============================================ 3. how it did that
+[scene hospital]
+[plate theatre_screens]
+[hide]
+[list] WHAT THE READER DID | "the nurse tapes" - finds the nurse | "you count backwards" - you, on the table | "the drug goes in" - the anaesthetist's syringe | "the surgeon cuts" - the patient stays lying | idle people do their job
+NARRATOR (neutral, idle): It reads every sentence for who does what. The first person named before the verb does it. The verb is looked up in a table of thousands of forms.
+NARRATOR (neutral, idle): Things done to you go to the right person. Somebody on the table stays on the table until the line gets them up. And nobody stands around: the nurse watches the monitor, the anaesthetist leans over the head of the table.
+# ============================================ 4. the beach set
+[label] SET: BEACH
+[music] cruise
+[scene beach]
+[plate beach_morning]
+[role] sam you, kid kid, lena partner
+[stage] sam, kid, lena
+[shot] wide
+NARRATOR (neutral, idle): Same engine, different set. You are on a beach with your family, and the sky gets a second sun.
+NARRATOR (neutral, idle): The phones start buzzing. Nobody knows what the light was.
+NARRATOR (neutral, idle): Thirty minutes later the sea does something wrong. It pulls back, and you look at the horizon.
+NARRATOR (neutral, idle): You pick up the kid and run for the hill as the wave comes in.
+[scene beach]
+[plate hilltop]
+[stage] sam, kid, lena
+[shot] wide
+NARRATOR (neutral, idle): From up here everyone watches it go over the road. Your town is not there any more.
+# ============================================ 5. roles and business
+[scene beach]
+[plate shop_empty]
+[role] lena stranger
+[stage] sam, lena
+[shot] wide
+NARRATOR (neutral, idle): A week later you are in a shop with empty shelves, and a stranger asks if you have any water.
+[list] ROLES | [role] lena nurse, pal anaesthetist, sam you | or say nothing: the set casts them | hospital, ward, corridor, beach, home, street, wild | every role has business when the line gives it nothing
+# ============================================ 6. the beat sheet
+[label] BEFORE EVERY RENDER
+[scene hospital]
+[plate waiting_room]
+[hide]
+NARRATOR (neutral, idle): And before the engine renders anything, it prints a contact sheet. One frame per line, the line under it, and who is doing what.
+NARRATOR (neutral, idle): A picture that is not what the line says is a beat to fix. Ten seconds of looking instead of ten minutes of rendering.
+[list] THE RECIPE | 1. Write the sentence | 2. The reader stages it | 3. Check the beat sheet | 4. Render
+NARRATOR (neutral, idle): Every verb the reader learns, every story has from then on. That is the recipe.
+[end] THE READER | video maker, step 13
+[note] Every action in this video was staged automatically from the narration. No [do] directive was written.

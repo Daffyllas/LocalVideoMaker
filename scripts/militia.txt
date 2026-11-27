@@ -1,0 +1,21 @@
+CAPTIONS: off
+TITLE: The Militia
+COVER: SIX GUYS | ONE PLAN | NO IDEA
+
+CAST: sam  | brown
+CAST: bob  | black | beard
+CAST: joe  | grey  | beard | hat
+CAST: hank | ginger | hat
+CAST: pete | blond
+CAST: earl | grey | beard
+
+[scene field]
+[stage] sam, bob, joe, hank, pete, earl
+NARRATOR: In seventeen seventy five, six men volunteered for something they did not understand.
+BOB (angry): I have a gun.
+JOE (dazed): I have a gun and no plan.
+HANK (shock): Wait, we needed a plan?
+
+[stage] sam, bob
+SAM (tired): This is going badly.
+BOB (happy): I think it's going great.

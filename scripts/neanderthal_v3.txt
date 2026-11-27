@@ -1,0 +1,573 @@
+TITLE: We Shared Earth With Other Humans
+COVER: WE SHARED EARTH | WITH OTHER HUMANS | WHY DID ONLY WE SURVIVE?
+FORMAT: 16x9
+STYLE: inkline
+CAPTIONS: pop
+MUSIC: unease
+SOUNDS: on
+CAST: sam | stick | short | brown | tan | hides | slim
+CAST: nea | stick | short | black | bronze | hides | huge | beard | height:0.86
+CAST: mum | skirt | long | black | bronze | gatherer
+CAST: kid | child | short | black | bronze | loincloth
+CAST: doc | stick | short | black | bronze | technical | glasses
+CAST: you | stick | short | brown | tan | tracksuit
+VOICE: narrator | am_michael
+# Every line below is STAGED: [do] is what the person does for the line,
+# [world] is what the place does, [diagram] is a sequence drawn while the
+# line is spoken. Nothing the narrator says is left to the imagination.
+# ============================================ 01. The encounter
+[scene steppe]
+[stage] sam
+[world] footprints
+[shot] wide
+NARRATOR (focused, kneel): Footprints in the mud. Fresh. And they are not yours.
+[scene steppe]
+[stage] sam
+[hold] sam spear
+[shot] wide
+[do] sam off
+NARRATOR (tired, sneak): You are crossing open grass in Eurasia, a hundred thousand years ago.
+[scene steppe]
+[stage] sam
+[hold] sam spear
+[shot] wide
+NARRATOR (tired, sneak): You have walked for six days. You have seen nobody. Until the mud.
+[scene steppe]
+[stage] sam
+[hold] sam spear
+[world] smoke
+[shot] wide
+NARRATOR (awkward, lookup): Smoke, past the rocks. Thin, grey, and somebody made it.
+[scene steppe]
+[stage] sam
+[hold] sam spear
+[world] smoke
+[shot] wide
+[music dread]
+NARRATOR (shock, freeze): Somebody is already here.
+[scene steppe]
+[stage] sam, nea
+[hold] sam spear
+[hold] nea spear
+[shot] wide
+[do] sam enter
+NARRATOR (shock, idle): You come round the rock, and somebody is standing there looking straight back at you.
+[scene explain]
+[stage]
+[diagram compare] sam nea
+NARRATOR (focused, idle): He is shorter than you. Wider. His chest is deeper, and his arms and legs are shorter than yours.
+[scene steppe]
+[stage] sam, nea
+[hold] sam spear
+[hold] nea spear
+[shot] wide
+NARRATOR (focused, idle): He holds his spear exactly the way you hold yours.
+[scene steppe]
+[stage] nea
+[hold] nea spear
+[shot] mid
+NARRATOR (shock, idle): And he is not your species.
+[scene steppe]
+[stage] nea, kid
+[hold] nea spear
+[shot] wide
+[do] kid enter
+NARRATOR (awkward, peek): A child steps out from behind him.
+[scene explain]
+[stage] sam, nea
+[shot] wide
+NARRATOR (neutral, idle): For most of the time humans have existed, this was ordinary.
+[scene shelterfire]
+[stage] nea, mum, kid
+[shot] wide
+[do] nea knap
+[do] mum tend
+NARRATOR (neutral, idle): There were other kinds of us. They made tools. They kept fires. They set each other's broken bones.
+[scene explain]
+[stage] sam
+[shot] wide
+NARRATOR (sad, idle): Today there is one human species left on Earth. One.
+[scene explain]
+[stage]
+[diagram bush]
+NARRATOR (focused, shrug): So what happened to everybody else?
+# ============================================ 02. What the bones tell us
+[music thinking]
+[scene lab]
+[stage] doc
+[shot] wide
+[do] doc brush
+NARRATOR (focused, unbox): Start where the evidence is. A drawer in a research collection, and a piece of bone in it.
+[scene lab]
+[stage] doc
+[shot] wide
+[pop] skull
+NARRATOR (neutral, unbox): The skull it came from is longer front to back than yours, and it held a brain about the same size.
+[scene explain]
+[stage]
+[diagram compare] sam nea
+NARRATOR (neutral, idle): Put them side by side. He is shorter. His chest is deeper. His limbs are shorter than yours.
+[scene coldsteppe]
+[stage] nea
+[hold] nea spear
+[shot] wide
+[do] nea cower
+NARRATOR (focused, idle): That is a body built to hold heat, and he needed it.
+[scene coldsteppe]
+[stage] nea
+[hold] nea spear
+[shot] wide
+[do] nea carry
+NARRATOR (strain, sneak): Neanderthals lived through ice ages in Europe and western Asia for roughly three hundred thousand years.
+[scene coldsteppe]
+[stage] nea
+[shot] wide
+[do] nea cower
+NARRATOR (tired, freeze): Three hundred thousand. Our own species is about that old, and spent most of it somewhere warm.
+[scene shelterfire]
+[stage] nea
+[hold] nea flake
+[shot] wide
+[do] nea knap
+NARRATOR (focused, kneel): They did it with fire, shelter, clothing, and stone worked in a way that takes years to learn.
+[scene explain]
+[stage]
+[diagram levallois]
+NARRATOR (neutral, idle): Archaeologists call it the Levallois method. You shape a core first, then strike the blade you already planned.
+[scene explain]
+[stage]
+[diagram levallois]
+NARRATOR (focused, idle): You have to see the finished tool before it exists. That is not instinct. That is a skill somebody taught you.
+[scene shelterfire]
+[stage] nea, kid
+[hold] nea flake
+[shot] wide
+[do] teach
+NARRATOR (happy, idle): So somebody did.
+[scene shelterfire]
+[stage] nea, mum, kid
+[shot] wide
+[music warm]
+[do] mum tend
+NARRATOR (neutral, sit): A hearth, hides on the floor, a family around it. This is a home, and people lived in it.
+# ============================================ 03. Survival takes work
+[music grind]
+[scene coldsteppe]
+[stage] nea
+[hold] nea spear
+[shot] wide
+[world] deer
+NARRATOR (focused, sneak): None of it was free. Every day started with the same problem. Find enough food to still be alive tomorrow.
+[scene coldsteppe]
+[stage] nea
+[hold] nea spear
+[shot] wide
+[world] footprints
+[do] nea track
+NARRATOR (focused, idle): Tracks in the frozen ground. He follows them.
+[scene coldsteppe]
+[stage] nea
+[hold] nea spear
+[shot] wide
+[world] deer
+[do] nea thrust
+NARRATOR (strain, idle): Their spears were thrusting weapons, used close. Their skeletons carry the injuries you would expect.
+[scene coldsteppe]
+[stage] nea
+[hold] nea spear
+[shot] wide
+[world] flee
+[do] nea thrust
+NARRATOR (sad, idle): And most of the time, the animal just leaves.
+[scene shelterfire]
+[stage] nea, mum, kid
+[shot] wide
+[do] nea enter
+NARRATOR (tired, slump): He comes back with nothing. Three people are waiting, and one of them is small.
+[scene steppe]
+[stage] mum
+[shot] wide
+[world] plants
+[do] mum gather
+NARRATOR (focused, idle): So you do not rely on meat. Plaque on Neanderthal teeth has turned up seeds, nuts and cooked plants.
+[scene shelterfire]
+[stage] kid, mum, nea
+[shot] wide
+[do] feed
+NARRATOR (neutral, idle): They ate what the valley had, and they shared it out.
+[scene shelterfire]
+[stage] mum
+[shot] wide
+[do] mum tend
+NARRATOR (focused, idle): Somebody keeps the fire alive. That job never ends.
+[scene shelterfire]
+[stage] nea, kid
+[shot] wide
+NARRATOR (tired, sit): And at the end of it, warmth, and a few hours where nothing is trying to kill you.
+[music memory]
+[scene steppedusk]
+[stage] nea, mum
+[shot] wide
+[world] dark
+[do] carry
+NARRATOR (exhausted, sneak): Then the light goes, and tomorrow you do all of it again.
+# ============================================ 04. Injury and care
+[music tender]
+[scene steppe]
+[stage] nea
+[hold] nea spear
+[shot] wide
+[world] blood
+[do] nea fall
+NARRATOR (shock, idle): One bad step is all it takes.
+[scene steppe]
+[stage] nea
+[hold] off
+[shot] wide
+[do] nea limp
+NARRATOR (strain, idle): Loose stone, a leg that will not hold weight, and miles between you and the fire.
+[scene steppe]
+[stage] nea
+[shot] wide
+[do] nea fall
+NARRATOR (sad, idle): In most of the animal world, that is the end of the story.
+[scene steppe]
+[stage] nea, mum
+[shot] wide
+[do] nea fall
+[do] mum enter
+NARRATOR (focused, idle): It was not the end of this one.
+[scene steppe]
+[stage] nea, mum
+[shot] wide
+[do] help
+NARRATOR (neutral, idle): Somebody got him home.
+[scene shelterfire]
+[stage] nea, mum
+[shot] wide
+[do] feed
+NARRATOR (neutral, idle): Somebody fed him while he could not hunt. For weeks.
+[scene explain]
+[stage]
+[diagram healing]
+NARRATOR (focused, idle): How do we know? Bone records it. A healed break leaves a thickened ridge, and you cannot heal one while starving.
+[scene lab]
+[stage] doc
+[shot] wide
+[pop] skull
+NARRATOR (neutral, chinrub): The clearest case is a man from Shanidar Cave in Iraq. A withered arm. A crushed eye socket. Healed fractures.
+[scene explain]
+[stage] doc
+[shot] wide
+NARRATOR (shock, idle): He lived for years after all of it. Alone, he could not have. So he was not alone.
+[scene shelterfire]
+[stage] nea, kid
+[hold] nea flake
+[shot] wide
+[do] teach
+NARRATOR (happy, idle): And a man who cannot walk can still teach a child how to strike a blade.
+[scene explain]
+[stage] nea, mum, kid
+[shot] wide
+NARRATOR (neutral, idle): Keep that in mind. It comes back at the end.
+# ============================================ 05. A world shared
+[music wonder]
+[scene explain]
+[stage] sam
+[shot] wide
+[pop] map
+NARRATOR (neutral, point): Now widen out. Around sixty thousand years ago, our species starts moving out of Africa in numbers.
+[scene steppe]
+[stage] sam
+[hold] sam spear
+[shot] wide
+[do] sam carry
+NARRATOR (tired, idle): They walk into a continent that is already occupied.
+[scene steppe]
+[stage] sam
+[hold] sam spear
+[shot] wide
+NARRATOR (awkward, lookup): Nobody here knows the valleys, the water, or which slope holds snow in summer. The people already here know all of it.
+[scene explain]
+[stage]
+[diagram bush]
+NARRATOR (neutral, idle): And these are not strangers. Go back far enough and the two lines meet.
+[scene lab]
+[stage] doc
+[shot] wide
+[do] doc brush
+NARRATOR (focused, unbox): There were others too. In a Siberian cave, a finger bone and a few teeth turned out to belong to a population nobody had named.
+[scene explain]
+[stage] doc
+[shot] wide
+NARRATOR (shock, idle): Denisovans. We know them almost entirely from fragments, and from what is inside them.
+[scene lab]
+[stage] doc
+[shot] wide
+[pop] dna
+NARRATOR (focused, unbox): Because bone holds DNA. In 2010 Svante Paabo's team pulled a whole Neanderthal genome out of it. He won a Nobel for the method.
+[scene explain]
+[stage] doc
+[shot] wide
+NARRATOR (neutral, idle): Which turned a question about bones into a question you can answer with chemistry.
+[scene explain]
+[stage]
+[diagram bush]
+NARRATOR (neutral, idle): Human history is not a ladder with us on the top rung. It is a bush, and most of the branches stop.
+[scene steppe]
+[stage] sam, nea
+[hold] sam spear
+[hold] nea spear
+[shot] wide
+NARRATOR (awkward, idle): So what happens when two of those branches meet in the same valley?
+# ============================================ 06. Contact
+[music lull]
+[scene steppe]
+[stage] sam, nea
+[hold] sam flake
+[shot] wide
+NARRATOR (neutral, idle): We do not know. Nobody was recording it. We have what got left in the ground, and what got left in us.
+[scene steppe]
+[stage] sam, nea
+[shot] wide
+[do] sam give
+NARRATOR (focused, idle): A stone set down on a rock. A hand that does not reach for it yet.
+[scene steppe]
+[stage] kid, nea, sam
+[shot] wide
+[do] kid enter
+NARRATOR (awkward, peek): A child who is curious before anybody has decided anything.
+[scene shelterfire]
+[stage] sam, nea, mum
+[shot] wide
+[do] feed
+NARRATOR (neutral, idle): Sometimes, somewhere, it went further than that.
+[scene explain]
+[stage]
+[diagram mixing]
+NARRATOR (shock, idle): We know because it is written in living people. If your ancestry is from outside sub-Saharan Africa, one to two percent of your DNA is Neanderthal.
+[scene explain]
+[stage] you, nea
+[shot] wide
+[pop] dna
+[do] nea ghost
+NARRATOR (focused, idle): Not a metaphor. Actual sequence, in you, inherited.
+[scene lab]
+[stage] doc
+[shot] wide
+[do] doc brush
+NARRATOR (neutral, unbox): And one fragment settles it beyond argument.
+[scene lab]
+[stage] doc
+[shot] wide
+[music rise]
+NARRATOR (shock, unbox): A sliver of bone from that cave, published in 2018. A girl of about thirteen. Neanderthal mother. Denisovan father.
+[scene explain]
+[stage]
+[diagram mixing]
+NARRATOR (neutral, idle): First generation. We found her almost immediately, which suggests it was not rare.
+[scene living]
+[stage] you, nea
+[shot] wide
+[do] nea ghost
+NARRATOR (neutral, sit): So they are not entirely gone. Some of them is sitting there watching this.
+[scene explain]
+[stage] you, nea
+[shot] wide
+[do] nea ghost
+NARRATOR (focused, idle): Which makes the disappearance stranger, not simpler.
+# ============================================ 07. Why it is hard to explain
+[music thinking]
+[scene explain]
+[stage] doc
+[shot] wide
+[pop] question
+NARRATOR (confused, shrug): Neanderthals stop appearing in the record around forty thousand years ago. Why is genuinely unsettled.
+[scene explain]
+[stage] doc
+[shot] wide
+NARRATOR (neutral, point): There are five usual explanations, and the honest position is that several of them are probably true at once.
+[scene explain]
+[stage]
+[diagram valleys]
+NARRATOR (sad, idle): One. The climate swung hard and fast in that window. Forests became open ground. The animals moved.
+[scene coldsteppe]
+[stage] nea, mum
+[shot] wide
+[world] wind
+[do] carry
+NARRATOR (exhausted, idle): When the food moves, you move, and you carry everything you own on your back.
+[scene explain]
+[stage]
+[diagram valleys]
+NARRATOR (neutral, idle): Two. There were never many. Genetic estimates put the whole breeding population in the low tens of thousands, across a continent.
+[scene shelterfire]
+[stage] nea, mum, kid
+[shot] wide
+[do] mum tend
+NARRATOR (sad, sit): Small and scattered means a bad decade in one valley cannot be survived by walking to the next one.
+[scene explain]
+[stage]
+[diagram valleys]
+NARRATOR (neutral, idle): Three. Small populations lose variation. Cousins marry cousins, because there is nobody else.
+[scene steppe]
+[stage] sam, nea
+[hold] sam spear
+[hold] nea spear
+[shot] wide
+[world] deer
+NARRATOR (focused, idle): Four. Two groups wanting the same deer in the same valley is pressure, whether or not anybody ever fights.
+[scene explain]
+[stage]
+[diagram mixing]
+NARRATOR (neutral, idle): Five. Absorption. A small population meeting a larger one, generation after generation, need not die to stop existing separately.
+[scene lab]
+[stage] doc
+[shot] wide
+NARRATOR (confused, chinrub): So which was it? Nobody can tell you. The evidence supports all five and settles none of them.
+# ============================================ 08. No superhero explanation
+[music resolve]
+[scene explain]
+[stage] sam, nea
+[shot] wide
+NARRATOR (neutral, idle): What it does rule out is the story you have probably been told.
+[scene shelterfire]
+[stage] nea, mum, kid
+[shot] wide
+[do] nea knap
+[do] mum tend
+NARRATOR (angry, idle): They were not stupid. Same brain size. Same fire. Same planning. Same care for the injured.
+[scene explain]
+[stage]
+[diagram compare] sam nea
+NARRATOR (awkward, idle): And we were not stronger. On any honest reading of the skeletons, he wins that.
+[scene explain]
+[stage]
+[diagram range]
+NARRATOR (focused, idle): The difference that keeps showing up is range. Our sites move material over far longer distances than theirs.
+[scene explain]
+[stage]
+[diagram range]
+NARRATOR (neutral, idle): Shell from a coast hundreds of miles away. Stone from the wrong side of a mountain.
+[scene steppe]
+[stage] sam
+[hold] sam spear
+[shot] wide
+[do] sam carry
+NARRATOR (focused, idle): A network that wide is an insurance policy. When your valley fails, you know somebody in the next one.
+[scene shelterfire]
+[stage] nea, mum
+[hold] nea flake
+[shot] wide
+[do] feed
+NARRATOR (neutral, idle): They cooperated too. Nobody survives an ice age alone. The difference is how far the cooperation reached.
+[scene explain]
+[stage] sam, nea
+[shot] wide
+NARRATOR (neutral, idle): Or maybe it was the weather. Or luck, which is a real force in history and nobody's favourite answer.
+[scene coldsteppe]
+[stage] sam
+[hold] sam spear
+[shot] wide
+[world] wind
+[do] sam brace
+NARRATOR (strain, idle): Our own line came close to ending more than once. We are not the ones who were always going to make it.
+# ============================================ 09. What is left behind
+[music loss]
+[scene cave]
+[stage] nea
+[shot] wide
+[do] nea fade
+NARRATOR (sad, sit): At some point, in some valley, there was a last one. Nobody wrote it down. Nobody knew.
+[scene cave]
+[hide]
+[shot] wide
+NARRATOR (neutral, idle): What is left is a hearth that stopped being lit, and the things somebody was in the middle of using.
+[scene lab]
+[stage] doc
+[shot] wide
+[do] doc brush
+NARRATOR (focused, idle): Forty thousand years later, somebody brushes the dirt off one of them.
+[scene lab]
+[stage] doc
+[shot] wide
+NARRATOR (neutral, unbox): A flake. A fragment of bone. A tooth. Three different questions, three different methods.
+[scene explain]
+[stage]
+[diagram bush]
+NARRATOR (neutral, idle): Put them together and the timeline overlaps. We were here at the same time, in the same places, for thousands of years.
+[scene lab]
+[stage] doc
+[shot] wide
+NARRATOR (focused, chinrub): And the picture keeps moving. Everything I have told you about Denisovans is younger than 2010.
+[scene shelterfire]
+[stage] nea, mum, kid
+[shot] wide
+NARRATOR (happy, sit): What does not move is this. Behind every fragment was a person who had a bad week and a favourite place to sit.
+[scene steppe]
+[stage] sam, nea
+[hold] sam spear
+[hold] nea spear
+[shot] wide
+NARRATOR (neutral, idle): Which is what makes the first shot of this video hard to look at again.
+[scene steppe]
+[stage] sam, nea, kid
+[shot] wide
+[do] kid enter
+NARRATOR (sad, idle): Two people who do not know what the other one is, and a child who has not learned to be afraid yet.
+# ============================================ 10. What remains in us
+[music memory]
+[scene living]
+[stage] you
+[shot] wide
+NARRATOR (neutral, sit): Here is the part that gets me.
+[scene living]
+[stage] you, nea
+[shot] wide
+[do] nea ghost
+NARRATOR (focused, sit): You are carrying them. Not their memory. Them.
+[scene explain]
+[stage]
+[diagram mixing]
+NARRATOR (shock, idle): A percent or two, in every cell, doing ordinary work. Some of it shapes your immune system. Some of it shapes how you sleep.
+[scene explain]
+[stage] you, nea
+[shot] wide
+[do] nea ghost
+NARRATOR (neutral, idle): A population that has not existed for forty thousand years is still, very quietly, running.
+[scene explain]
+[stage]
+[diagram bush]
+NARRATOR (neutral, idle): So did they go extinct? Partly. Some lines stopped. One kept going, carrying pieces of the others inside it.
+[scene shelterfire]
+[stage] nea, kid
+[hold] nea flake
+[shot] wide
+[do] teach
+NARRATOR (happy, idle): Remember the man who could not walk, teaching a child to strike a blade.
+[scene living]
+[stage] you
+[shot] wide
+NARRATOR (focused, sit): That is still the whole thing. Somebody who knows something, and somebody who does not yet.
+[scene explain]
+[stage]
+[diagram levallois]
+NARRATOR (neutral, idle): The stone changed. The book changed. The screen changed. The handover did not.
+[scene steppe]
+[stage] sam, nea
+[hold] sam spear
+[hold] nea spear
+[shot] wide
+NARRATOR (neutral, idle): Two people in a valley, working out whether to be afraid of each other.
+[scene cave]
+[stage] nea, mum, kid
+[shot] wide
+[do] fade
+NARRATOR (sad, idle): They disappeared as a separate people, somewhere in a valley, forty thousand years ago.
+[scene living]
+[stage] you, nea
+[shot] wide
+[do] nea ghost
+[music dawn]
+NARRATOR (focused, sit): And some of them is alive today, in the person watching this.
+[end] WE WERE NEVER THE ONLY ONES | some of them are still here

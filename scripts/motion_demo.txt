@@ -1,0 +1,47 @@
+TITLE: Five Ways To Move
+FORMAT: 16x9
+STYLE: sketch
+CAPTIONS: pop
+MUSIC: strut
+SOUNDS: on
+NARRATOR BODY: sam
+CAST: sam | stick | short | brown | tan
+
+[scene street]
+[stage] sam
+[prop] car | car | 4 | 93 | 15
+[anim] car | x | 74 | 0.2 | 2.0 | drive
+[shots] wide | mid on past
+NARRATOR (neutral, point): Drive. Constant speed, for something crossing the frame.
+
+[scene street]
+[stage] sam
+[prop] wall | fence | 78 | 93 | 22
+[prop] car | car | 4 | 93 | 15
+[anim] car | x | 56 | on hits | 1.0 | hit
+[anim] car | rot | -14 | on hits | 0.2
+[shots] wide | close on hits
+NARRATOR (shock, point): Hit. It pulls back first, then it hits, then it rings.
+
+[scene street]
+[stage] sam
+[prop] bin | bin | 90 | 93 | 13
+[anim] bin | x | 40 | 0.2 | 1.3 | spring
+[shots] mid | close on settles
+NARRATOR (focused, point): Spring. It arrives, goes too far, and settles.
+
+[scene street]
+[stage] sam
+[prop] crate | crate | 12 | 90 | 12
+[anim] crate | x | 72 | on thrown | 1.2 | toss
+[shots] wide | mid on thrown
+NARRATOR (happy, point): Toss. It goes up, over, and down again.
+
+[scene street]
+[stage] sam
+[prop] bike | bike | 10 | 93 | 13
+[anim] bike | x | 70 | 0.2 | 1.6 | glide
+[shots] mid | wide on glide
+NARRATOR (bored, point): Glide is the old one. Everything used to move like this.
+
+[end] FIVE WAYS TO MOVE | and speed does the rest

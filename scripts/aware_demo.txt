@@ -1,0 +1,38 @@
+TITLE: He Is Holding A Crate
+FORMAT: 16x9
+STYLE: sketch
+CAPTIONS: pop
+MUSIC: playful
+SOUNDS: on
+NARRATOR BODY: sam
+CAST: sam | stick | short | brown | tan
+
+[scene street]
+[stage] sam
+[prop] crate | crate | 30 | 92 | 9
+[carry] sam crate
+[shots] mid | close on crate
+NARRATOR (focused, point): He is holding a crate. It follows his hand, whatever he does with it.
+
+[shots] wide | mid
+NARRATOR (happy, rush): It stays with him when he moves.
+
+[scene street]
+[stage] sam
+[prop] car | car | 2 | 93 | 15
+[watch] sam car
+[anim] car | x | 72 | on past | 1.8 | drive
+[shots] wide | close on car | wide on him
+NARRATOR (shock, point): And when something goes past, he watches it go past.
+
+[scene street]
+[stage] sam
+[prop] wall | fence | 78 | 93 | 22
+[prop] van | car | 4 | 93 | 16
+[watch] sam van
+[anim] van | x | 56 | on hits | 1.0 | hit
+[anim] van | rot | -15 | on hits | 0.22
+[shots] wide | close on van
+NARRATOR (panic, jawdrop): Then it hits something, and he sees that too.
+
+[end] THEY KNOW ABOUT EACH OTHER NOW

@@ -1,0 +1,48 @@
+TITLE: The Bin Incident
+COVER: HE SAW IT COMING | HE DID NOT MOVE | THE BIN DID
+FORMAT: 16x9
+STYLE: sketch
+CAPTIONS: pop
+MUSIC: playful
+SOUNDS: on
+NARRATOR BODY: sam
+CAST: sam | stick | short | brown | tan
+
+[scene street]
+[stage] sam
+[prop] crate | crate | 30 | 92 | 9
+[carry] sam crate
+[shots] mid | close on crate
+NARRATOR (happy, point): He was carrying a crate, which is the whole of what he had planned for the morning.
+
+[scene street]
+[stage] sam
+[prop] crate | crate | 30 | 92 | 9
+[prop] bin | bin | 104 | 93 | 13
+[carry] sam crate
+[watch] sam bin
+[anim] bin | x | 62 | on rolling | 1.6 | drive
+[shots] wide | close on bin | mid
+NARRATOR (confused, point): Then something started rolling down the hill behind him.
+
+[scene street]
+[stage] sam
+[prop] crate | crate | 30 | 92 | 9
+[prop] bin | bin | 100 | 93 | 13
+[carry] sam crate
+[watch] sam bin
+[anim] bin | x | 54 | on hits | 0.8 | hit
+[anim] bin | rot | -62 | on hits | 0.3
+[react] sam jawdrop shock on hits
+[shots] wide | close on bin | close
+NARRATOR (neutral, stand): He watched it the whole way down, and then it hit him.
+
+[scene street]
+[stage] sam
+[prop] crate | crate | 44 | 92 | 9
+[anim] crate | y | 93 | 0.1 | 0.5 | toss
+[react] sam collapse dead 0.6
+[shots] close | wide on floor
+NARRATOR (shock, stand): The crate did not survive either.
+
+[end] THE BIN INCIDENT | he is fine, the crate is not

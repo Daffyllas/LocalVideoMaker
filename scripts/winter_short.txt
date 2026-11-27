@@ -1,0 +1,200 @@
+TITLE: What If This Winter Is the Worst in 100 Years?
+COVER: 100 YEAR | WINTER? | in two minutes
+FORMAT: 16x9
+STYLE: inkline
+COLOUR: vivid
+CAPTIONS: pop
+MUSIC: dread
+SOUNDS: on
+CAST: sam | stick | short | brown | tan | puffer | slim
+CAST: pal | stick | short | black | bronze | anorak
+CAST: lena | skirt | long | blond | pale | capecoat
+VOICE: narrator | am_michael
+PACE: 1.1
+# The two-minute cut of the winter episode, with the places PAINTED in
+# AI Cartoon Lab: every [plate] is plates\<name>.png, made from
+# plates\winter_short.txt by ai_cartoon_lab\MAKE_PLATES.bat. The [scene]
+# before each plate still gives the shot its ground line, and the Inkline
+# cast acts on top of the painting exactly as on a drawn room. If a plate
+# is missing, the drawn room is used and the render says so once.
+# ============================================ Hook
+[scene frozenfalls]
+[plate niagara]
+[stage] sam
+[shot] wide
+[world] frost
+[do] sam touch
+NARRATOR (shock, lookup): In three weeks, Niagara Falls stops moving.
+[scene frostfair]
+[plate thames]
+[stage] sam, lena
+[shot] wide
+[world] snow
+[do] sam slide
+NARRATOR (shock, idle): London's river turns into solid ice.
+[scene snowdunes]
+[plate sahara]
+[stage] sam
+[shot] wide
+[world] snow 2
+[do] sam scoop
+NARRATOR (shock, lookup): Snow falls on the Sahara Desert.
+[scene darkstreet]
+[plate texas]
+[stage] sam, pal
+[shot] mid
+[world] blackout
+[do] sam huddle
+NARRATOR (sad, idle): And millions of people lose power in the coldest night of their lives.
+[scene black]
+[stage]
+[music off]
+[diagram timeline] 1683, 1709, 1816, 1848, 1888, 1963, 2012, 2021
+NARRATOR (neutral, idle): Every single one of these things has already happened. Just never all at the same time.
+[title] 100 YEAR | WINTER?
+# ============================================ How it starts
+[music thinking]
+[scene lab]
+[stage] sam
+[diagram vortex] THE POLAR VORTEX
+NARRATOR (neutral, idle): Every winter, a swirl of freezing air spins above the Arctic. Think of it like a fence made of wind.
+[scene lab]
+[stage] sam
+[diagram vortex] THE FENCE BREAKS
+NARRATOR (shock, idle): But sometimes the fence breaks. The vortex splits in two, and the Arctic air pours south.
+# ============================================ Week one
+[label] WEEK ONE
+[music tense]
+[scene chicago]
+[plate chicago]
+[stage] sam
+[shot] wide
+[world] steam
+[world] snow
+[do] sam shiver
+NARRATOR (neutral, freeze): Chicago drops to minus thirty. In 2019, it was colder than parts of Antarctica.
+[scene chicago]
+[plate chicago]
+[stage] sam
+[shot] wide
+[world] snow
+[do] sam lighttracks
+NARRATOR (shock, idle): Train tracks were set on fire on purpose, just to keep them from cracking.
+[scene darkstreet]
+[plate texas]
+[stage] sam, pal
+[shot] wide
+[world] frost
+[world] blackout
+[do] sam burnfurniture
+[do] pal huddle
+NARRATOR (sad, idle): In Texas, in 2021, the grid failed. People burned furniture to stay warm.
+[scene darkstreet]
+[stage] sam
+[diagram toll] TEXAS, FEBRUARY 2021 | 200
+NARRATOR (sad, idle): More than 200 people died.
+# ============================================ New York and Niagara
+[label] WEEK TWO
+[music dark]
+[scene drifts]
+[plate newyork]
+[stage] sam, pal
+[shot] wide
+[world] blizzard 2
+[do] sam stumble
+[do] pal cover
+NARRATOR (shock, idle): In 1888, a blizzard buried New York under drifts fifteen metres high. That storm is one reason the city built its subway.
+[scene timessquare]
+[plate timessquare]
+[stage] sam
+[shot] wide
+[world] snow
+[world] blackout
+[do] sam pushtruck
+NARRATOR (neutral, idle): In a modern version, Times Square goes silent, and the trucks stop moving.
+[scene frozenfalls]
+[plate niagara]
+[stage] sam
+[diagram icejam] MARCH 29, 1848
+NARRATOR (shock, idle): And in 1848, ice jammed the mouth of the Niagara River, and the falls stopped for thirty hours.
+[scene frozenfalls]
+[plate niagara]
+[stage] sam, pal
+[shot] wide
+[world] still
+[do] sam pickup
+[do] pal pickup
+NARRATOR (neutral, idle): People walked out onto the riverbed and picked up things that had been underwater for centuries.
+# ============================================ Europe
+[music march]
+[scene frostfair]
+[plate thames]
+[stage] sam, lena, pal
+[shot] wide
+[world] snow
+[do] lena turnspit
+[do] sam eat
+NARRATOR (happy, idle): In London, the Thames froze so hard that people roasted whole oxen on the ice.
+[scene venice]
+[plate venice]
+[stage] sam, lena
+[shot] wide
+[world] frost
+[do] lena raiseglass
+[do] sam breath
+NARRATOR (neutral, idle): In 1709, Venice's lagoon froze, and even wine froze at the French royal court.
+[scene colosseum]
+[plate colosseum]
+[stage] sam
+[shot] wide
+[world] snow 2
+[do] sam scoop
+NARRATOR (neutral, lookup): In 2012, snow closed the Colosseum.
+[scene paris]
+[plate paris]
+[stage] sam
+[shot] wide
+[world] debris
+[world] rumble
+[do] sam cower
+NARRATOR (shock, idle): And in 1880, ice blocks from the Seine crashed into the bridges of Paris.
+# ============================================ Tambora
+[label] THE YEAR WITHOUT A SUMMER
+[music monument]
+[scene volcano]
+[plate volcano]
+[stage] sam
+[shot] far
+[world] ash
+[world] rumble
+[do] sam cower
+NARRATOR (shock, lookup): And if a volcano like Tambora erupted too, the ash would block the sun.
+[scene volcano]
+[stage] sam
+[diagram tambora] 1815: TAMBORA
+NARRATOR (neutral, idle): In 1816, snow fell in New England in June. The winter could last all year.
+# ============================================ The twist
+[label] THE TWIST
+[music bounce]
+[scene harbour]
+[plate sydney]
+[stage] sam
+[shot] wide
+[world] sun
+[do] sam off
+NARRATOR (happy, sunglasseson): So where would you be safe? The whole southern hemisphere. While the north freezes, Sydney is at the beach.
+[scene harbour]
+[stage] sam
+[diagram hemisphere] THE HALF THAT IS FINE
+NARRATOR (happy, idle): The safest place on Earth isn't a bunker. It's Bondi Beach.
+# ============================================ Outro
+[music dawn]
+[scene frozenfalls]
+[plate niagara]
+[stage] sam
+[shot] close
+[world] snow
+[do] sam shiver
+NARRATOR (neutral, point): Which city would handle it worst? Tell me in the comments. And stay warm.
+[end] WHICH CITY BREAKS FIRST? | Subscribe for more.
+[note] Educational entertainment. The past events are real; the combined scenario is hypothetical.

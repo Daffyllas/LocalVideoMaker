@@ -1,0 +1,23 @@
+TITLE: Visual fall
+STYLE: inkline
+FORMAT: both
+CAPTIONS: pop
+CAST: traveller | skirt | long | black | tan
+[visual board] WATCH WHAT CHANGES
+[item] aircraft | Aircraft | plane | 100 | blue
+[item] seat | Seat and belt | seat | 100 | orange
+[item] passenger | | actor:traveller | 100 | teal
+[place] aircraft | 50 | 35 | 24
+[place] seat | 50 | 35 | 12
+[place] passenger | 50 | 35 | 10
+[attach] passenger | seat | 0 | -2
+[perform] passenger | sit | shock
+NARRATOR: The passenger stays with the seat.
+[animate] aircraft | x | 15 | 0 | 60
+[animate] aircraft | opacity | 0 | 0 | 70
+[animate] seat | y | 65 | 20 | 100
+NARRATOR: The aircraft disappears from view as the seat falls.
+NARRATOR: The passenger is still in the seat.
+[visual off]
+
+NARRATOR: End of example.
